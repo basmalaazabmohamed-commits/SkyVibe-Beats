@@ -1,0 +1,29 @@
+# Git
+.git
+.gitignore
+
+# Dependencies
+node_modules
+frontend-next/node_modules
+venv
+__pycache__
+*.pyc
+
+# Build outputs (we build in Docker)
+frontend-next/out
+frontend-next/.next
+backend/frontend
+
+# Local env (set in Render dashboard)
+backend/app/.env
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.vscode
+.DS_Store
+*.log
+
+# Docs (optional - include if you want)
+# ARCHITECTURE.md

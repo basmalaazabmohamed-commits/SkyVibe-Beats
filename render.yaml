@@ -1,0 +1,24 @@
+# SkyVibe Beats - Render.com Blueprint
+# Deploy: Connect your repo at https://dashboard.render.com
+# Or: render deploy (Render CLI)
+
+services:
+  - type: web
+    name: skyvibe-beats
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    envVars:
+      - key: CORS_ORIGINS
+        sync: false
+        # Set to your Render URL after first deploy, e.g. https://skyvibe-beats.onrender.com
+      - key: GEMINI_API_KEY
+        sync: false
+        # Optional: for SkyVibe AI chat
+      - key: SPOTIFY_CLIENT_ID
+        sync: false
+        # Optional: for song previews & covers
+      - key: SPOTIFY_CLIENT_SECRET
+        sync: false
+        # Optional: for song previews & covers

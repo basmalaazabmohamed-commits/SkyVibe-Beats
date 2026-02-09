@@ -1,0 +1,1301 @@
+Temperature,Humidity,Wind Speed,Precipitation (%),Cloud Cover,Atmospheric Pressure,UV Index,Season,Visibility (km),Location,Weather Type,weather_genre,Track,Artist,Tempo,Energy,Danceability,Valence,Acousticness,genre,predicted_genre
+28.0,54,0.0,28.0,overcast,1002.12,3,Spring,6.0,coastal,Cloudy,Chill,Like I Want You,Giveon,119.772,0.355,0.678,0.438,0.759,Chill,Chill
+26.0,75,0.0,92.0,overcast,1002.58,0,Winter,9.5,inland,Cloudy,Chill,"Goldberg Variations, BWV 988: Variatio 7 a 1 ovvero 2 Clav. Al tempo di Giga",Lang Lang,70.515,0.0555,0.31,0.566,0.994,Chill,Chill
+24.0,62,7.0,40.0,overcast,1009.39,1,Spring,8.5,inland,Cloudy,Chill,Walkin' Back to Georgia,Jim Croce,127.266,0.518,0.661,0.776,0.621,Chill,Chill
+29.0,77,8.0,20.0,overcast,1001.24,2,Summer,6.5,mountain,Cloudy,Chill,Zara Sa Jhoom Loon Main,Asha Bhosle,130.657,0.553,0.606,0.868,0.682,Chill,Chill
+16.0,56,3.0,23.0,overcast,1003.92,1,Autumn,8.0,mountain,Cloudy,Chill,"Tere Hawaale (From ""Laal Singh Chaddha"")",Shilpa Rao,109.094,0.522,0.589,0.31,0.642,Chill,Chill
+23.0,53,0.0,17.0,overcast,1010.59,4,Spring,8.5,mountain,Cloudy,Chill,Angeles,Elliott Smith,118.139,0.0993,0.53,0.588,0.86,Chill,Chill
+20.0,60,7.5,13.0,overcast,1006.84,1,Winter,5.0,inland,Cloudy,Chill,Crossroads,Tracy Chapman,105.97,0.255,0.787,0.6,0.777,Chill,Chill
+20.0,64,5.5,35.0,overcast,1019.89,2,Summer,8.5,coastal,Cloudy,Chill,A Holly Jolly Christmas,Brett Eldredge,71.957,0.474,0.681,0.7,0.621,Chill,Chill
+21.0,72,7.5,42.0,overcast,1005.63,1,Summer,7.5,inland,Cloudy,Chill,Here Comes Santa Claus (Right Down Santa Claus Lane) - 1947 Version,Gene Autry,96.628,0.371,0.834,0.976,0.799,Chill,Chill
+20.0,83,19.5,105.0,overcast,1017.36,12,Winter,7.5,coastal,Cloudy,Chill,O Destino Não Quis,Maneva,132.053,0.444,0.847,0.766,0.74,Chill,Chill
+23.0,60,12.0,44.0,overcast,1007.16,4,Spring,7.5,inland,Cloudy,Chill,"Free Fallin' - Live at the Nokia Theatre, Los Angeles, CA - December 2007",John Mayer,173.509,0.296,0.315,0.435,0.771,Chill,Chill
+23.0,76,2.0,37.0,overcast,1011.72,1,Winter,5.5,mountain,Cloudy,Chill,better off,Jeremy Zucker,98.892,0.322,0.708,0.46,0.747,Chill,Chill
+15.0,70,13.5,31.0,overcast,1011.42,4,Summer,6.0,inland,Cloudy,Chill,Sabiá - Ao Vivo,Zé Ramalho,142.331,0.53,0.383,0.275,0.843,Chill,Chill
+28.0,66,11.5,49.0,overcast,1017.46,4,Summer,8.5,mountain,Cloudy,Chill,Look For The Silver Lining,Chet Baker,80.397,0.193,0.646,0.434,0.942,Chill,Chill
+20.0,70,10.0,31.0,overcast,1001.78,1,Winter,7.0,coastal,Cloudy,Chill,Going to California - Remaster,Led Zeppelin,78.044,0.265,0.503,0.522,0.943,Chill,Chill
+26.0,72,8.5,35.0,overcast,1007.09,4,Spring,5.5,coastal,Cloudy,Chill,Walkin' Back to Georgia,Jim Croce,127.266,0.518,0.661,0.776,0.621,Chill,Chill
+21.0,70,6.5,26.0,overcast,1014.12,1,Winter,7.5,mountain,Cloudy,Chill,Coração de Carro Forte,Hungria Hip Hop,135.002,0.392,0.748,0.438,0.76,Chill,Chill
+26.0,69,10.0,27.0,overcast,1008.72,2,Summer,8.0,inland,Cloudy,Chill,Janu Meri Jaan - Shaan / Soundtrack Version,Asha Bhosle,134.353,0.486,0.492,0.783,0.673,Chill,Chill
+18.0,55,9.0,26.0,overcast,1007.43,1,Autumn,8.0,inland,Cloudy,Chill,El Mismo Aire - con Pablo Alborán,Pablo Alborán,144.511,0.492,0.483,0.66,0.603,Chill,Chill
+19.0,59,1.0,25.0,overcast,1011.4,3,Autumn,5.0,coastal,Cloudy,Chill,better off,Jeremy Zucker,98.892,0.322,0.708,0.46,0.747,Chill,Chill
+21.0,85,11.5,74.0,overcast,1007.96,5,Autumn,10.5,inland,Cloudy,Chill,Janu Meri Jaan - Shaan / Soundtrack Version,Asha Bhosle,134.353,0.486,0.492,0.783,0.673,Chill,Chill
+30.0,71,2.0,15.0,overcast,1013.8,4,Spring,7.0,coastal,Cloudy,Chill,Lo Busqué,Ana Bárbara,124.036,0.435,0.79,0.703,0.697,Chill,Chill
+21.0,70,20.0,101.0,overcast,1010.6,13,Summer,10.5,coastal,Cloudy,Chill,"Tere Hawaale (From ""Laal Singh Chaddha"")",Shilpa Rao,109.094,0.522,0.589,0.31,0.642,Chill,Chill
+16.0,109,27.0,102.0,overcast,1007.3,1,Winter,11.5,inland,Cloudy,Chill,Crossroads,Tracy Chapman,105.97,0.255,0.787,0.6,0.777,Chill,Chill
+28.0,27,7.5,70.0,overcast,944.87,8,Winter,9.0,mountain,Cloudy,Chill,Days Like This,Van Morrison,93.744,0.541,0.66,0.693,0.658,Chill,Chill
+24.0,69,1.5,40.0,overcast,1016.15,2,Winter,8.5,mountain,Cloudy,Chill,If the World Was Ending (feat. Julia Michaels),Julia Michaels,146.99,0.486,0.429,0.661,0.866,Chill,Chill
+17.0,54,1.5,20.0,overcast,1015.92,4,Winter,8.5,coastal,Cloudy,Chill,Going to California - Remaster,Led Zeppelin,78.044,0.265,0.503,0.522,0.943,Chill,Chill
+28.0,61,9.0,25.0,overcast,1008.96,1,Spring,5.5,mountain,Cloudy,Chill,Historia de un Amor,Los Panchos,100.735,0.336,0.61,0.622,0.843,Chill,Chill
+21.0,72,7.5,42.0,overcast,1005.63,1,Summer,7.5,inland,Cloudy,Chill,The One,Kodaline,156.006,0.587,0.43,0.332,0.654,Chill,Chill
+20.0,80,14.0,81.0,overcast,1012.53,6,Spring,2.5,coastal,Cloudy,Chill,Feathered Indians,Tyler Childers,87.194,0.574,0.536,0.877,0.75,Chill,Chill
+25.0,71,1.5,43.0,overcast,1009.43,1,Autumn,5.5,coastal,Cloudy,Chill,Kapitel 12: Der Hexenbesenausflug (Folge 146),Bibi Blocksberg,136.412,0.319,0.701,0.767,0.614,Chill,Chill
+30.0,57,7.0,35.0,overcast,1000.25,4,Spring,7.5,mountain,Cloudy,Chill,La Pareja Ideal,Marisela,143.44,0.249,0.625,0.52,0.623,Chill,Chill
+26.0,65,8.0,42.0,overcast,1007.73,4,Autumn,9.0,coastal,Cloudy,Chill,Coração de Carro Forte,Hungria Hip Hop,135.002,0.392,0.748,0.438,0.76,Chill,Chill
+15.0,69,2.0,44.0,overcast,1016.31,4,Autumn,6.5,coastal,Cloudy,Chill,A Holly Jolly Christmas,Brett Eldredge,71.957,0.474,0.681,0.7,0.621,Chill,Chill
+19.0,79,10.5,11.0,overcast,1001.24,3,Summer,5.5,coastal,Cloudy,Chill,Rudolph The Red-Nosed Reindeer,Dean Martin,136.471,0.201,0.478,0.857,0.919,Chill,Chill
+20.0,70,10.0,31.0,overcast,1001.78,1,Winter,7.0,coastal,Cloudy,Chill,"Violin Concerto No. 1 in A minor, BWV 1041: I. (Allegro moderato)",Johann Sebastian Bach,90.664,0.351,0.499,0.616,0.951,Chill,Chill
+15.0,65,2.5,44.0,overcast,1008.18,3,Summer,8.0,inland,Cloudy,Chill,Here Comes Santa Claus (Right Down Santa Claus Lane) - 1947 Version,Gene Autry,96.628,0.371,0.834,0.976,0.799,Chill,Chill
+26.0,68,5.0,44.0,overcast,1005.29,3,Autumn,7.5,coastal,Cloudy,Chill,Mele Kalikimaka - Single Version,Bing Crosby,207.975,0.156,0.513,0.589,0.808,Chill,Chill
+30.0,60,8.5,20.0,overcast,1007.58,1,Spring,7.5,coastal,Cloudy,Chill,Kapitel 12: Der Hexenbesenausflug (Folge 146),Bibi Blocksberg,136.412,0.319,0.701,0.767,0.614,Chill,Chill
+26.0,75,6.0,20.0,overcast,1013.91,4,Winter,7.5,inland,Cloudy,Chill,'S Wonderful,Diana Krall,77.248,0.244,0.546,0.412,0.885,Chill,Chill
+16.0,55,2.5,40.0,overcast,1003.02,3,Autumn,7.0,inland,Cloudy,Chill,Days Like This,Van Morrison,93.744,0.541,0.66,0.693,0.658,Chill,Chill
+22.0,58,9.0,22.0,overcast,1004.77,3,Spring,7.5,coastal,Cloudy,Chill,Janu Meri Jaan - Shaan / Soundtrack Version,Asha Bhosle,134.353,0.486,0.492,0.783,0.673,Chill,Chill
+20.0,54,2.5,12.0,overcast,1009.63,3,Autumn,5.5,coastal,Cloudy,Chill,"Tchaikovsky: The Nutcracker, Op. 71, Act II: No. 12d, Divertissement. Trepak, Russian Dance",Sir Simon Rattle,157.195,0.5,0.395,0.851,0.919,Chill,Chill
+23.0,60,12.0,44.0,overcast,1007.16,4,Spring,7.5,inland,Cloudy,Chill,Janu Meri Jaan - Shaan / Soundtrack Version,Asha Bhosle,134.353,0.486,0.492,0.783,0.673,Chill,Chill
+17.0,54,1.5,20.0,overcast,1015.92,4,Winter,8.5,coastal,Cloudy,Chill,Soledad y el Mar (feat. Los Macorinos),Natalia Lafourcade,92.934,0.177,0.726,0.618,0.896,Chill,Chill
+21.0,66,6.0,40.0,overcast,1004.33,2,Spring,9.0,mountain,Cloudy,Chill,Pehla Nasha,Udit Narayan,151.979,0.34,0.458,0.516,0.774,Chill,Chill
+16.0,67,9.0,16.0,overcast,1007.01,1,Winter,7.5,mountain,Cloudy,Chill,Walkin' Back to Georgia,Jim Croce,127.266,0.518,0.661,0.776,0.621,Chill,Chill
+19.0,64,15.0,23.0,overcast,1016.81,3,Winter,6.5,coastal,Cloudy,Chill,Angeles,Elliott Smith,118.139,0.0993,0.53,0.588,0.86,Chill,Chill
+25.0,57,13.5,22.0,overcast,1005.37,1,Winter,5.5,inland,Cloudy,Chill,Feathered Indians,Tyler Childers,87.194,0.574,0.536,0.877,0.75,Chill,Chill
+18.0,51,9.0,17.0,overcast,1012.81,4,Autumn,8.5,inland,Cloudy,Chill,Doing Life With Me,Eric Church,80.993,0.598,0.646,0.606,0.73,Chill,Chill
+27.0,51,11.0,12.0,overcast,1012.95,4,Autumn,5.5,coastal,Cloudy,Chill,La Pareja Ideal,Marisela,143.44,0.249,0.625,0.52,0.623,Chill,Chill
+25.0,73,1.0,40.0,overcast,1019.6,2,Spring,5.5,mountain,Cloudy,Chill,Better Together,Luke Combs,138.002,0.225,0.552,0.67,0.827,Chill,Chill
+27.0,75,2.0,21.0,overcast,1003.88,2,Spring,7.5,inland,Cloudy,Chill,Lo Busqué,Ana Bárbara,124.036,0.435,0.79,0.703,0.697,Chill,Chill
+23.0,59,10.5,29.0,overcast,1013.49,3,Autumn,7.0,mountain,Cloudy,Chill,Horizont,Udo Lindenberg,108.437,0.584,0.732,0.495,0.674,Chill,Chill
+27.0,62,7.0,44.0,overcast,1006.51,3,Autumn,6.5,inland,Cloudy,Chill,better off,Jeremy Zucker,98.892,0.322,0.708,0.46,0.747,Chill,Chill
+28.0,68,12.0,19.0,overcast,1018.34,3,Spring,5.5,inland,Cloudy,Chill,"Goldberg Variations, BWV 988: Variatio 7 a 1 ovvero 2 Clav. Al tempo di Giga",Lang Lang,70.515,0.0555,0.31,0.566,0.994,Chill,Chill
+19.0,62,13.0,46.0,overcast,1003.09,1,Spring,8.0,mountain,Cloudy,Chill,Roro (feat. SDM),SDM,122.049,0.536,0.739,0.623,0.652,Chill,Chill
+29.0,54,3.5,44.0,overcast,1007.09,4,Autumn,6.5,inland,Cloudy,Chill,A Holly Jolly Christmas,Brett Eldredge,71.957,0.474,0.681,0.7,0.621,Chill,Chill
+18.0,96,3.5,78.0,overcast,1003.51,0,Winter,10.0,mountain,Cloudy,Chill,Horizont,Udo Lindenberg,108.437,0.584,0.732,0.495,0.674,Chill,Chill
+29.0,71,15.0,12.0,overcast,1017.74,4,Winter,7.5,mountain,Cloudy,Chill,Walkin' Back to Georgia,Jim Croce,127.266,0.518,0.661,0.776,0.621,Chill,Chill
+15.0,56,2.0,36.0,overcast,1017.79,3,Spring,6.0,coastal,Cloudy,Chill,"Free Fallin' - Live at the Nokia Theatre, Los Angeles, CA - December 2007",John Mayer,173.509,0.296,0.315,0.435,0.771,Chill,Chill
+30.0,52,0.0,12.0,overcast,1007.48,1,Autumn,8.5,coastal,Cloudy,Chill,Lo Busqué,Ana Bárbara,124.036,0.435,0.79,0.703,0.697,Chill,Chill
+25.0,61,7.0,11.0,overcast,1003.57,2,Autumn,7.0,mountain,Cloudy,Chill,Kapitel 3.2 - Die kleine Hexe - Das Hörspiel,Santiago Ziesmer,113.06,0.331,0.644,0.779,0.647,Chill,Chill
+29.0,66,1.0,12.0,overcast,1005.8,3,Autumn,5.5,inland,Cloudy,Chill,A Holly Jolly Christmas,Brett Eldredge,71.957,0.474,0.681,0.7,0.621,Chill,Chill
+16.0,99,30.0,104.0,overcast,1019.62,12,Winter,2.5,coastal,Cloudy,Chill,Roro (feat. SDM),SDM,122.049,0.536,0.739,0.623,0.652,Chill,Chill
+26.0,77,8.5,38.0,overcast,1000.78,2,Autumn,7.0,coastal,Cloudy,Chill,Kapitel 3.2 - Die kleine Hexe - Das Hörspiel,Santiago Ziesmer,113.06,0.331,0.644,0.779,0.647,Chill,Chill
+28.0,73,10.5,36.0,overcast,1005.2,2,Spring,8.0,inland,Cloudy,Chill,'S Wonderful,Diana Krall,77.248,0.244,0.546,0.412,0.885,Chill,Chill
+25.0,94,13.5,99.0,overcast,1005.95,10,Spring,1.5,mountain,Cloudy,Chill,El Mismo Aire - con Pablo Alborán,Pablo Alborán,144.511,0.492,0.483,0.66,0.603,Chill,Chill
+20.0,69,4.0,29.0,overcast,1002.96,1,Spring,8.0,mountain,Cloudy,Chill,Putham Puthu Kaalai,S. Janaki,120.944,0.265,0.531,0.445,0.901,Chill,Chill
+29.0,50,5.5,13.0,overcast,1002.04,4,Autumn,8.0,inland,Cloudy,Chill,Walkin' Back to Georgia,Jim Croce,127.266,0.518,0.661,0.776,0.621,Chill,Chill
+26.0,65,6.0,28.0,overcast,1001.34,1,Summer,6.0,mountain,Cloudy,Chill,Sabiá - Ao Vivo,Zé Ramalho,142.331,0.53,0.383,0.275,0.843,Chill,Chill
+21.0,73,2.0,18.0,overcast,1007.03,1,Spring,7.0,coastal,Cloudy,Chill,Here Comes Santa Claus (Right Down Santa Claus Lane) - 1947 Version,Gene Autry,96.628,0.371,0.834,0.976,0.799,Chill,Chill
+21.0,70,20.0,101.0,overcast,1010.6,13,Summer,10.5,coastal,Cloudy,Chill,Ben Sana Veda Edemem,Cem Adrian,129.532,0.522,0.457,0.197,0.709,Chill,Chill
+27.0,64,11.0,14.0,overcast,1000.6,3,Spring,5.0,mountain,Cloudy,Chill,Kapitel 3.2 - Die kleine Hexe - Das Hörspiel,Santiago Ziesmer,113.06,0.331,0.644,0.779,0.647,Chill,Chill
+23.0,59,9.5,18.0,overcast,1017.68,1,Winter,5.5,coastal,Cloudy,Chill,Zara Sa Jhoom Loon Main,Asha Bhosle,130.657,0.553,0.606,0.868,0.682,Chill,Chill
+16.0,74,10.5,25.0,overcast,1010.3,4,Spring,6.5,inland,Cloudy,Chill,"Violin Concerto No. 1 in A minor, BWV 1041: I. (Allegro moderato)",Johann Sebastian Bach,90.664,0.351,0.499,0.616,0.951,Chill,Chill
+30.0,60,12.0,14.0,overcast,1009.05,1,Autumn,6.0,mountain,Cloudy,Chill,Feathered Indians,Tyler Childers,87.194,0.574,0.536,0.877,0.75,Chill,Chill
+27.0,88,16.0,83.0,overcast,1000.97,5,Summer,8.0,coastal,Cloudy,Chill,Sonhos,Caetano Veloso,121.171,0.0914,0.626,0.471,0.826,Chill,Chill
+27.0,56,7.0,48.0,overcast,1008.69,4,Winter,8.5,inland,Cloudy,Chill,Kapitel 3.2 - Die kleine Hexe - Das Hörspiel,Santiago Ziesmer,113.06,0.331,0.644,0.779,0.647,Chill,Chill
+16.0,56,3.0,23.0,overcast,1003.92,1,Autumn,8.0,mountain,Cloudy,Chill,The One,Kodaline,156.006,0.587,0.43,0.332,0.654,Chill,Chill
+22.0,60,2.5,13.0,overcast,1011.83,4,Spring,5.5,inland,Cloudy,Chill,"Tchaikovsky: The Nutcracker, Op. 71, Act II: No. 12d, Divertissement. Trepak, Russian Dance",Sir Simon Rattle,157.195,0.5,0.395,0.851,0.919,Chill,Chill
+17.0,69,2.0,35.0,overcast,1009.83,1,Spring,8.5,coastal,Cloudy,Chill,Caribbean Blue,Enya,157.614,0.319,0.386,0.661,0.776,Chill,Chill
+28.0,63,9.0,31.0,overcast,1002.26,4,Summer,6.0,mountain,Cloudy,Chill,Sabiá - Ao Vivo,Zé Ramalho,142.331,0.53,0.383,0.275,0.843,Chill,Chill
+18.0,56,0.0,18.0,overcast,1005.55,3,Spring,8.0,mountain,Cloudy,Chill,Mauvais ordre,Lomepal,143.992,0.43,0.764,0.426,0.767,Chill,Chill
+21.0,51,12.0,11.0,overcast,1015.09,4,Winter,5.5,mountain,Cloudy,Chill,Janu Meri Jaan - Shaan / Soundtrack Version,Asha Bhosle,134.353,0.486,0.492,0.783,0.673,Chill,Chill
+17.0,96,7.5,104.0,overcast,1013.03,6,Summer,3.5,inland,Cloudy,Chill,Better Together,Luke Combs,138.002,0.225,0.552,0.67,0.827,Chill,Chill
+28.0,79,9.5,23.0,overcast,1005.74,4,Winter,6.0,inland,Cloudy,Chill,Lo Busqué,Ana Bárbara,124.036,0.435,0.79,0.703,0.697,Chill,Chill
+18.0,50,3.5,19.0,overcast,1017.8,3,Summer,7.0,inland,Cloudy,Chill,Pehla Nasha,Udit Narayan,151.979,0.34,0.458,0.516,0.774,Chill,Chill
+29.0,76,10.0,23.0,overcast,1017.51,4,Spring,7.0,mountain,Cloudy,Chill,Rudolph The Red-Nosed Reindeer,Dean Martin,136.471,0.201,0.478,0.857,0.919,Chill,Chill
+17.0,66,14.5,14.0,overcast,1003.45,4,Winter,5.5,inland,Cloudy,Chill,Zara Sa Jhoom Loon Main,Asha Bhosle,130.657,0.553,0.606,0.868,0.682,Chill,Chill
+30.0,76,3.0,19.0,overcast,1019.94,4,Summer,5.0,coastal,Cloudy,Chill,Sabiá - Ao Vivo,Zé Ramalho,142.331,0.53,0.383,0.275,0.843,Chill,Chill
+19.0,62,13.0,46.0,overcast,1003.09,1,Spring,8.0,mountain,Cloudy,Chill,Look For The Silver Lining,Chet Baker,80.397,0.193,0.646,0.434,0.942,Chill,Chill
+22.0,55,1.0,44.0,overcast,1013.59,3,Spring,6.0,mountain,Cloudy,Chill,Roro (feat. SDM),SDM,122.049,0.536,0.739,0.623,0.652,Chill,Chill
+23.0,57,3.5,42.0,overcast,1009.55,3,Spring,8.5,coastal,Cloudy,Chill,Nee Tholaindhaayo,Leon James,135.087,0.577,0.559,0.176,0.602,Chill,Chill
+27.0,62,7.0,44.0,overcast,1006.51,3,Autumn,6.5,inland,Cloudy,Chill,Mauvais ordre,Lomepal,143.992,0.43,0.764,0.426,0.767,Chill,Chill
+15.0,62,12.0,10.0,overcast,1019.54,4,Autumn,8.5,inland,Cloudy,Chill,Like I Want You,Giveon,119.772,0.355,0.678,0.438,0.759,Chill,Chill
+16.0,57,4.5,46.0,overcast,1009.77,4,Spring,5.0,inland,Cloudy,Chill,Bahut Pyar Karte Hai - Female Version,Anuradha Paudwal,123.669,0.49,0.452,0.724,0.658,Chill,Chill
+26.0,74,3.5,32.0,overcast,1002.49,1,Winter,8.5,coastal,Cloudy,Chill,Lo Busqué,Ana Bárbara,124.036,0.435,0.79,0.703,0.697,Chill,Chill
+28.0,54,0.0,28.0,overcast,1002.12,3,Spring,6.0,coastal,Cloudy,Chill,Soledad y el Mar (feat. Los Macorinos),Natalia Lafourcade,92.934,0.177,0.726,0.618,0.896,Chill,Chill
+26.0,76,2.0,29.0,overcast,1002.25,2,Winter,8.5,coastal,Cloudy,Chill,The One,Kodaline,156.006,0.587,0.43,0.332,0.654,Chill,Chill
+21.0,75,5.5,23.0,partly cloudy,1004.22,2,Spring,8.0,mountain,Cloudy,Indie,Photograph,Nickelback,145.916,0.876,0.515,0.385,0.000932,Indie,Indie
+26.0,59,2.5,24.0,partly cloudy,1013.68,4,Winter,8.5,inland,Cloudy,Indie,"Aane Maadi Heluteeni - From ""Guru Shishyaru""",Vijay Prakash,140.053,0.696,0.553,0.602,0.58,Indie,Indie
+27.0,74,0.0,41.0,partly cloudy,1007.89,1,Summer,6.0,coastal,Cloudy,Indie,City Girls,YNW Melly,139.922,0.688,0.631,0.383,0.127,Indie,Indie
+24.0,58,10.0,17.0,partly cloudy,1009.9,4,Autumn,6.5,inland,Cloudy,Indie,Good Thing (with Kehlani),Zedd,185.913,0.564,0.693,0.574,0.399,Indie,Indie
+24.0,73,14.0,38.0,partly cloudy,1017.76,2,Spring,7.5,coastal,Cloudy,Indie,Night Away (Dance) (feat. Tion Wayne),Tion Wayne,142.037,0.552,0.706,0.835,0.235,Indie,Indie
+16.0,74,5.0,49.0,partly cloudy,1015.72,1,Autumn,7.5,inland,Cloudy,Indie,"Survive (feat. Emeli Sandé, Gucci Mane)",Don Diablo,99.565,0.772,0.585,0.364,0.714,Indie,Indie
+15.0,63,9.5,26.0,partly cloudy,1013.94,1,Winter,8.0,coastal,Cloudy,Indie,Balazul,Teto,110.077,0.458,0.843,0.772,0.31,Indie,Indie
+26.0,72,3.0,36.0,partly cloudy,1012.65,2,Winter,8.0,mountain,Cloudy,Indie,Camionero (Caminhoneiro) [Gentle On My Mind],Roberto Carlos,83.288,0.572,0.5,0.513,0.562,Indie,Indie
+26.0,50,3.0,20.0,partly cloudy,1008.81,1,Summer,5.5,inland,Cloudy,Indie,...& On,Erykah Badu,83.417,0.343,0.78,0.724,0.413,Indie,Indie
+21.0,67,6.0,40.0,partly cloudy,1014.39,3,Autumn,6.5,coastal,Cloudy,Indie,Lean On Me,Cheat Codes,101.829,0.738,0.686,0.45,0.0703,Indie,Indie
+29.0,54,11.5,22.0,partly cloudy,1005.23,3,Spring,8.5,coastal,Cloudy,Indie,Memphis,Money Man,130.058,0.511,0.803,0.769,0.159,Indie,Indie
+30.0,71,10.5,22.0,partly cloudy,1007.99,3,Spring,8.5,coastal,Cloudy,Indie,Red Red Wine,UB40,89.157,0.363,0.814,0.842,0.00614,Indie,Indie
+24.0,61,14.5,31.0,partly cloudy,1008.44,3,Winter,6.0,mountain,Cloudy,Indie,RampartRange,BONES,170.109,0.407,0.847,0.476,0.00303,Indie,Indie
+17.0,72,9.5,45.0,partly cloudy,1005.29,4,Summer,8.0,mountain,Cloudy,Indie,Cherish You,Mikky Ekko,102.694,0.573,0.641,0.12,0.0208,Indie,Indie
+19.0,67,0.0,47.0,partly cloudy,1012.54,2,Summer,6.0,inland,Cloudy,Indie,Tu,Marca MP,72.338,0.409,0.518,0.764,0.444,Indie,Indie
+15.0,65,5.0,10.0,partly cloudy,1009.5,4,Winter,6.5,mountain,Cloudy,Indie,Night Away (Dance) (feat. Tion Wayne),Tion Wayne,142.037,0.552,0.706,0.835,0.235,Indie,Indie
+26.0,71,14.0,17.0,partly cloudy,1002.67,3,Autumn,8.0,inland,Cloudy,Indie,Jesus Just Left Chicago - 2006 Remaster,ZZ Top,215.918,0.598,0.34,0.697,0.0853,Indie,Indie
+22.0,77,13.5,47.0,partly cloudy,1008.99,4,Autumn,6.0,inland,Cloudy,Indie,Tomorrow We Fight,Tommee Profitt,124.92,0.501,0.534,0.352,0.127,Indie,Indie
+25.0,71,7.5,38.0,partly cloudy,1001.02,1,Winter,7.0,mountain,Cloudy,Indie,Smooth Operator - Single Version,Sade,119.336,0.58,0.734,0.962,0.238,Indie,Indie
+28.0,56,8.5,12.0,partly cloudy,1013.53,1,Winter,7.5,coastal,Cloudy,Indie,Con Muchas Ganas (En Vivo),Tony Aguirre,120.188,0.543,0.782,0.79,0.496,Indie,Indie
+21.0,72,10.5,20.0,partly cloudy,1012.04,3,Autumn,6.5,inland,Cloudy,Indie,Simply Beautiful,Al Green,147.066,0.224,0.523,0.476,0.587,Indie,Indie
+15.0,69,13.0,40.0,partly cloudy,1005.58,2,Spring,6.5,coastal,Cloudy,Indie,Cherish You,Mikky Ekko,102.694,0.573,0.641,0.12,0.0208,Indie,Indie
+15.0,63,13.0,39.0,partly cloudy,1007.17,3,Autumn,7.5,mountain,Cloudy,Indie,WHEN SPARKS FLY,Vince Staples,161.721,0.782,0.699,0.227,0.00664,Indie,Indie
+26.0,54,8.0,26.0,partly cloudy,1011.49,2,Summer,7.5,inland,Cloudy,Indie,Memphis,Money Man,130.058,0.511,0.803,0.769,0.159,Indie,Indie
+20.0,75,5.0,11.0,partly cloudy,1007.74,2,Summer,5.5,coastal,Cloudy,Indie,Gotta Go My Own Way,Zac Efron,88.995,0.692,0.555,0.313,0.0864,Indie,Indie
+18.0,54,12.0,48.0,partly cloudy,1005.32,4,Autumn,5.0,coastal,Cloudy,Indie,La Vuelta Al Mundo,Calle 13,124.974,0.538,0.748,0.779,0.159,Indie,Indie
+30.0,71,4.5,23.0,partly cloudy,1015.1,1,Autumn,9.0,coastal,Cloudy,Indie,Tout oublier,Angèle,105.005,0.542,0.692,0.285,0.493,Indie,Indie
+22.0,54,12.0,33.0,partly cloudy,1006.22,4,Spring,8.0,mountain,Cloudy,Indie,Spending My Time,Roxette,170.549,0.574,0.42,0.218,0.238,Indie,Indie
+30.0,107,6.0,75.0,partly cloudy,1016.39,6,Winter,0.5,inland,Cloudy,Indie,Lean On Me,Cheat Codes,101.829,0.738,0.686,0.45,0.0703,Indie,Indie
+18.0,59,2.5,21.0,partly cloudy,1007.16,3,Spring,8.5,inland,Cloudy,Indie,Homesick,Noah Kahan,169.955,0.643,0.503,0.43,0.0261,Indie,Indie
+16.0,63,10.5,29.0,partly cloudy,1013.99,2,Spring,8.5,coastal,Cloudy,Indie,West Coast,OneRepublic,134.057,0.699,0.685,0.884,0.317,Indie,Indie
+25.0,66,6.5,65.0,cloudy,1045.09,7,Autumn,5.0,mountain,Cloudy,Indie,...& On,Erykah Badu,83.417,0.343,0.78,0.724,0.413,Indie,Indie
+22.0,61,8.5,13.0,partly cloudy,1009.6,2,Spring,6.5,inland,Cloudy,Indie,Lean On Me,Cheat Codes,101.829,0.738,0.686,0.45,0.0703,Indie,Indie
+29.0,59,8.5,46.0,partly cloudy,1013.21,1,Summer,7.0,mountain,Cloudy,Indie,Come Closer to Me,Ben E. King,105.88,0.468,0.483,0.794,0.572,Indie,Indie
+27.0,54,7.0,11.0,partly cloudy,1015.78,2,Summer,6.0,coastal,Cloudy,Indie,Adiós Amor,Christian Nodal,177.732,0.431,0.433,0.722,0.169,Indie,Indie
+16.0,54,13.5,23.0,partly cloudy,1004.39,1,Spring,6.5,mountain,Cloudy,Indie,Chlorine,Twenty One Pilots,90.009,0.674,0.609,0.315,0.0735,Indie,Indie
+25.0,72,13.0,36.0,partly cloudy,1012.73,3,Summer,6.5,coastal,Cloudy,Indie,Save The World,Swedish House Mafia,126.879,0.665,0.507,0.4,0.0144,Indie,Indie
+26.0,72,2.5,29.0,partly cloudy,1006.14,2,Autumn,5.0,inland,Cloudy,Indie,Homesick,Noah Kahan,169.955,0.643,0.503,0.43,0.0261,Indie,Indie
+15.0,68,5.0,39.0,partly cloudy,1015.45,1,Autumn,7.0,mountain,Cloudy,Indie,Cherish You,Mikky Ekko,102.694,0.573,0.641,0.12,0.0208,Indie,Indie
+21.0,75,3.5,41.0,partly cloudy,1017.74,2,Winter,8.0,mountain,Cloudy,Indie,Aléjate de Mí,Camila,145.772,0.536,0.464,0.252,0.159,Indie,Indie
+27.0,50,9.0,19.0,partly cloudy,1001.43,2,Spring,7.5,inland,Cloudy,Indie,Save The World,Swedish House Mafia,126.879,0.665,0.507,0.4,0.0144,Indie,Indie
+15.0,79,0.0,39.0,partly cloudy,1015.32,4,Summer,6.0,coastal,Cloudy,Indie,...& On,Erykah Badu,83.417,0.343,0.78,0.724,0.413,Indie,Indie
+25.0,77,12.5,28.0,partly cloudy,1000.17,4,Winter,5.5,mountain,Cloudy,Indie,La Vuelta Al Mundo,Calle 13,124.974,0.538,0.748,0.779,0.159,Indie,Indie
+23.0,76,7.0,43.0,partly cloudy,1005.05,3,Winter,7.0,inland,Cloudy,Indie,Bachata Rosa,Juan Luis Guerra 4.40,116.484,0.651,0.628,0.579,0.442,Indie,Indie
+21.0,56,0.5,40.0,partly cloudy,1019.5,3,Spring,6.5,mountain,Cloudy,Indie,La Vuelta Al Mundo,Calle 13,124.974,0.538,0.748,0.779,0.159,Indie,Indie
+19.0,63,4.0,43.0,partly cloudy,1012.4,4,Spring,5.5,mountain,Cloudy,Indie,Bachata Rosa,Juan Luis Guerra 4.40,116.484,0.651,0.628,0.579,0.442,Indie,Indie
+17.0,71,10.0,32.0,partly cloudy,1009.67,1,Spring,9.0,inland,Cloudy,Indie,Smooth Operator - Single Version,Sade,119.336,0.58,0.734,0.962,0.238,Indie,Indie
+17.0,66,6.5,21.0,partly cloudy,1014.07,4,Summer,5.5,mountain,Cloudy,Indie,Photograph,Nickelback,145.916,0.876,0.515,0.385,0.000932,Indie,Indie
+17.0,70,5.5,16.0,partly cloudy,1014.79,1,Summer,7.0,inland,Cloudy,Indie,Jesus Just Left Chicago - 2006 Remaster,ZZ Top,215.918,0.598,0.34,0.697,0.0853,Indie,Indie
+20.0,60,7.5,37.0,partly cloudy,1009.62,2,Summer,8.5,mountain,Cloudy,Indie,I Wanna Get High,Cypress Hill,81.936,0.525,0.734,0.332,0.0773,Indie,Indie
+15.0,68,8.5,49.0,partly cloudy,1013.08,1,Winter,6.0,coastal,Cloudy,Indie,Algo Está Cambiando,Bomba Estéreo,110.056,0.61,0.537,0.0501,0.626,Indie,Indie
+19.0,68,7.0,48.0,partly cloudy,1010.43,1,Spring,6.5,inland,Cloudy,Indie,Young Right Now,Robin Schulz,123.039,0.708,0.539,0.381,0.0129,Indie,Indie
+19.0,78,10.5,16.0,partly cloudy,1018.01,3,Winter,5.0,inland,Cloudy,Indie,Kesariya,Amitabh Bhattacharya,94.009,0.574,0.577,0.436,0.572,Indie,Indie
+22.0,56,3.5,18.0,partly cloudy,1001.16,3,Autumn,8.5,mountain,Cloudy,Indie,Come Closer to Me,Ben E. King,105.88,0.468,0.483,0.794,0.572,Indie,Indie
+24.0,101,27.5,86.0,partly cloudy,1007.51,14,Summer,3.0,coastal,Cloudy,Indie,Balazul,Teto,110.077,0.458,0.843,0.772,0.31,Indie,Indie
+25.0,63,3.5,24.0,partly cloudy,1009.41,3,Summer,8.5,mountain,Cloudy,Indie,Rock N Roll (feat. Kanye West & Kid Cudi),Pusha T,156.141,0.783,0.687,0.359,0.0526,Indie,Indie
+17.0,71,10.0,32.0,partly cloudy,1009.67,1,Spring,9.0,inland,Cloudy,Indie,Frío,Nicki Nicole,179.966,0.614,0.633,0.544,0.0595,Indie,Indie
+16.0,60,4.5,48.0,partly cloudy,1002.12,1,Autumn,6.5,mountain,Cloudy,Indie,Come Closer to Me,Ben E. King,105.88,0.468,0.483,0.794,0.572,Indie,Indie
+30.0,78,13.0,16.0,partly cloudy,1003.43,2,Autumn,6.5,inland,Cloudy,Indie,Memphis,Money Man,130.058,0.511,0.803,0.769,0.159,Indie,Indie
+30.0,61,12.0,20.0,partly cloudy,1018.24,1,Autumn,5.5,coastal,Cloudy,Indie,Por Hacerme el Bueno,Bacilos,98.01,0.79,0.697,0.843,0.0171,Indie,Indie
+15.0,52,0.0,31.0,partly cloudy,1006.72,3,Autumn,5.5,mountain,Cloudy,Indie,Camionero (Caminhoneiro) [Gentle On My Mind],Roberto Carlos,83.288,0.572,0.5,0.513,0.562,Indie,Indie
+15.0,58,11.5,42.0,partly cloudy,1006.38,2,Summer,8.5,mountain,Cloudy,Indie,"Ek Zindagi (From ""Angrezi Medium"")",Sachin-Jigar,110.027,0.609,0.688,0.627,0.0706,Indie,Indie
+26.0,63,5.5,17.0,partly cloudy,1008.04,4,Summer,6.5,inland,Cloudy,Indie,Algo Está Cambiando,Bomba Estéreo,110.056,0.61,0.537,0.0501,0.626,Indie,Indie
+26.0,64,4.5,23.0,partly cloudy,1002.01,2,Spring,5.5,coastal,Cloudy,Indie,Kesariya,Amitabh Bhattacharya,94.009,0.574,0.577,0.436,0.572,Indie,Indie
+18.0,75,11.0,19.0,partly cloudy,1010.02,1,Spring,7.5,mountain,Cloudy,Indie,Te Comencé a Querer,"Tito ""El Bambino""",129.982,0.53,0.809,0.907,0.115,Indie,Indie
+15.0,51,14.0,44.0,partly cloudy,1006.17,2,Summer,7.5,mountain,Cloudy,Indie,Algo Está Cambiando,Bomba Estéreo,110.056,0.61,0.537,0.0501,0.626,Indie,Indie
+22.0,76,1.5,11.0,partly cloudy,1014.14,4,Spring,7.5,coastal,Cloudy,Indie,You Ain't Mine (feat. Popcaan),Kyla,103.942,0.846,0.681,0.434,0.0181,Indie,Indie
+22.0,56,0.5,29.0,partly cloudy,1019.41,1,Spring,7.0,inland,Cloudy,Indie,"How Long - From""Euphoria"" An HBO Original Series",Tove Lo,97.025,0.687,0.668,0.468,0.0157,Indie,Indie
+16.0,57,4.5,43.0,partly cloudy,1004.93,4,Spring,6.0,coastal,Cloudy,Indie,Frío,Nicki Nicole,179.966,0.614,0.633,0.544,0.0595,Indie,Indie
+28.0,64,2.5,17.0,partly cloudy,1013.27,1,Autumn,6.0,inland,Cloudy,Indie,RampartRange,BONES,170.109,0.407,0.847,0.476,0.00303,Indie,Indie
+27.0,75,21.0,70.0,partly cloudy,1000.86,6,Spring,4.5,coastal,Cloudy,Indie,These Nights,Loud Luxury,120.027,0.714,0.643,0.205,0.00444,Indie,Indie
+24.0,67,1.5,26.0,partly cloudy,1019.73,2,Winter,5.0,mountain,Cloudy,Indie,Come Closer to Me,Ben E. King,105.88,0.468,0.483,0.794,0.572,Indie,Indie
+30.0,57,13.5,17.0,partly cloudy,1013.29,4,Autumn,6.5,inland,Cloudy,Indie,RampartRange,BONES,170.109,0.407,0.847,0.476,0.00303,Indie,Indie
+28.0,54,1.0,41.0,partly cloudy,1014.57,1,Winter,6.0,coastal,Cloudy,Indie,Bachata Rosa,Juan Luis Guerra 4.40,116.484,0.651,0.628,0.579,0.442,Indie,Indie
+25.0,59,4.0,48.0,partly cloudy,1018.44,3,Winter,7.0,mountain,Cloudy,Indie,Rock N Roll (feat. Kanye West & Kid Cudi),Pusha T,156.141,0.783,0.687,0.359,0.0526,Indie,Indie
+20.0,50,11.5,43.0,partly cloudy,1013.21,1,Winter,6.0,mountain,Cloudy,Indie,Con Muchas Ganas (En Vivo),Tony Aguirre,120.188,0.543,0.782,0.79,0.496,Indie,Indie
+30.0,76,11.5,42.0,partly cloudy,1007.52,2,Summer,5.5,mountain,Cloudy,Indie,Homesick,Noah Kahan,169.955,0.643,0.503,0.43,0.0261,Indie,Indie
+17.0,98,18.0,90.0,partly cloudy,1007.51,7,Spring,5.5,coastal,Cloudy,Indie,RampartRange,BONES,170.109,0.407,0.847,0.476,0.00303,Indie,Indie
+21.0,76,11.5,30.0,partly cloudy,1003.34,3,Winter,6.0,inland,Cloudy,Indie,"Survive (feat. Emeli Sandé, Gucci Mane)",Don Diablo,99.565,0.772,0.585,0.364,0.714,Indie,Indie
+16.0,74,5.0,49.0,partly cloudy,1015.72,1,Autumn,7.5,inland,Cloudy,Indie,West Coast,OneRepublic,134.057,0.699,0.685,0.884,0.317,Indie,Indie
+17.0,76,2.0,40.0,partly cloudy,1017.61,2,Spring,6.0,coastal,Cloudy,Indie,Balazul,Teto,110.077,0.458,0.843,0.772,0.31,Indie,Indie
+21.0,69,9.0,18.0,partly cloudy,1013.76,3,Spring,5.5,mountain,Cloudy,Indie,Good Thing (with Kehlani),Zedd,185.913,0.564,0.693,0.574,0.399,Indie,Indie
+26.0,71,4.0,39.0,partly cloudy,1011.13,4,Spring,6.0,coastal,Cloudy,Indie,You Ain't Mine (feat. Popcaan),Kyla,103.942,0.846,0.681,0.434,0.0181,Indie,Indie
+29.0,59,3.0,22.0,partly cloudy,1002.15,4,Spring,7.0,coastal,Cloudy,Indie,Red Red Wine,UB40,89.157,0.363,0.814,0.842,0.00614,Indie,Indie
+28.0,58,8.0,30.0,partly cloudy,1012.78,3,Spring,8.0,mountain,Cloudy,Indie,Tu,Marca MP,72.338,0.409,0.518,0.764,0.444,Indie,Indie
+16.0,77,14.5,42.0,partly cloudy,1019.1,2,Summer,8.0,mountain,Cloudy,Indie,Tout oublier,Angèle,105.005,0.542,0.692,0.285,0.493,Indie,Indie
+24.0,78,11.5,14.0,partly cloudy,1009.36,4,Spring,8.0,mountain,Cloudy,Indie,These Nights,Loud Luxury,120.027,0.714,0.643,0.205,0.00444,Indie,Indie
+15.0,51,14.0,44.0,partly cloudy,1006.17,2,Summer,7.5,mountain,Cloudy,Indie,"Aane Maadi Heluteeni - From ""Guru Shishyaru""",Vijay Prakash,140.053,0.696,0.553,0.602,0.58,Indie,Indie
+27.0,59,3.0,41.0,partly cloudy,1010.87,1,Summer,6.0,coastal,Cloudy,Indie,Come Closer to Me,Ben E. King,105.88,0.468,0.483,0.794,0.572,Indie,Indie
+28.0,59,13.0,25.0,partly cloudy,1010.5,3,Summer,8.0,coastal,Cloudy,Indie,Night Away (Dance) (feat. Tion Wayne),Tion Wayne,142.037,0.552,0.706,0.835,0.235,Indie,Indie
+28.0,72,4.0,46.0,partly cloudy,1017.95,4,Autumn,7.0,inland,Cloudy,Indie,Homesick,Noah Kahan,169.955,0.643,0.503,0.43,0.0261,Indie,Indie
+27.0,76,10.5,46.0,partly cloudy,1014.42,2,Winter,7.5,coastal,Cloudy,Indie,Spending My Time,Roxette,170.549,0.574,0.42,0.218,0.238,Indie,Indie
+25.0,61,3.5,28.0,partly cloudy,1001.3,1,Winter,8.0,inland,Cloudy,Indie,Bachata Rosa,Juan Luis Guerra 4.40,116.484,0.651,0.628,0.579,0.442,Indie,Indie
+18.0,69,12.0,38.0,partly cloudy,1009.3,3,Spring,7.5,coastal,Cloudy,Indie,"How Long - From""Euphoria"" An HBO Original Series",Tove Lo,97.025,0.687,0.668,0.468,0.0157,Indie,Indie
+21.0,76,2.0,35.0,partly cloudy,1010.1,4,Summer,8.5,coastal,Cloudy,Indie,Frío,Nicki Nicole,179.966,0.614,0.633,0.544,0.0595,Indie,Indie
+22.0,56,3.5,18.0,partly cloudy,1001.16,3,Autumn,8.5,mountain,Cloudy,Indie,City Girls,YNW Melly,139.922,0.688,0.631,0.383,0.127,Indie,Indie
+15.0,53,4.5,13.0,partly cloudy,1008.33,2,Autumn,9.0,coastal,Cloudy,Indie,You Ain't Mine (feat. Popcaan),Kyla,103.942,0.846,0.681,0.434,0.0181,Indie,Indie
+23.0,52,1.0,36.0,partly cloudy,1017.92,1,Spring,8.5,mountain,Cloudy,Indie,Con Muchas Ganas (En Vivo),Tony Aguirre,120.188,0.543,0.782,0.79,0.496,Indie,Indie
+26.0,67,14.0,26.0,partly cloudy,1013.84,4,Winter,5.5,coastal,Cloudy,Indie,Tomorrow We Fight,Tommee Profitt,124.92,0.501,0.534,0.352,0.127,Indie,Indie
+15.0,68,9.5,42.0,partly cloudy,1009.05,2,Summer,7.0,inland,Cloudy,Indie,Rock N Roll (feat. Kanye West & Kid Cudi),Pusha T,156.141,0.783,0.687,0.359,0.0526,Indie,Indie
+13.0,68,0.0,18.0,overcast,1005.92,2,Autumn,8.0,inland,Cloudy,Jazz,Wild Irish Roses,Smino,86.947,0.295,0.639,0.634,0.554,Jazz,Jazz
+12.0,56,11.5,26.0,partly cloudy,1003.73,3,Winter,5.5,coastal,Cloudy,Jazz,Cry for Help,Rick Astley,89.913,0.435,0.567,0.545,0.561,Jazz,Jazz
+10.0,71,1.5,23.0,partly cloudy,1009.78,3,Summer,6.0,inland,Cloudy,Jazz,Se Acabo (En Vivo),Lenin Ramírez,83.133,0.364,0.593,0.652,0.515,Jazz,Jazz
+5.0,43,4.0,76.0,partly cloudy,1020.93,6,Winter,3.0,coastal,Cloudy,Jazz,Kapitel 16: Das große Gewitter (Folge 153),Benjamin Blümchen,78.274,0.335,0.673,0.469,0.511,Jazz,Jazz
+12.0,66,9.0,48.0,partly cloudy,1008.75,1,Autumn,5.0,mountain,Cloudy,Jazz,Son of a Preacher Man,Aretha Franklin,77.583,0.473,0.474,0.561,0.545,Jazz,Jazz
+11.0,64,9.0,22.0,overcast,1017.0,4,Autumn,8.0,mountain,Cloudy,Jazz,Mi Gata,Standly,94.994,0.372,0.862,0.494,0.554,Jazz,Jazz
+-4.0,35,3.0,58.0,partly cloudy,966.26,9,Summer,18.0,mountain,Cloudy,Jazz,Se Acabo (En Vivo),Lenin Ramírez,83.133,0.364,0.593,0.652,0.515,Jazz,Jazz
+14.0,58,0.0,49.0,partly cloudy,1016.07,4,Autumn,8.0,mountain,Cloudy,Jazz,Melliname,Harish Raghavendra,91.936,0.4,0.662,0.541,0.568,Jazz,Jazz
+10.0,77,12.0,14.0,partly cloudy,1001.0,4,Autumn,6.5,inland,Cloudy,Jazz,Hold On - Remastered 2010,John Lennon,83.383,0.21,0.684,0.681,0.538,Jazz,Jazz
+12.0,69,8.0,34.0,partly cloudy,1010.99,4,Autumn,7.0,inland,Cloudy,Jazz,Kapitel 16: Das große Gewitter (Folge 153),Benjamin Blümchen,78.274,0.335,0.673,0.469,0.511,Jazz,Jazz
+-20.0,59,12.5,64.0,cloudy,1143.28,13,Spring,2.5,coastal,Cloudy,Jazz,Heartbreak Anniversary,Giveon,89.087,0.465,0.449,0.543,0.524,Jazz,Jazz
+12.0,51,13.0,10.0,overcast,1005.57,4,Autumn,6.5,inland,Cloudy,Jazz,Venecia sin ti - Que c'est triste Venise,Charles Aznavour,81.763,0.33,0.268,0.66,0.522,Jazz,Jazz
+12.0,69,13.5,49.0,overcast,1017.42,1,Summer,8.0,inland,Cloudy,Jazz,Pagtingin,Ben&Ben,95.049,0.42,0.669,0.523,0.506,Jazz,Jazz
+14.0,71,10.5,17.0,partly cloudy,1005.21,4,Summer,6.5,mountain,Cloudy,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+10.0,73,4.5,48.0,partly cloudy,1004.36,1,Autumn,6.0,inland,Cloudy,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+12.0,78,5.5,39.0,partly cloudy,1013.61,2,Winter,8.5,coastal,Cloudy,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 06,Fünf Freunde,84.97,0.391,0.585,0.541,0.59,Jazz,Jazz
+12.0,64,9.0,14.0,partly cloudy,1015.82,2,Winter,8.0,inland,Cloudy,Jazz,Just the Two of Us,"Grover Washington, Jr.",95.77,0.488,0.802,0.624,0.572,Jazz,Jazz
+-4.0,51,1.5,40.0,overcast,1136.61,4,Winter,4.0,coastal,Cloudy,Jazz,Venecia sin ti - Que c'est triste Venise,Charles Aznavour,81.763,0.33,0.268,0.66,0.522,Jazz,Jazz
+10.0,75,11.5,13.0,overcast,1018.93,2,Spring,8.5,mountain,Cloudy,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",Rochak Kohli,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+14.0,72,13.5,40.0,partly cloudy,1017.03,3,Autumn,8.0,mountain,Cloudy,Jazz,Life,Hamza,84.499,0.497,0.554,0.459,0.554,Jazz,Jazz
+14.0,66,10.0,41.0,partly cloudy,1004.91,1,Autumn,7.5,coastal,Cloudy,Jazz,Kapitel 1.2 - Der Kaiser von Dallas,Peter Groeger,89.514,0.271,0.657,0.803,0.531,Jazz,Jazz
+13.0,60,5.5,31.0,overcast,1019.03,2,Spring,5.5,inland,Cloudy,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 06,Fünf Freunde,84.97,0.391,0.585,0.541,0.59,Jazz,Jazz
+12.0,77,8.0,19.0,partly cloudy,1017.4,3,Spring,8.5,mountain,Cloudy,Jazz,Tengo Ganas,Andrés Cepeda,99.105,0.471,0.745,0.545,0.539,Jazz,Jazz
+11.0,75,14.5,36.0,overcast,1002.81,4,Summer,8.0,coastal,Cloudy,Jazz,comethru (with Bea Miller),Jeremy Zucker,94.024,0.192,0.757,0.595,0.572,Jazz,Jazz
+10.0,74,2.0,27.0,overcast,1008.1,3,Autumn,8.0,coastal,Cloudy,Jazz,Diferentão - Ensaio Aberto,Dilsinho,92.994,0.465,0.788,0.894,0.503,Jazz,Jazz
+-20.0,24,8.5,12.0,partly cloudy,870.06,12,Winter,15.5,inland,Cloudy,Jazz,comethru (with Bea Miller),Jeremy Zucker,94.024,0.192,0.757,0.595,0.572,Jazz,Jazz
+10.0,79,11.0,27.0,partly cloudy,1000.37,4,Winter,6.0,inland,Cloudy,Jazz,April,Fiersa Besari,79.752,0.466,0.399,0.573,0.587,Jazz,Jazz
+13.0,84,23.5,90.0,overcast,1000.1,13,Summer,5.0,inland,Cloudy,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+12.0,65,6.5,13.0,partly cloudy,1010.57,1,Winter,7.5,mountain,Cloudy,Jazz,Tengo Ganas,Andrés Cepeda,99.105,0.471,0.745,0.545,0.539,Jazz,Jazz
+8.0,90,1.5,70.0,partly cloudy,1011.19,10,Spring,7.5,mountain,Cloudy,Jazz,Son of a Preacher Man,Aretha Franklin,77.583,0.473,0.474,0.561,0.545,Jazz,Jazz
+10.0,79,11.0,27.0,partly cloudy,1000.37,4,Winter,6.0,inland,Cloudy,Jazz,Grandma's Hands,Bill Withers,82.366,0.312,0.731,0.578,0.593,Jazz,Jazz
+-2.0,71,8.5,85.0,overcast,973.84,12,Winter,16.0,coastal,Cloudy,Jazz,Queen Tings,Masego,88.006,0.461,0.818,0.532,0.598,Jazz,Jazz
+13.0,59,5.0,15.0,overcast,1005.92,4,Autumn,7.5,inland,Cloudy,Jazz,"Please, Please, Please, Let Me Get What I Want - 2011 Remaster",The Smiths,91.581,0.468,0.241,0.451,0.534,Jazz,Jazz
+10.0,55,3.5,22.0,partly cloudy,1003.76,3,Spring,7.0,inland,Cloudy,Jazz,Heartbreak Anniversary,Giveon,89.087,0.465,0.449,0.543,0.524,Jazz,Jazz
+14.0,53,10.0,29.0,partly cloudy,1018.91,1,Winter,8.5,coastal,Cloudy,Jazz,Fire on the Mountain - 2013 Remaster,Grateful Dead,76.669,0.461,0.788,0.906,0.528,Jazz,Jazz
+9.0,108,8.5,107.0,partly cloudy,1013.44,9,Summer,2.0,coastal,Cloudy,Jazz,Pagtingin,Ben&Ben,95.049,0.42,0.669,0.523,0.506,Jazz,Jazz
+13.0,75,2.0,48.0,overcast,1017.18,2,Winter,5.5,inland,Cloudy,Jazz,Traidora,La Joaqui,90.127,0.484,0.78,0.786,0.546,Jazz,Jazz
+-6.0,21,3.0,29.0,cloudy,979.31,7,Spring,6.5,coastal,Cloudy,Jazz,Son of a Preacher Man,Aretha Franklin,77.583,0.473,0.474,0.561,0.545,Jazz,Jazz
+10.0,64,10.0,27.0,partly cloudy,1013.33,1,Summer,8.5,inland,Cloudy,Jazz,Mary Es Mi Amor,Leo Dan,89.887,0.402,0.341,0.522,0.519,Jazz,Jazz
+10.0,73,1.5,15.0,partly cloudy,1015.05,3,Winter,8.0,coastal,Cloudy,Jazz,Con la Misma Piedra,Julio Iglesias,90.469,0.498,0.664,0.479,0.564,Jazz,Jazz
+10.0,51,4.5,31.0,partly cloudy,1008.56,4,Autumn,9.0,coastal,Cloudy,Jazz,Life,Hamza,84.499,0.497,0.554,0.459,0.554,Jazz,Jazz
+-20.0,64,15.0,25.0,partly cloudy,1184.26,3,Spring,1.0,inland,Cloudy,Jazz,Pagtingin,Ben&Ben,95.049,0.42,0.669,0.523,0.506,Jazz,Jazz
+14.0,71,5.5,32.0,partly cloudy,1011.82,1,Winter,6.0,inland,Cloudy,Jazz,Life,Hamza,84.499,0.497,0.554,0.459,0.554,Jazz,Jazz
+10.0,78,12.0,43.0,partly cloudy,1007.61,3,Winter,7.5,mountain,Cloudy,Jazz,Con la Misma Piedra,Julio Iglesias,90.469,0.498,0.664,0.479,0.564,Jazz,Jazz
+14.0,76,13.5,35.0,partly cloudy,1002.71,3,Spring,5.5,mountain,Cloudy,Jazz,"Please, Please, Please, Let Me Get What I Want - 2011 Remaster",The Smiths,91.581,0.468,0.241,0.451,0.534,Jazz,Jazz
+10.0,68,4.5,11.0,overcast,1000.84,2,Summer,8.0,mountain,Cloudy,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",Rochak Kohli,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+-18.0,49,9.0,87.0,partly cloudy,980.61,2,Summer,19.5,coastal,Cloudy,Jazz,Wonderful Christmastime,Pentatonix,70.026,0.483,0.692,0.698,0.503,Jazz,Jazz
+10.0,63,8.0,19.0,partly cloudy,1007.31,4,Summer,5.5,mountain,Cloudy,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",Rochak Kohli,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+14.0,61,6.5,20.0,partly cloudy,1003.82,4,Spring,5.5,inland,Cloudy,Jazz,Cry Baby,Janis Joplin,83.308,0.418,0.474,0.504,0.514,Jazz,Jazz
+13.0,103,15.5,93.0,partly cloudy,1009.3,3,Autumn,9.5,mountain,Cloudy,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 09,Fünf Freunde,86.661,0.328,0.628,0.582,0.577,Jazz,Jazz
+11.0,59,10.5,14.0,partly cloudy,1006.49,3,Winter,7.5,mountain,Cloudy,Jazz,Pa' Todo el Año,José Alfredo Jimenez,82.777,0.308,0.437,0.731,0.587,Jazz,Jazz
+14.0,56,8.5,27.0,overcast,1006.47,2,Autumn,6.5,mountain,Cloudy,Jazz,Son of a Preacher Man,Aretha Franklin,77.583,0.473,0.474,0.561,0.545,Jazz,Jazz
+12.0,53,0.5,28.0,partly cloudy,1014.91,1,Summer,6.5,coastal,Cloudy,Jazz,Pistoleros Famosos,Los Cadetes De Linares,97.488,0.49,0.743,0.959,0.522,Jazz,Jazz
+13.0,58,7.5,37.0,partly cloudy,1005.43,1,Autumn,5.5,coastal,Cloudy,Jazz,Con la Misma Piedra,Julio Iglesias,90.469,0.498,0.664,0.479,0.564,Jazz,Jazz
+10.0,71,11.5,39.0,partly cloudy,1013.32,1,Autumn,8.5,inland,Cloudy,Jazz,Melliname,Harish Raghavendra,91.936,0.4,0.662,0.541,0.568,Jazz,Jazz
+8.0,106,0.5,104.0,partly cloudy,1011.53,1,Spring,1.0,mountain,Cloudy,Jazz,Life,Hamza,84.499,0.497,0.554,0.459,0.554,Jazz,Jazz
+13.0,53,0.5,24.0,partly cloudy,1017.23,2,Spring,7.0,inland,Cloudy,Jazz,Pagtingin,Ben&Ben,95.049,0.42,0.669,0.523,0.506,Jazz,Jazz
+11.0,57,5.0,19.0,partly cloudy,1019.91,1,Summer,7.5,inland,Cloudy,Jazz,Hold On - Remastered 2010,John Lennon,83.383,0.21,0.684,0.681,0.538,Jazz,Jazz
+10.0,65,10.5,21.0,partly cloudy,1003.93,2,Spring,5.5,coastal,Cloudy,Jazz,Break It To Me Gently,Brenda Lee,92.032,0.26,0.539,0.492,0.588,Jazz,Jazz
+14.0,55,2.5,15.0,overcast,1017.92,3,Winter,7.5,inland,Cloudy,Jazz,Kapitel 2.2 - Der Kaiser von Dallas,Peter Groeger,82.862,0.351,0.478,0.7,0.546,Jazz,Jazz
+13.0,61,2.0,21.0,partly cloudy,1010.91,4,Spring,6.5,inland,Cloudy,Jazz,Strangers In The Night,Frank Sinatra,90.348,0.473,0.259,0.539,0.592,Jazz,Jazz
+12.0,53,7.0,22.0,partly cloudy,1012.93,3,Spring,5.5,mountain,Cloudy,Jazz,Melliname,Harish Raghavendra,91.936,0.4,0.662,0.541,0.568,Jazz,Jazz
+10.0,79,11.0,27.0,partly cloudy,1000.37,4,Winter,6.0,inland,Cloudy,Jazz,Wild Irish Roses,Smino,86.947,0.295,0.639,0.634,0.554,Jazz,Jazz
+12.0,53,9.5,19.0,partly cloudy,1003.07,1,Autumn,9.0,inland,Cloudy,Jazz,Life,Hamza,84.499,0.497,0.554,0.459,0.554,Jazz,Jazz
+-19.0,41,5.5,16.0,partly cloudy,1034.63,11,Autumn,18.0,mountain,Cloudy,Jazz,Every Night - 2011 Remaster,Paul McCartney,94.285,0.404,0.605,0.867,0.588,Jazz,Jazz
+14.0,76,13.5,35.0,partly cloudy,1002.71,3,Spring,5.5,mountain,Cloudy,Jazz,Mi Gata,Standly,94.994,0.372,0.862,0.494,0.554,Jazz,Jazz
+11.0,62,2.5,47.0,partly cloudy,1001.87,1,Winter,8.5,mountain,Cloudy,Jazz,Se Acabo (En Vivo),Lenin Ramírez,83.133,0.364,0.593,0.652,0.515,Jazz,Jazz
+13.0,70,6.0,31.0,partly cloudy,1005.2,4,Summer,5.5,coastal,Cloudy,Jazz,Vete Ya,Valentín Elizalde,88.018,0.323,0.811,0.764,0.504,Jazz,Jazz
+13.0,76,0.0,12.0,partly cloudy,1006.38,3,Spring,5.5,inland,Cloudy,Jazz,Melliname,Harish Raghavendra,91.936,0.4,0.662,0.541,0.568,Jazz,Jazz
+11.0,67,1.0,28.0,partly cloudy,1019.25,1,Autumn,6.5,mountain,Cloudy,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+4.0,57,7.0,62.0,partly cloudy,1045.58,9,Winter,13.5,inland,Cloudy,Jazz,Mi Gata,Standly,94.994,0.372,0.862,0.494,0.554,Jazz,Jazz
+11.0,75,9.0,15.0,partly cloudy,1018.23,2,Autumn,9.0,mountain,Cloudy,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 09,Fünf Freunde,86.661,0.328,0.628,0.582,0.577,Jazz,Jazz
+12.0,60,8.0,29.0,partly cloudy,1013.52,1,Winter,6.5,coastal,Cloudy,Jazz,Traidora,La Joaqui,90.127,0.484,0.78,0.786,0.546,Jazz,Jazz
+12.0,52,8.5,31.0,partly cloudy,1010.48,4,Spring,8.5,coastal,Cloudy,Jazz,Mary Es Mi Amor,Leo Dan,89.887,0.402,0.341,0.522,0.519,Jazz,Jazz
+12.0,42,3.0,43.0,partly cloudy,1183.87,5,Autumn,12.5,coastal,Cloudy,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",Neha Kakkar,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+11.0,56,10.5,46.0,overcast,1006.74,4,Summer,8.5,inland,Cloudy,Jazz,Mary Es Mi Amor,Leo Dan,89.887,0.402,0.341,0.522,0.519,Jazz,Jazz
+13.0,79,5.0,30.0,partly cloudy,1005.6,2,Summer,9.0,coastal,Cloudy,Jazz,Life,Hamza,84.499,0.497,0.554,0.459,0.554,Jazz,Jazz
+12.0,89,3.0,91.0,overcast,1018.46,3,Spring,4.5,mountain,Cloudy,Jazz,Con la Misma Piedra,Julio Iglesias,90.469,0.498,0.664,0.479,0.564,Jazz,Jazz
+11.0,68,3.5,31.0,partly cloudy,902.53,8,Winter,9.0,coastal,Cloudy,Jazz,Heartbreak Anniversary,Giveon,89.087,0.465,0.449,0.543,0.524,Jazz,Jazz
+14.0,76,11.0,35.0,partly cloudy,1009.43,1,Autumn,6.0,coastal,Cloudy,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 06,Fünf Freunde,84.97,0.391,0.585,0.541,0.59,Jazz,Jazz
+13.0,71,9.0,41.0,partly cloudy,1019.47,1,Summer,8.0,inland,Cloudy,Jazz,Kapitel 1.2 - Der Kaiser von Dallas,Peter Groeger,89.514,0.271,0.657,0.803,0.531,Jazz,Jazz
+11.0,65,0.5,17.0,partly cloudy,1014.35,2,Summer,7.5,mountain,Cloudy,Jazz,Grandma's Hands,Bill Withers,82.366,0.312,0.731,0.578,0.593,Jazz,Jazz
+13.0,79,13.5,35.0,partly cloudy,1010.21,3,Summer,7.0,mountain,Cloudy,Jazz,Vete Ya,Valentín Elizalde,88.018,0.323,0.811,0.764,0.504,Jazz,Jazz
+10.0,53,14.0,43.0,partly cloudy,1003.53,1,Spring,7.5,inland,Cloudy,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+5.0,24,4.5,74.0,overcast,1129.82,11,Winter,7.0,coastal,Cloudy,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+10.0,57,13.0,34.0,partly cloudy,1012.71,2,Spring,5.0,coastal,Cloudy,Jazz,Kapitel 2.2 - Der Kaiser von Dallas,Peter Groeger,82.862,0.351,0.478,0.7,0.546,Jazz,Jazz
+-1.0,41,3.5,12.0,cloudy,1126.99,10,Spring,6.0,coastal,Cloudy,Jazz,Vete Ya,Valentín Elizalde,88.018,0.323,0.811,0.764,0.504,Jazz,Jazz
+11.0,108,29.0,109.0,partly cloudy,1004.96,7,Autumn,5.5,coastal,Cloudy,Jazz,Still Beating,Mac DeMarco,78.477,0.496,0.709,0.469,0.581,Jazz,Jazz
+13.0,52,11.5,44.0,partly cloudy,1003.47,3,Summer,8.5,coastal,Cloudy,Jazz,Cry for Help,Rick Astley,89.913,0.435,0.567,0.545,0.561,Jazz,Jazz
+10.0,54,9.0,25.0,partly cloudy,1000.79,4,Spring,8.0,mountain,Cloudy,Jazz,"Please, Please, Please, Let Me Get What I Want - 2011 Remaster",The Smiths,91.581,0.468,0.241,0.451,0.534,Jazz,Jazz
+-9.0,43,10.0,20.0,cloudy,1189.22,13,Winter,10.5,inland,Cloudy,Jazz,April,Fiersa Besari,79.752,0.466,0.399,0.573,0.587,Jazz,Jazz
+10.0,78,13.5,35.0,partly cloudy,1001.98,2,Autumn,5.5,inland,Cloudy,Jazz,Return of the Mack - A Capella,Mark Morrison,93.89,0.198,0.686,0.837,0.576,Jazz,Jazz
+13.0,77,11.0,45.0,overcast,1019.16,1,Winter,8.5,coastal,Cloudy,Jazz,Mary Es Mi Amor,Leo Dan,89.887,0.402,0.341,0.522,0.519,Jazz,Jazz
+10.0,72,13.5,40.0,partly cloudy,1018.15,2,Summer,9.0,mountain,Cloudy,Jazz,Son of a Preacher Man,Aretha Franklin,77.583,0.473,0.474,0.561,0.545,Jazz,Jazz
+11.0,56,3.5,23.0,partly cloudy,1011.76,3,Summer,6.5,coastal,Cloudy,Jazz,Hold On - Remastered 2010,John Lennon,83.383,0.21,0.684,0.681,0.538,Jazz,Jazz
+12.0,66,5.5,27.0,partly cloudy,1003.07,2,Winter,8.0,mountain,Cloudy,Jazz,Thank You - (Acoustic) [Live],Dido,79.548,0.407,0.539,0.614,0.587,Jazz,Jazz
+14.0,69,6.5,49.0,partly cloudy,1019.47,3,Winter,6.5,coastal,Cloudy,Jazz,Pistoleros Famosos,Los Cadetes De Linares,97.488,0.49,0.743,0.959,0.522,Jazz,Jazz
+-13.0,32,0.5,59.0,partly cloudy,1001.18,12,Summer,1.0,mountain,Cloudy,Jazz,Diferentão - Ensaio Aberto,Dilsinho,92.994,0.465,0.788,0.894,0.503,Jazz,Jazz
+0.0,50,11.5,82.0,cloudy,822.4,8,Spring,15.5,coastal,Cloudy,Jazz,I'm Not The Only One,Sam Smith,82.001,0.485,0.677,0.493,0.529,Jazz,Jazz
+14.0,76,13.5,35.0,partly cloudy,1002.71,3,Spring,5.5,mountain,Cloudy,Jazz,Pagtingin,Ben&Ben,95.049,0.42,0.669,0.523,0.506,Jazz,Jazz
+33.0,58,9.5,43.0,overcast,1006.37,2,Autumn,7.5,mountain,Cloudy,Pop,Cruise,Florida Georgia Line,148.0,0.948,0.457,0.878,0.0191,Pop,Pop
+73.0,108,16.5,102.0,partly cloudy,1002.52,4,Winter,2.5,inland,Cloudy,Pop,In Between Days - 2006 Remaster,The Cure,142.592,0.83,0.541,0.711,0.109,Pop,Pop
+67.0,105,17.5,80.0,partly cloudy,1013.99,0,Summer,3.5,coastal,Cloudy,Pop,London Calling - Remastered,The Clash,133.769,0.801,0.651,0.776,0.123,Pop,Pop
+31.0,94,25.0,92.0,partly cloudy,1013.64,10,Winter,9.0,mountain,Cloudy,Pop,Should've Been A Cowboy,Toby Keith,133.839,0.793,0.585,0.732,0.351,Pop,Pop
+31.0,74,13.5,35.0,overcast,1004.01,4,Winter,7.0,inland,Cloudy,Pop,Blaues Licht,RAF Camora,144.953,0.828,0.819,0.693,0.39,Pop,Pop
+65.0,83,16.5,86.0,partly cloudy,1012.01,5,Spring,9.0,mountain,Cloudy,Pop,Loco,Pesado,136.119,0.71,0.771,0.962,0.112,Pop,Pop
+47.0,108,8.0,94.0,overcast,1003.87,3,Summer,10.5,mountain,Cloudy,Pop,151 Rum,JID,129.983,0.867,0.756,0.666,0.155,Pop,Pop
+32.0,61,13.5,47.0,partly cloudy,1003.38,4,Summer,5.5,coastal,Cloudy,Pop,Traición,Miranda!,132.006,0.899,0.769,0.863,0.0383,Pop,Pop
+32.0,63,6.0,41.0,partly cloudy,1005.1,4,Autumn,9.0,coastal,Cloudy,Pop,Make No Sense,YoungBoy Never Broke Again,154.904,0.733,0.876,0.962,0.0208,Pop,Pop
+33.0,56,9.5,46.0,overcast,1007.42,3,Winter,6.0,mountain,Cloudy,Pop,TOMBOY,(G)I-DLE,124.032,0.87,0.755,0.645,0.00988,Pop,Pop
+34.0,52,7.0,13.0,overcast,1009.3,1,Summer,8.0,coastal,Cloudy,Pop,Saawariya (feat. Arjun Bijlani),Kumar Sanu,177.049,0.78,0.665,0.881,0.54,Pop,Pop
+34.0,62,4.0,37.0,partly cloudy,1007.04,3,Autumn,7.0,inland,Cloudy,Pop,Toxic,Britney Spears,143.04,0.838,0.774,0.924,0.0249,Pop,Pop
+32.0,77,12.0,34.0,overcast,1006.22,1,Winter,7.5,coastal,Cloudy,Pop,Manicomio,Cosculluela,180.051,0.75,0.761,0.83,0.021,Pop,Pop
+34.0,56,10.5,14.0,partly cloudy,1019.51,4,Winter,9.0,coastal,Cloudy,Pop,Me & U (feat. Kelsey),Majestic,125.002,0.924,0.636,0.85,0.00289,Pop,Pop
+33.0,67,5.5,16.0,overcast,1014.51,1,Autumn,6.5,mountain,Cloudy,Pop,The Reflex - Single Version; 2010 Remaster,Duran Duran,126.701,0.888,0.554,0.82,0.107,Pop,Pop
+31.0,70,8.0,42.0,overcast,1015.08,3,Autumn,6.5,inland,Cloudy,Pop,Copines,Aya Nakamura,180.027,0.787,0.701,0.904,0.27,Pop,Pop
+37.0,102,24.0,84.0,partly cloudy,1019.57,3,Spring,6.0,coastal,Cloudy,Pop,Bad Boy,Cascada,139.991,0.978,0.666,0.63,0.0149,Pop,Pop
+32.0,68,5.5,35.0,overcast,1004.95,2,Summer,6.5,inland,Cloudy,Pop,Delirious (Boneless) (feat. Kid Ink),Chris Lake,128.004,0.912,0.706,0.925,0.0195,Pop,Pop
+34.0,67,12.0,40.0,partly cloudy,1015.26,2,Summer,7.5,coastal,Cloudy,Pop,Make No Sense,YoungBoy Never Broke Again,154.904,0.733,0.876,0.962,0.0208,Pop,Pop
+31.0,56,1.5,15.0,partly cloudy,1007.09,2,Spring,7.5,inland,Cloudy,Pop,Cruise,Florida Georgia Line,148.0,0.948,0.457,0.878,0.0191,Pop,Pop
+33.0,58,3.5,14.0,overcast,1006.58,3,Spring,8.0,coastal,Cloudy,Pop,Copines,Aya Nakamura,180.027,0.787,0.701,0.904,0.27,Pop,Pop
+34.0,55,2.5,35.0,overcast,1002.57,1,Spring,9.0,mountain,Cloudy,Pop,Toxic,Britney Spears,143.04,0.838,0.774,0.924,0.0249,Pop,Pop
+32.0,61,11.0,26.0,overcast,1007.59,2,Summer,6.5,coastal,Cloudy,Pop,1979 - Remastered 2012,The Smashing Pumpkins,126.879,0.787,0.767,0.964,0.0163,Pop,Pop
+33.0,71,4.0,12.0,partly cloudy,1004.19,2,Winter,5.5,mountain,Cloudy,Pop,Take Me or Leave Me,Idina Menzel,175.043,0.763,0.457,0.87,0.318,Pop,Pop
+32.0,62,5.0,47.0,overcast,1016.26,1,Spring,5.0,mountain,Cloudy,Pop,Y.A.L.A.,M.I.A.,124.986,0.916,0.79,0.734,0.121,Pop,Pop
+47.0,41,5.0,98.0,overcast,978.26,14,Spring,19.5,coastal,Cloudy,Pop,A Second to Midnight,Kylie Minogue,122.014,0.764,0.803,0.614,0.0339,Pop,Pop
+34.0,78,1.0,25.0,partly cloudy,1018.06,2,Spring,7.5,inland,Cloudy,Pop,"Super Freaky Girl (with JT & BIA feat. Katie Got Bandz, Akbar V & Maliibu Mitch) - Queen Mix",BIA,132.938,0.772,0.874,0.9,0.1,Pop,Pop
+32.0,61,0.5,31.0,partly cloudy,1017.79,1,Summer,5.5,mountain,Cloudy,Pop,Chain My Heart,Bebe Rexha,123.992,0.849,0.663,0.722,0.0791,Pop,Pop
+33.0,60,14.0,16.0,partly cloudy,1003.77,4,Summer,7.0,mountain,Cloudy,Pop,Tanto,Jesse & Joy,143.942,0.772,0.76,0.604,0.42,Pop,Pop
+34.0,63,8.0,11.0,overcast,1002.09,2,Summer,8.5,inland,Cloudy,Pop,Greased Lightnin',John Travolta,159.94,0.849,0.579,0.926,0.144,Pop,Pop
+33.0,77,5.0,47.0,partly cloudy,1006.27,3,Autumn,5.0,coastal,Cloudy,Pop,Daddy Cool,Boney M.,124.431,0.777,0.763,0.929,0.281,Pop,Pop
+34.0,57,6.5,12.0,partly cloudy,1001.34,1,Autumn,9.0,coastal,Cloudy,Pop,A Second to Midnight,Kylie Minogue,122.014,0.764,0.803,0.614,0.0339,Pop,Pop
+32.0,54,14.0,28.0,overcast,1004.08,3,Winter,6.5,coastal,Cloudy,Pop,"World, Hold On",Bob Sinclar,127.011,0.889,0.727,0.656,0.0809,Pop,Pop
+32.0,62,5.0,47.0,overcast,1016.26,1,Spring,5.0,mountain,Cloudy,Pop,Daddy Cool,Boney M.,123.996,0.872,0.809,0.969,0.00581,Pop,Pop
+31.0,51,8.0,10.0,overcast,1019.04,1,Autumn,8.5,coastal,Cloudy,Pop,"World, Hold On",Bob Sinclar,127.011,0.889,0.727,0.656,0.0809,Pop,Pop
+37.0,76,10.5,86.0,overcast,1073.21,3,Winter,4.5,mountain,Cloudy,Pop,The Reflex - Single Version; 2010 Remaster,Duran Duran,126.701,0.888,0.554,0.82,0.107,Pop,Pop
+32.0,66,12.5,41.0,partly cloudy,1006.41,4,Autumn,8.0,coastal,Cloudy,Pop,Blaues Licht,RAF Camora,144.953,0.828,0.819,0.693,0.39,Pop,Pop
+33.0,59,5.5,23.0,partly cloudy,1013.91,4,Autumn,8.0,coastal,Cloudy,Pop,Daddy Cool,Boney M.,124.431,0.777,0.763,0.929,0.281,Pop,Pop
+68.0,88,2.0,109.0,partly cloudy,1007.35,2,Winter,2.0,mountain,Cloudy,Pop,Tanto,Jesse & Joy,143.942,0.772,0.76,0.604,0.42,Pop,Pop
+34.0,53,6.5,41.0,partly cloudy,1013.81,1,Winter,8.0,coastal,Cloudy,Pop,Na Na Na (Na Na Na Na Na Na Na Na Na),My Chemical Romance,165.981,0.986,0.411,0.649,0.000264,Pop,Pop
+31.0,70,14.5,20.0,partly cloudy,1017.94,4,Summer,8.5,inland,Cloudy,Pop,Cruise,Florida Georgia Line,148.0,0.948,0.457,0.878,0.0191,Pop,Pop
+34.0,54,10.0,10.0,partly cloudy,1018.17,1,Autumn,7.0,inland,Cloudy,Pop,Sugar on My Tongue - 2005 Remaster,Talking Heads,127.672,0.802,0.609,0.926,0.118,Pop,Pop
+36.0,59,3.5,66.0,overcast,1194.14,4,Spring,5.5,mountain,Cloudy,Pop,Toxic,Britney Spears,143.04,0.838,0.774,0.924,0.0249,Pop,Pop
+49.0,46,11.0,96.0,overcast,1054.74,13,Autumn,8.0,mountain,Cloudy,Pop,"Tum Hi Ho Bandhu (From ""Cocktail"")",Neeraj Shridhar,134.997,0.892,0.714,0.899,0.00145,Pop,Pop
+37.0,79,0.0,35.0,partly cloudy,1185.32,10,Spring,12.5,inland,Cloudy,Pop,Never Can Say Goodbye - Single Version,Gloria Gaynor,125.681,0.882,0.611,0.895,0.000588,Pop,Pop
+31.0,68,9.0,41.0,partly cloudy,1016.6,2,Spring,7.0,inland,Cloudy,Pop,Cruise,Florida Georgia Line,148.0,0.948,0.457,0.878,0.0191,Pop,Pop
+34.0,73,2.0,41.0,overcast,1005.56,4,Spring,9.0,coastal,Cloudy,Pop,London Calling - Remastered,The Clash,133.769,0.801,0.651,0.776,0.123,Pop,Pop
+34.0,79,1.5,34.0,overcast,1008.11,1,Winter,8.5,coastal,Cloudy,Pop,Greased Lightnin',John Travolta,159.94,0.849,0.579,0.926,0.144,Pop,Pop
+33.0,65,4.0,45.0,partly cloudy,1019.47,2,Winter,6.0,coastal,Cloudy,Pop,Putariazinha,Felipe Amorim,130.029,0.785,0.885,0.704,0.0606,Pop,Pop
+32.0,71,14.0,35.0,overcast,1009.56,3,Summer,6.0,mountain,Cloudy,Pop,"Tum Hi Ho Bandhu (From ""Cocktail"")",Neeraj Shridhar,134.997,0.892,0.714,0.899,0.00145,Pop,Pop
+32.0,66,13.0,21.0,partly cloudy,1006.06,3,Summer,7.0,inland,Cloudy,Pop,London Calling - Remastered,The Clash,133.769,0.801,0.651,0.776,0.123,Pop,Pop
+33.0,68,10.5,10.0,partly cloudy,1016.84,1,Winter,7.5,coastal,Cloudy,Pop,Na Na Na (Na Na Na Na Na Na Na Na Na),My Chemical Romance,165.981,0.986,0.411,0.649,0.000264,Pop,Pop
+32.0,65,8.0,39.0,overcast,1017.88,1,Spring,5.0,mountain,Cloudy,Pop,C'est La Vie,Stereophonics,148.054,0.925,0.459,0.826,0.0471,Pop,Pop
+31.0,79,8.0,29.0,partly cloudy,1019.5,1,Spring,9.0,mountain,Cloudy,Pop,Copines,Aya Nakamura,180.027,0.787,0.701,0.904,0.27,Pop,Pop
+34.0,55,2.5,35.0,overcast,1002.57,1,Spring,9.0,mountain,Cloudy,Pop,If You Really Love Me (How Will I Know),John Newman,122.984,0.883,0.692,0.614,0.0512,Pop,Pop
+32.0,76,10.5,15.0,overcast,1000.38,3,Summer,7.5,mountain,Cloudy,Pop,Take Me or Leave Me,Idina Menzel,175.043,0.763,0.457,0.87,0.318,Pop,Pop
+32.0,65,5.0,43.0,overcast,1009.08,2,Autumn,8.0,coastal,Cloudy,Pop,Me & U (feat. Kelsey),Majestic,125.002,0.924,0.636,0.85,0.00289,Pop,Pop
+34.0,69,12.0,19.0,overcast,1007.67,3,Winter,5.5,mountain,Cloudy,Pop,LO$ER=LO?ER,TOMORROW X TOGETHER,124.997,0.867,0.644,0.687,0.001,Pop,Pop
+31.0,60,3.0,47.0,partly cloudy,1012.14,4,Summer,6.5,mountain,Cloudy,Pop,Me & U (feat. Kelsey),Majestic,125.002,0.924,0.636,0.85,0.00289,Pop,Pop
+33.0,76,1.0,12.0,partly cloudy,1012.44,2,Winter,8.0,inland,Cloudy,Pop,"Super Freaky Girl (with JT & BIA feat. Katie Got Bandz, Akbar V & Maliibu Mitch) - Queen Mix",BIA,132.938,0.772,0.874,0.9,0.1,Pop,Pop
+33.0,50,0.0,11.0,overcast,1010.43,4,Winter,6.0,coastal,Cloudy,Pop,Tanto,Jesse & Joy,143.942,0.772,0.76,0.604,0.42,Pop,Pop
+33.0,55,10.5,42.0,overcast,1017.01,4,Autumn,7.0,inland,Cloudy,Pop,Y.A.L.A.,M.I.A.,124.986,0.916,0.79,0.734,0.121,Pop,Pop
+34.0,54,14.0,19.0,overcast,1001.59,3,Summer,7.5,coastal,Cloudy,Pop,The Boys Are Back In Town,Ramirez,155.069,0.701,0.853,0.643,0.212,Pop,Pop
+34.0,56,9.5,45.0,partly cloudy,1016.19,3,Autumn,6.0,coastal,Cloudy,Pop,L'Amour Toujours,Gigi D'Agostino,139.052,0.877,0.638,0.743,0.0771,Pop,Pop
+33.0,53,7.5,36.0,overcast,1001.37,2,Spring,5.5,inland,Cloudy,Pop,Ahora Que No Estas,Los Bunkers,157.355,0.812,0.364,0.697,0.00172,Pop,Pop
+31.0,69,3.0,28.0,partly cloudy,1009.47,2,Winter,5.0,mountain,Cloudy,Pop,Delirious (Boneless) (feat. Kid Ink),Chris Lake,128.004,0.912,0.706,0.925,0.0195,Pop,Pop
+33.0,90,10.5,108.0,overcast,1008.59,5,Winter,7.5,inland,Cloudy,Pop,Loco,Pesado,136.119,0.71,0.771,0.962,0.112,Pop,Pop
+31.0,50,8.5,25.0,partly cloudy,1019.94,2,Spring,8.5,mountain,Cloudy,Pop,TOMBOY,(G)I-DLE,124.032,0.87,0.755,0.645,0.00988,Pop,Pop
+64.0,78,23.5,100.0,overcast,1009.09,1,Spring,6.0,mountain,Cloudy,Pop,If You Really Love Me (How Will I Know),John Newman,122.984,0.883,0.692,0.614,0.0512,Pop,Pop
+33.0,64,2.5,13.0,partly cloudy,1015.37,2,Summer,7.5,coastal,Cloudy,Pop,The Reflex - Single Version; 2010 Remaster,Duran Duran,126.701,0.888,0.554,0.82,0.107,Pop,Pop
+32.0,84,23.0,109.0,partly cloudy,1002.02,13,Winter,7.0,mountain,Cloudy,Pop,London Calling - Remastered,The Clash,133.769,0.801,0.651,0.776,0.123,Pop,Pop
+31.0,63,3.5,40.0,overcast,1006.31,3,Winter,8.5,mountain,Cloudy,Pop,Toxic,Britney Spears,143.04,0.838,0.774,0.924,0.0249,Pop,Pop
+31.0,90,7.5,73.0,overcast,1019.65,8,Autumn,4.0,inland,Cloudy,Pop,Manicomio,Cosculluela,180.051,0.75,0.761,0.83,0.021,Pop,Pop
+33.0,67,11.5,25.0,overcast,1002.56,4,Autumn,7.0,coastal,Cloudy,Pop,Copines,Aya Nakamura,180.027,0.787,0.701,0.904,0.27,Pop,Pop
+34.0,72,11.0,31.0,partly cloudy,1014.53,2,Spring,9.0,coastal,Cloudy,Pop,LO$ER=LO?ER,TOMORROW X TOGETHER,124.997,0.867,0.644,0.687,0.001,Pop,Pop
+34.0,51,10.0,23.0,overcast,1000.4,1,Summer,5.5,mountain,Cloudy,Pop,Traición,Miranda!,132.006,0.899,0.769,0.863,0.0383,Pop,Pop
+47.0,108,8.0,94.0,overcast,1003.87,3,Summer,10.5,mountain,Cloudy,Pop,Head & Heart (feat. MNEK) - Tiësto Remix,Joel Corry,126.002,0.866,0.693,0.663,0.0689,Pop,Pop
+32.0,74,9.5,39.0,partly cloudy,1003.85,2,Autumn,6.0,inland,Cloudy,Pop,Porfa no te vayas,Beret,171.976,0.853,0.589,0.792,0.371,Pop,Pop
+33.0,72,12.0,37.0,overcast,1000.2,2,Spring,8.0,coastal,Cloudy,Pop,If You Really Love Me (How Will I Know),John Newman,122.984,0.883,0.692,0.614,0.0512,Pop,Pop
+33.0,65,14.0,14.0,overcast,1001.43,1,Winter,6.0,inland,Cloudy,Pop,Cruise,Florida Georgia Line,148.0,0.948,0.457,0.878,0.0191,Pop,Pop
+33.0,53,7.0,18.0,partly cloudy,1018.99,3,Summer,8.0,mountain,Cloudy,Pop,London Calling - Remastered,The Clash,133.769,0.801,0.651,0.776,0.123,Pop,Pop
+32.0,66,13.0,21.0,partly cloudy,1006.06,3,Summer,7.0,inland,Cloudy,Pop,C'est La Vie,Stereophonics,148.054,0.925,0.459,0.826,0.0471,Pop,Pop
+78.0,81,8.0,78.0,overcast,1010.19,1,Autumn,4.5,inland,Cloudy,Pop,C'est La Vie,Stereophonics,148.054,0.925,0.459,0.826,0.0471,Pop,Pop
+32.0,31,5.5,23.0,cloudy,1059.6,12,Spring,3.0,coastal,Cloudy,Pop,Loco,Pesado,136.119,0.71,0.771,0.962,0.112,Pop,Pop
+31.0,83,9.5,87.0,partly cloudy,1016.22,12,Summer,4.5,inland,Cloudy,Pop,"World, Hold On",Bob Sinclar,127.011,0.889,0.727,0.656,0.0809,Pop,Pop
+33.0,56,14.0,37.0,partly cloudy,1014.07,3,Winter,7.5,inland,Cloudy,Pop,Porfa no te vayas,Beret,171.976,0.853,0.589,0.792,0.371,Pop,Pop
+33.0,53,7.0,18.0,partly cloudy,1018.99,3,Summer,8.0,mountain,Cloudy,Pop,The Reflex - Single Version; 2010 Remaster,Duran Duran,126.701,0.888,0.554,0.82,0.107,Pop,Pop
+33.0,69,3.5,13.0,partly cloudy,1012.04,2,Summer,8.0,mountain,Cloudy,Pop,Bad Boy,Cascada,139.991,0.978,0.666,0.63,0.0149,Pop,Pop
+33.0,67,1.0,42.0,partly cloudy,1005.7,4,Winter,5.5,mountain,Cloudy,Pop,Sugar on My Tongue - 2005 Remaster,Talking Heads,127.672,0.802,0.609,0.926,0.118,Pop,Pop
+32.0,67,5.5,29.0,partly cloudy,1002.38,4,Autumn,8.0,inland,Cloudy,Pop,I Would Die 4 U,Prince,135.406,0.75,0.731,0.639,0.0862,Pop,Pop
+71.0,103,3.0,87.0,partly cloudy,1011.85,0,Winter,6.0,coastal,Cloudy,Pop,Manicomio,Cosculluela,180.051,0.75,0.761,0.83,0.021,Pop,Pop
+39.0,35,9.5,71.0,cloudy,852.69,13,Autumn,1.0,inland,Cloudy,Pop,A Second to Midnight,Kylie Minogue,122.014,0.764,0.803,0.614,0.0339,Pop,Pop
+53.0,73,29.0,82.0,partly cloudy,1008.15,13,Winter,8.0,inland,Cloudy,Pop,LO$ER=LO?ER,TOMORROW X TOGETHER,124.997,0.867,0.644,0.687,0.001,Pop,Pop
+31.0,77,9.0,40.0,partly cloudy,1000.97,2,Summer,6.5,inland,Cloudy,Pop,I Would Die 4 U,Prince,135.406,0.75,0.731,0.639,0.0862,Pop,Pop
+34.0,50,11.5,16.0,partly cloudy,1015.68,4,Spring,7.0,inland,Cloudy,Pop,Ahora Que No Estas,Los Bunkers,157.355,0.812,0.364,0.697,0.00172,Pop,Pop
+34.0,54,13.0,25.0,partly cloudy,1014.59,1,Autumn,6.5,mountain,Cloudy,Pop,Toxic,Britney Spears,143.04,0.838,0.774,0.924,0.0249,Pop,Pop
+33.0,58,9.5,43.0,overcast,1006.37,2,Autumn,7.5,mountain,Cloudy,Pop,Porfa no te vayas,Beret,171.976,0.853,0.589,0.792,0.371,Pop,Pop
+48.0,94,14.5,90.0,partly cloudy,1013.84,0,Spring,3.0,inland,Cloudy,Pop,Sugar on My Tongue - 2005 Remaster,Talking Heads,127.672,0.802,0.609,0.926,0.118,Pop,Pop
+31.0,68,12.5,46.0,partly cloudy,1003.94,2,Spring,8.5,inland,Cloudy,Pop,I Would Die 4 U,Prince,135.406,0.75,0.731,0.639,0.0862,Pop,Pop
+32.0,56,11.0,23.0,partly cloudy,1000.65,4,Spring,6.5,coastal,Cloudy,Pop,Apple Cider,beabadoobee,138.008,0.921,0.492,0.679,0.082,Pop,Pop
+32.0,62,15.0,54.0,partly cloudy,1014.33,3,Autumn,1.5,coastal,Rainy,Lo-fi,"Carnival of the Animals, R. 125: The Swan",Camille Saint-Saëns,118.247,0.00756,0.211,0.0391,0.994,Lo-fi,Lo-fi
+30.0,81,11.0,97.0,overcast,1018.76,1,Autumn,3.0,inland,Rainy,Lo-fi,People Ain't No Good - 2011 Remastered Version,Nick Cave & The Bad Seeds,120.069,0.108,0.426,0.226,0.858,Lo-fi,Lo-fi
+31.0,62,8.0,97.0,overcast,1003.98,3,Spring,4.5,coastal,Rainy,Lo-fi,Vuelve,Beret,78.528,0.478,0.706,0.33,0.609,Lo-fi,Lo-fi
+52.0,86,40.0,77.0,partly cloudy,1008.29,2,Spring,5.0,inland,Rainy,Lo-fi,Found (feat. Brent Faiyaz),Tems,109.977,0.412,0.821,0.333,0.625,Lo-fi,Lo-fi
+22.0,93,14.0,67.0,overcast,1013.52,1,Spring,4.0,mountain,Rainy,Lo-fi,Loose,Daniel Caesar,70.453,0.162,0.198,0.0527,0.926,Lo-fi,Lo-fi
+19.0,67,5.5,86.0,overcast,1004.2,3,Winter,3.5,inland,Rainy,Lo-fi,feel like shit,Tate McRae,144.565,0.383,0.519,0.157,0.572,Lo-fi,Lo-fi
+33.0,88,8.5,88.0,overcast,1015.85,1,Autumn,4.5,inland,Rainy,Lo-fi,Winter Solstice,Phoenix,99.939,0.48,0.45,0.352,0.117,Lo-fi,Lo-fi
+31.0,105,32.5,82.0,overcast,1018.61,11,Autumn,1.0,coastal,Rainy,Lo-fi,Winter Solstice,Phoenix,99.939,0.48,0.45,0.352,0.117,Lo-fi,Lo-fi
+19.0,64,13.5,87.0,overcast,1016.73,1,Summer,4.5,inland,Rainy,Lo-fi,Falling In Love,Cigarettes After Sex,140.617,0.267,0.482,0.347,0.722,Lo-fi,Lo-fi
+29.0,91,5.5,69.0,overcast,995.14,3,Spring,2.5,inland,Rainy,Lo-fi,Nothing Else Matters - Jungle Cruise Version Part 1,James Newton Howard,150.176,0.278,0.439,0.191,0.873,Lo-fi,Lo-fi
+29.0,80,20.0,109.0,overcast,1010.95,10,Spring,0.5,mountain,Rainy,Lo-fi,"Soothing White Noise - Loopable, No Fade",White Noise for Babies,0.0,0.00125,0.0,0.0,0.908,Lo-fi,Lo-fi
+33.0,85,27.5,84.0,partly cloudy,991.68,0,Winter,6.0,coastal,Rainy,Lo-fi,Iluzja,Gibbs,119.962,0.378,0.678,0.303,0.475,Lo-fi,Lo-fi
+16.0,81,18.0,66.0,overcast,1000.75,1,Summer,2.5,coastal,Rainy,Lo-fi,Por Ti Me Casare,Eros Ramazzotti,125.552,0.257,0.642,0.286,0.465,Lo-fi,Lo-fi
+32.0,92,19.0,52.0,partly cloudy,1009.28,0,Summer,4.5,mountain,Rainy,Lo-fi,"Soothing White Noise - Loopable, No Fade",White Noise for Babies,0.0,0.00125,0.0,0.0,0.908,Lo-fi,Lo-fi
+20.0,86,6.0,80.0,overcast,1002.04,1,Spring,1.5,mountain,Rainy,Lo-fi,Cherry Wine - Live,Hozier,81.876,0.11,0.415,0.234,0.951,Lo-fi,Lo-fi
+32.0,65,14.5,78.0,overcast,998.06,3,Summer,3.5,coastal,Rainy,Lo-fi,"Symphony No. 5 in C Minor, Op.67 - I. Allegro con brio",Philharmonia Orchestra,85.144,0.232,0.351,0.202,0.983,Lo-fi,Lo-fi
+20.0,71,11.5,53.0,overcast,991.0,1,Spring,4.0,inland,Rainy,Lo-fi,Headphones,Lofi Fruits Music,65.941,0.0333,0.441,0.0873,0.938,Lo-fi,Lo-fi
+18.0,80,11.5,93.0,overcast,994.57,1,Autumn,3.5,mountain,Rainy,Lo-fi,Tangled up in You,Staind,82.135,0.318,0.469,0.116,0.646,Lo-fi,Lo-fi
+21.0,89,13.0,85.0,partly cloudy,1006.31,2,Spring,4.0,inland,Rainy,Lo-fi,No Me Lo Puedo Explicar,Tiziano Ferro,145.984,0.458,0.6,0.228,0.63,Lo-fi,Lo-fi
+27.0,68,7.0,61.0,partly cloudy,997.22,2,Summer,2.5,mountain,Rainy,Lo-fi,Telescope,Cage The Elephant,93.568,0.481,0.589,0.176,0.273,Lo-fi,Lo-fi
+18.0,79,15.5,95.0,partly cloudy,998.16,3,Summer,4.5,mountain,Rainy,Lo-fi,"Zdes' khorosho ('How Fair This Spot'), Op. 21, No. 7",Sergei Rachmaninoff,87.033,0.0176,0.254,0.0637,0.986,Lo-fi,Lo-fi
+44.0,92,35.5,89.0,overcast,1010.84,4,Winter,1.0,inland,Rainy,Lo-fi,People Ain't No Good - 2011 Remastered Version,Nick Cave & The Bad Seeds,120.069,0.108,0.426,0.226,0.858,Lo-fi,Lo-fi
+-14.0,43,2.0,79.0,cloudy,1196.0,9,Winter,17.5,coastal,Rainy,Lo-fi,Winter Solstice,Phoenix,99.939,0.48,0.45,0.352,0.117,Lo-fi,Lo-fi
+4.0,58,14.5,46.0,overcast,809.82,7,Autumn,16.0,coastal,Rainy,Lo-fi,Junk - 2011 Remaster,Paul McCartney,90.666,0.0862,0.712,0.315,0.814,Lo-fi,Lo-fi
+13.0,99,18.5,70.0,overcast,1008.25,1,Summer,2.5,mountain,Rainy,Lo-fi,Tangled up in You,Staind,82.135,0.318,0.469,0.116,0.646,Lo-fi,Lo-fi
+28.0,81,15.5,68.0,overcast,995.69,1,Autumn,3.5,inland,Rainy,Lo-fi,Nothing Else Matters - Jungle Cruise Version Part 1,James Newton Howard,150.176,0.278,0.439,0.191,0.873,Lo-fi,Lo-fi
+26.0,72,9.0,69.0,partly cloudy,996.4,3,Winter,4.0,inland,Rainy,Lo-fi,Te Soñé,Aleks Syntek,129.957,0.446,0.604,0.145,0.741,Lo-fi,Lo-fi
+34.0,90,7.0,79.0,overcast,1003.12,1,Winter,4.5,inland,Rainy,Lo-fi,Junk - 2011 Remaster,Paul McCartney,90.666,0.0862,0.712,0.315,0.814,Lo-fi,Lo-fi
+17.0,97,18.5,68.0,overcast,1008.74,0,Winter,5.0,inland,Rainy,Lo-fi,The Load-Out - Remastered,Jackson Browne,105.704,0.319,0.516,0.305,0.739,Lo-fi,Lo-fi
+19.0,77,14.5,91.0,partly cloudy,994.14,0,Spring,2.0,coastal,Rainy,Lo-fi,Gangsta (Kehlani) - Sped Up Version,sped up nightcore,81.16,0.45,0.558,0.252,0.133,Lo-fi,Lo-fi
+76.0,94,15.5,103.0,overcast,1010.78,1,Summer,4.0,coastal,Rainy,Lo-fi,Falling In Love,Cigarettes After Sex,140.617,0.267,0.482,0.347,0.722,Lo-fi,Lo-fi
+34.0,76,11.0,73.0,partly cloudy,1006.14,1,Winter,4.0,coastal,Rainy,Lo-fi,Get You (feat. Kali Uchis),Daniel Caesar,74.038,0.294,0.658,0.358,0.422,Lo-fi,Lo-fi
+7.0,95,13.0,84.0,overcast,1003.23,4,Spring,1.5,mountain,Rainy,Lo-fi,Headphones,Lofi Fruits Music,65.941,0.0333,0.441,0.0873,0.938,Lo-fi,Lo-fi
+-14.0,48,5.0,74.0,partly cloudy,1022.96,8,Spring,5.5,coastal,Rainy,Lo-fi,feel like shit,Tate McRae,144.565,0.383,0.519,0.157,0.572,Lo-fi,Lo-fi
+23.0,31,8.5,88.0,partly cloudy,1138.72,2,Spring,6.5,mountain,Rainy,Lo-fi,Unicornio,Silvio Rodríguez,101.744,0.0417,0.433,0.179,0.964,Lo-fi,Lo-fi
+49.0,60,11.5,23.0,partly cloudy,1168.21,7,Spring,9.0,coastal,Rainy,Lo-fi,Tangled up in You,Staind,82.135,0.318,0.469,0.116,0.646,Lo-fi,Lo-fi
+-16.0,32,1.5,27.0,partly cloudy,1142.83,3,Summer,11.5,mountain,Rainy,Lo-fi,Longing,Gustavo Santaolalla,92.163,0.0208,0.453,0.0436,0.944,Lo-fi,Lo-fi
+22.0,104,43.5,91.0,overcast,997.16,2,Spring,1.0,inland,Rainy,Lo-fi,"Across the Stars (Love Theme from ""Star Wars: Attack of the Clones"")",London Symphony Orchestra,80.611,0.13,0.116,0.0666,0.774,Lo-fi,Lo-fi
+-17.0,79,1.0,77.0,cloudy,983.81,8,Autumn,17.5,mountain,Rainy,Lo-fi,Atom 8,Sleeping At Last,73.354,0.0811,0.265,0.253,0.981,Lo-fi,Lo-fi
+20.0,71,11.5,53.0,overcast,991.0,1,Spring,4.0,inland,Rainy,Lo-fi,"Zdes' khorosho ('How Fair This Spot'), Op. 21, No. 7",Sergei Rachmaninoff,87.033,0.0176,0.254,0.0637,0.986,Lo-fi,Lo-fi
+22.0,74,16.0,82.0,overcast,994.28,2,Summer,4.5,mountain,Rainy,Lo-fi,Tales Of Brave Ulysses,Cream,105.642,0.476,0.538,0.188,0.0178,Lo-fi,Lo-fi
+29.0,79,42.0,89.0,overcast,1005.36,1,Winter,3.5,inland,Rainy,Lo-fi,feel like shit,Tate McRae,144.565,0.383,0.519,0.157,0.572,Lo-fi,Lo-fi
+-14.0,67,10.5,68.0,cloudy,827.05,7,Winter,9.5,mountain,Rainy,Lo-fi,De Qué Me Sirve la Vida,Camila,149.399,0.468,0.411,0.179,0.29,Lo-fi,Lo-fi
+11.0,80,7.5,86.0,overcast,1006.4,0,Winter,1.5,inland,Rainy,Lo-fi,Vuelve,Beret,78.528,0.478,0.706,0.33,0.609,Lo-fi,Lo-fi
+25.0,76,5.0,87.0,overcast,1016.27,0,Autumn,2.5,coastal,Rainy,Lo-fi,De Qué Me Sirve la Vida,Camila,149.399,0.468,0.411,0.179,0.29,Lo-fi,Lo-fi
+27.0,84,17.5,73.0,partly cloudy,1008.94,2,Autumn,4.0,inland,Rainy,Lo-fi,feel like shit,Tate McRae,144.565,0.383,0.519,0.157,0.572,Lo-fi,Lo-fi
+36.0,89,39.0,88.0,overcast,1002.66,0,Summer,2.5,coastal,Rainy,Lo-fi,Slide,H.E.R.,96.997,0.487,0.823,0.172,0.086,Lo-fi,Lo-fi
+27.0,61,8.0,78.0,overcast,991.21,0,Spring,3.5,coastal,Rainy,Lo-fi,"4 Impromptus, Op. 90, D.899: No. 4 in A Flat Major: Allegretto",Franz Schubert,125.242,0.0209,0.343,0.0393,0.987,Lo-fi,Lo-fi
+10.0,86,9.5,74.0,partly cloudy,1012.65,0,Summer,2.0,mountain,Rainy,Lo-fi,Telescope,Cage The Elephant,93.568,0.481,0.589,0.176,0.273,Lo-fi,Lo-fi
+23.0,73,35.0,101.0,overcast,1015.21,3,Autumn,0.5,coastal,Rainy,Lo-fi,God's Plan,Drake,77.169,0.449,0.754,0.357,0.0332,Lo-fi,Lo-fi
+11.0,67,8.5,59.0,overcast,1004.46,2,Summer,4.5,coastal,Rainy,Lo-fi,Te Soñé,Aleks Syntek,129.957,0.446,0.604,0.145,0.741,Lo-fi,Lo-fi
+18.0,96,13.0,55.0,partly cloudy,1004.65,2,Autumn,4.5,coastal,Rainy,Lo-fi,Mixed Personalities (feat. Kanye West),YNW Melly,149.937,0.44,0.661,0.352,0.457,Lo-fi,Lo-fi
+11.0,79,10.5,98.0,overcast,995.61,2,Winter,3.0,coastal,Rainy,Lo-fi,"Zdes' khorosho ('How Fair This Spot'), Op. 21, No. 7",Sergei Rachmaninoff,87.033,0.0176,0.254,0.0637,0.986,Lo-fi,Lo-fi
+16.0,91,19.5,96.0,overcast,1014.41,2,Spring,4.0,coastal,Rainy,Lo-fi,Tu fidelidad,Marcos Witt,113.34,0.457,0.43,0.218,0.813,Lo-fi,Lo-fi
+31.0,65,5.5,61.0,overcast,990.46,0,Winter,3.5,coastal,Rainy,Lo-fi,I Need You Christmas,Jonas Brothers,99.186,0.497,0.359,0.169,0.637,Lo-fi,Lo-fi
+14.0,92,13.0,98.0,partly cloudy,1005.5,1,Winter,3.5,mountain,Rainy,Lo-fi,Longing,Gustavo Santaolalla,92.163,0.0208,0.453,0.0436,0.944,Lo-fi,Lo-fi
+18.0,80,11.5,93.0,overcast,994.57,1,Autumn,3.5,mountain,Rainy,Lo-fi,Te Soñé,Aleks Syntek,129.957,0.446,0.604,0.145,0.741,Lo-fi,Lo-fi
+26.0,86,13.0,55.0,overcast,1005.33,1,Autumn,1.0,mountain,Rainy,Lo-fi,Vuelve,Beret,78.528,0.478,0.706,0.33,0.609,Lo-fi,Lo-fi
+24.0,62,6.5,72.0,overcast,1017.92,1,Spring,2.0,coastal,Rainy,Lo-fi,God's Plan,Drake,77.169,0.449,0.754,0.357,0.0332,Lo-fi,Lo-fi
+32.0,68,10.5,62.0,overcast,1008.34,2,Winter,4.5,inland,Rainy,Lo-fi,Get You (feat. Kali Uchis),Daniel Caesar,74.038,0.294,0.658,0.358,0.422,Lo-fi,Lo-fi
+18.0,73,17.0,97.0,overcast,1013.07,2,Winter,3.0,coastal,Rainy,Lo-fi,Days Like This,Dermot Kennedy,80.444,0.214,0.642,0.38,0.909,Lo-fi,Lo-fi
+16.0,72,5.5,98.0,overcast,992.62,1,Winter,2.0,coastal,Rainy,Lo-fi,People Ain't No Good - 2011 Remastered Version,Nick Cave & The Bad Seeds,120.069,0.108,0.426,0.226,0.858,Lo-fi,Lo-fi
+14.0,95,15.0,52.0,overcast,1001.31,3,Spring,2.5,coastal,Rainy,Lo-fi,"Ennai Vittu (From ""Love Today"")",Yuvan Shankar Raja,140.006,0.388,0.602,0.3,0.334,Lo-fi,Lo-fi
+33.0,87,10.0,73.0,overcast,998.28,0,Spring,2.5,coastal,Rainy,Lo-fi,Found (feat. Brent Faiyaz),Tems,109.977,0.412,0.821,0.333,0.625,Lo-fi,Lo-fi
+22.0,97,14.0,74.0,partly cloudy,1007.67,1,Winter,3.0,inland,Rainy,Lo-fi,I Need You Christmas,Jonas Brothers,99.186,0.497,0.359,0.169,0.637,Lo-fi,Lo-fi
+27.0,87,12.5,99.0,overcast,1000.32,2,Winter,4.0,mountain,Rainy,Lo-fi,Nothing Else Matters - Jungle Cruise Version Part 1,James Newton Howard,150.176,0.278,0.439,0.191,0.873,Lo-fi,Lo-fi
+26.0,67,11.0,74.0,overcast,993.37,1,Spring,1.5,inland,Rainy,Lo-fi,feel like shit,Tate McRae,144.565,0.383,0.519,0.157,0.572,Lo-fi,Lo-fi
+19.0,93,11.0,78.0,overcast,993.24,3,Summer,5.0,mountain,Rainy,Lo-fi,Imaye Imaye,G. V. Prakash,149.819,0.364,0.504,0.365,0.893,Lo-fi,Lo-fi
+33.0,61,10.0,84.0,overcast,1001.53,0,Winter,4.0,inland,Rainy,Lo-fi,Por Ti Me Casare,Eros Ramazzotti,125.552,0.257,0.642,0.286,0.465,Lo-fi,Lo-fi
+23.0,74,5.0,33.0,overcast,1033.7,9,Autumn,9.5,coastal,Rainy,Lo-fi,Longing,Gustavo Santaolalla,92.163,0.0208,0.453,0.0436,0.944,Lo-fi,Lo-fi
+31.0,67,16.0,62.0,partly cloudy,999.86,0,Autumn,4.5,mountain,Rainy,Lo-fi,People Ain't No Good - 2011 Remastered Version,Nick Cave & The Bad Seeds,120.069,0.108,0.426,0.226,0.858,Lo-fi,Lo-fi
+13.0,96,7.0,50.0,partly cloudy,1012.72,2,Winter,3.0,coastal,Rainy,Lo-fi,De Qué Me Sirve la Vida,Camila,149.399,0.468,0.411,0.179,0.29,Lo-fi,Lo-fi
+34.0,66,12.0,61.0,overcast,996.51,3,Spring,2.0,coastal,Rainy,Lo-fi,Days Like This,Dermot Kennedy,80.444,0.214,0.642,0.38,0.909,Lo-fi,Lo-fi
+30.0,73,15.5,72.0,partly cloudy,1010.34,2,Spring,1.5,inland,Rainy,Lo-fi,Tourner dans le vide - Version Orchestrale,Indila,61.043,0.371,0.278,0.0979,0.184,Lo-fi,Lo-fi
+29.0,68,17.5,63.0,partly cloudy,1017.96,3,Summer,4.5,coastal,Rainy,Lo-fi,"Soothing White Noise - Loopable, No Fade",White Noise for Babies,0.0,0.00125,0.0,0.0,0.908,Lo-fi,Lo-fi
+11.0,61,20.0,94.0,overcast,1006.34,3,Winter,1.5,inland,Rainy,Lo-fi,Only Time,Enya,82.803,0.249,0.418,0.213,0.841,Lo-fi,Lo-fi
+28.0,71,10.5,79.0,overcast,998.57,1,Autumn,2.0,coastal,Rainy,Lo-fi,Cherry Wine - Live,Hozier,81.876,0.11,0.415,0.234,0.951,Lo-fi,Lo-fi
+18.0,64,6.5,75.0,overcast,1008.26,2,Winter,2.5,mountain,Rainy,Lo-fi,Imaye Imaye,G. V. Prakash,149.819,0.364,0.504,0.365,0.893,Lo-fi,Lo-fi
+11.0,78,6.5,96.0,overcast,1003.38,2,Winter,1.5,mountain,Rainy,Lo-fi,Headphones,Lofi Fruits Music,65.941,0.0333,0.441,0.0873,0.938,Lo-fi,Lo-fi
+31.0,65,7.0,82.0,partly cloudy,995.05,0,Summer,2.0,coastal,Rainy,Lo-fi,No Me Lo Puedo Explicar,Tiziano Ferro,145.984,0.458,0.6,0.228,0.63,Lo-fi,Lo-fi
+25.0,68,12.5,76.0,overcast,996.26,1,Spring,4.0,coastal,Rainy,Lo-fi,I Need You Christmas,Jonas Brothers,99.186,0.497,0.359,0.169,0.637,Lo-fi,Lo-fi
+70.0,94,36.0,94.0,overcast,1004.12,6,Winter,0.5,inland,Rainy,Lo-fi,Nothing Else Matters - Jungle Cruise Version Part 1,James Newton Howard,150.176,0.278,0.439,0.191,0.873,Lo-fi,Lo-fi
+13.0,79,14.5,77.0,overcast,1004.69,1,Spring,3.0,mountain,Rainy,Lo-fi,Tangled up in You,Staind,82.135,0.318,0.469,0.116,0.646,Lo-fi,Lo-fi
+36.0,76,19.5,78.0,partly cloudy,997.87,1,Autumn,2.5,inland,Rainy,Lo-fi,Tu fidelidad,Marcos Witt,113.34,0.457,0.43,0.218,0.813,Lo-fi,Lo-fi
+30.0,60,13.0,87.0,partly cloudy,997.88,1,Winter,3.0,inland,Rainy,Lo-fi,You and Me,Yelawolf,140.97,0.448,0.598,0.0727,0.109,Lo-fi,Lo-fi
+26.0,79,9.0,76.0,overcast,1019.71,4,Winter,1.5,mountain,Rainy,Lo-fi,You and Me,Yelawolf,140.97,0.448,0.598,0.0727,0.109,Lo-fi,Lo-fi
+7.0,96,16.5,80.0,overcast,993.01,0,Spring,1.0,inland,Rainy,Lo-fi,Headphones,Lofi Fruits Music,65.941,0.0333,0.441,0.0873,0.938,Lo-fi,Lo-fi
+53.0,85,14.0,99.0,overcast,1006.59,4,Spring,2.0,mountain,Rainy,Lo-fi,Mixed Personalities (feat. Kanye West),YNW Melly,149.937,0.44,0.661,0.352,0.457,Lo-fi,Lo-fi
+12.0,89,19.0,98.0,overcast,991.74,0,Winter,4.5,coastal,Rainy,Lo-fi,Iluzja,Gibbs,119.962,0.378,0.678,0.303,0.475,Lo-fi,Lo-fi
+45.0,75,20.0,81.0,overcast,1014.22,4,Winter,0.5,inland,Rainy,Lo-fi,Only Time,Enya,82.803,0.249,0.418,0.213,0.841,Lo-fi,Lo-fi
+10.0,67,9.5,74.0,overcast,1018.43,0,Spring,1.5,coastal,Rainy,Lo-fi,Loose,Daniel Caesar,70.453,0.162,0.198,0.0527,0.926,Lo-fi,Lo-fi
+33.0,67,7.0,58.0,partly cloudy,992.1,1,Summer,3.5,inland,Rainy,Lo-fi,Por Ti Me Casare,Eros Ramazzotti,125.552,0.257,0.642,0.286,0.465,Lo-fi,Lo-fi
+12.0,88,9.5,76.0,partly cloudy,990.58,1,Spring,5.0,mountain,Rainy,Lo-fi,Linger,The Cranberries,94.845,0.434,0.439,0.204,0.0783,Lo-fi,Lo-fi
+15.0,80,16.0,87.0,overcast,1002.6,3,Autumn,4.0,inland,Rainy,Lo-fi,Unicornio,Silvio Rodríguez,101.744,0.0417,0.433,0.179,0.964,Lo-fi,Lo-fi
+10.0,93,16.5,67.0,overcast,1010.59,0,Autumn,5.0,inland,Rainy,Lo-fi,Imaye Imaye,G. V. Prakash,149.819,0.364,0.504,0.365,0.893,Lo-fi,Lo-fi
+29.0,75,10.5,70.0,overcast,1015.27,1,Winter,2.5,coastal,Rainy,Lo-fi,Slide,H.E.R.,96.997,0.487,0.823,0.172,0.086,Lo-fi,Lo-fi
+17.0,83,17.0,54.0,partly cloudy,990.52,3,Autumn,2.5,mountain,Rainy,Lo-fi,Linger,The Cranberries,94.845,0.434,0.439,0.204,0.0783,Lo-fi,Lo-fi
+26.0,92,12.5,61.0,overcast,1018.18,3,Summer,4.0,coastal,Rainy,Lo-fi,Unicornio,Silvio Rodríguez,101.744,0.0417,0.433,0.179,0.964,Lo-fi,Lo-fi
+17.0,96,17.5,92.0,partly cloudy,1014.97,3,Autumn,2.5,coastal,Rainy,Lo-fi,You and Me,Yelawolf,140.97,0.448,0.598,0.0727,0.109,Lo-fi,Lo-fi
+31.0,78,7.5,80.0,overcast,1009.21,1,Winter,2.5,inland,Rainy,Lo-fi,Junk - 2011 Remaster,Paul McCartney,90.666,0.0862,0.712,0.315,0.814,Lo-fi,Lo-fi
+24.0,23,9.5,34.0,overcast,850.9,5,Spring,3.0,mountain,Snowy,Chill,Ivy,Frank Ocean,116.408,0.386,0.575,0.466,0.785,Chill,Chill
+30.0,37,14.5,20.0,overcast,952.28,11,Spring,3.0,coastal,Snowy,Chill,Sabiá - Ao Vivo,Zé Ramalho,142.331,0.53,0.383,0.275,0.843,Chill,Chill
+17.0,37,15.0,60.0,overcast,1033.2,1,Winter,8.0,coastal,Snowy,Chill,La Pareja Ideal,Marisela,143.44,0.249,0.625,0.52,0.623,Chill,Chill
+28.0,25,5.5,78.0,overcast,1163.29,4,Summer,12.0,coastal,Snowy,Chill,Roro (feat. SDM),SDM,122.049,0.536,0.739,0.623,0.652,Chill,Chill
+16.0,55,11.5,54.0,overcast,1174.96,14,Winter,11.5,coastal,Snowy,Chill,Mauvais ordre,Lomepal,143.992,0.43,0.764,0.426,0.767,Chill,Chill
+18.0,39,12.0,39.0,overcast,988.64,6,Spring,9.0,mountain,Snowy,Chill,Lo Busqué,Ana Bárbara,124.036,0.435,0.79,0.703,0.697,Chill,Chill
+26.0,52,3.5,79.0,overcast,1153.44,14,Autumn,19.0,coastal,Snowy,Chill,"Mayakkama Kalakkama (From ""Thiruchitrambalam"")",Anirudh Ravichander,124.029,0.536,0.789,0.877,0.604,Chill,Chill
+18.0,38,11.0,20.0,overcast,892.79,7,Autumn,1.5,mountain,Snowy,Chill,Ben Sana Veda Edemem,Cem Adrian,129.532,0.522,0.457,0.197,0.709,Chill,Chill
+30.0,73,5.0,46.0,overcast,918.44,7,Winter,17.5,inland,Snowy,Chill,Crossroads,Tracy Chapman,105.97,0.255,0.787,0.6,0.777,Chill,Chill
+18.0,39,12.0,39.0,overcast,988.64,6,Spring,9.0,mountain,Snowy,Chill,"Mayakkama Kalakkama (From ""Thiruchitrambalam"")",Anirudh Ravichander,124.029,0.536,0.789,0.877,0.604,Chill,Chill
+16.0,55,11.5,54.0,overcast,1174.96,14,Winter,11.5,coastal,Snowy,Chill,Crossroads,Tracy Chapman,105.97,0.255,0.787,0.6,0.777,Chill,Chill
+16.0,41,1.5,83.0,overcast,867.66,11,Autumn,14.5,coastal,Snowy,Chill,"Free Fallin' - Live at the Nokia Theatre, Los Angeles, CA - December 2007",John Mayer,173.509,0.296,0.315,0.435,0.771,Chill,Chill
+18.0,38,11.0,20.0,overcast,892.79,7,Autumn,1.5,mountain,Snowy,Chill,Ivy,Frank Ocean,116.408,0.386,0.575,0.466,0.785,Chill,Chill
+28.0,25,5.5,78.0,overcast,1163.29,4,Summer,12.0,coastal,Snowy,Chill,Doing Life With Me,Eric Church,80.993,0.598,0.646,0.606,0.73,Chill,Chill
+27.0,76,7.0,23.0,overcast,1187.46,7,Autumn,15.5,coastal,Snowy,Chill,Lo Busqué,Ana Bárbara,124.036,0.435,0.79,0.703,0.697,Chill,Chill
+25.0,75,11.0,67.0,overcast,1032.76,13,Summer,3.5,coastal,Snowy,Chill,Pehla Nasha,Udit Narayan,151.979,0.34,0.458,0.516,0.774,Chill,Chill
+26.0,71,8.0,54.0,overcast,821.83,4,Autumn,11.0,coastal,Snowy,Chill,Lo Busqué,Ana Bárbara,124.036,0.435,0.79,0.703,0.697,Chill,Chill
+30.0,37,14.5,20.0,overcast,952.28,11,Spring,3.0,coastal,Snowy,Chill,Feathered Indians,Tyler Childers,87.194,0.574,0.536,0.877,0.75,Chill,Chill
+27.0,28,10.0,98.0,overcast,896.93,2,Spring,11.0,inland,Snowy,Chill,Kapitel 3.3 & Kapitel 4.1 - Die kleine Hexe - Das Hörspiel,Santiago Ziesmer,106.169,0.333,0.689,0.529,0.76,Chill,Chill
+15.0,22,2.5,92.0,overcast,977.7,12,Winter,5.0,mountain,Snowy,Chill,El Mismo Aire - con Pablo Alborán,Pablo Alborán,144.511,0.492,0.483,0.66,0.603,Chill,Chill
+18.0,38,11.0,20.0,overcast,892.79,7,Autumn,1.5,mountain,Snowy,Chill,"Free Fallin' - Live at the Nokia Theatre, Los Angeles, CA - December 2007",John Mayer,173.509,0.296,0.315,0.435,0.771,Chill,Chill
+27.0,33,14.0,39.0,overcast,1082.13,2,Summer,18.0,coastal,Snowy,Chill,Look For The Silver Lining,Chet Baker,80.397,0.193,0.646,0.434,0.942,Chill,Chill
+19.0,29,11.0,91.0,overcast,879.71,6,Winter,19.0,mountain,Snowy,Chill,"Tere Hawaale (From ""Laal Singh Chaddha"")",Shilpa Rao,109.094,0.522,0.589,0.31,0.642,Chill,Chill
+19.0,29,11.0,91.0,overcast,879.71,6,Winter,19.0,mountain,Snowy,Chill,Mauvais ordre,Lomepal,143.992,0.43,0.764,0.426,0.767,Chill,Chill
+27.0,76,7.0,23.0,overcast,1187.46,7,Autumn,15.5,coastal,Snowy,Chill,Days Like This,Van Morrison,93.744,0.541,0.66,0.693,0.658,Chill,Chill
+25.0,24,9.5,91.0,overcast,834.02,13,Winter,3.5,inland,Snowy,Chill,The One,Kodaline,156.006,0.587,0.43,0.332,0.654,Chill,Chill
+29.0,75,13.5,21.0,overcast,903.45,9,Summer,10.0,coastal,Snowy,Chill,'S Wonderful,Diana Krall,77.248,0.244,0.546,0.412,0.885,Chill,Chill
+24.0,23,9.5,34.0,overcast,850.9,5,Spring,3.0,mountain,Snowy,Chill,Sabiá - Ao Vivo,Zé Ramalho,142.331,0.53,0.383,0.275,0.843,Chill,Chill
+16.0,55,11.5,54.0,overcast,1174.96,14,Winter,11.5,coastal,Snowy,Chill,Days Like This,Van Morrison,93.744,0.541,0.66,0.693,0.658,Chill,Chill
+24.0,23,9.5,34.0,overcast,850.9,5,Spring,3.0,mountain,Snowy,Chill,The One,Kodaline,156.006,0.587,0.43,0.332,0.654,Chill,Chill
+20.0,38,4.5,17.0,overcast,1022.79,14,Winter,17.5,mountain,Snowy,Chill,'S Wonderful,Diana Krall,77.248,0.244,0.546,0.412,0.885,Chill,Chill
+15.0,22,2.5,92.0,overcast,977.7,12,Winter,5.0,mountain,Snowy,Chill,"Tchaikovsky: The Nutcracker, Op. 71, Act II: No. 12d, Divertissement. Trepak, Russian Dance",Sir Simon Rattle,157.195,0.5,0.395,0.851,0.919,Chill,Chill
+30.0,73,5.0,46.0,overcast,918.44,7,Winter,17.5,inland,Snowy,Chill,Roro (feat. SDM),SDM,122.049,0.536,0.739,0.623,0.652,Chill,Chill
+27.0,28,10.0,98.0,overcast,896.93,2,Spring,11.0,inland,Snowy,Chill,better off,Jeremy Zucker,98.892,0.322,0.708,0.46,0.747,Chill,Chill
+19.0,27,12.0,40.0,overcast,1041.93,12,Winter,17.5,coastal,Snowy,Chill,Putham Puthu Kaalai,S. Janaki,120.944,0.265,0.531,0.445,0.901,Chill,Chill
+27.0,33,14.0,39.0,overcast,1082.13,2,Summer,18.0,coastal,Snowy,Chill,Roro (feat. SDM),SDM,122.049,0.536,0.739,0.623,0.652,Chill,Chill
+17.0,35,4.5,85.0,overcast,1134.21,13,Autumn,9.0,mountain,Snowy,Chill,The One,Kodaline,156.006,0.587,0.43,0.332,0.654,Chill,Chill
+26.0,52,3.5,79.0,overcast,1153.44,14,Autumn,19.0,coastal,Snowy,Chill,Horizont,Udo Lindenberg,108.437,0.584,0.732,0.495,0.674,Chill,Chill
+18.0,38,11.0,20.0,overcast,892.79,7,Autumn,1.5,mountain,Snowy,Chill,Going to California - Remaster,Led Zeppelin,78.044,0.265,0.503,0.522,0.943,Chill,Chill
+19.0,29,11.0,91.0,overcast,879.71,6,Winter,19.0,mountain,Snowy,Chill,"Tchaikovsky: The Nutcracker, Op. 71, Act II: No. 12d, Divertissement. Trepak, Russian Dance",Sir Simon Rattle,157.195,0.5,0.395,0.851,0.919,Chill,Chill
+28.0,25,5.5,78.0,overcast,1163.29,4,Summer,12.0,coastal,Snowy,Chill,O Destino Não Quis,Maneva,132.053,0.444,0.847,0.766,0.74,Chill,Chill
+24.0,51,6.0,60.0,overcast,820.41,1,Autumn,3.5,coastal,Snowy,Chill,Soledad y el Mar (feat. Los Macorinos),Natalia Lafourcade,92.934,0.177,0.726,0.618,0.896,Chill,Chill
+22.0,68,6.5,58.0,overcast,809.03,1,Spring,10.0,mountain,Snowy,Chill,better off,Jeremy Zucker,98.892,0.322,0.708,0.46,0.747,Chill,Chill
+26.0,71,8.0,54.0,overcast,821.83,4,Autumn,11.0,coastal,Snowy,Chill,"Mayakkama Kalakkama (From ""Thiruchitrambalam"")",Anirudh Ravichander,124.029,0.536,0.789,0.877,0.604,Chill,Chill
+26.0,71,8.0,54.0,overcast,821.83,4,Autumn,11.0,coastal,Snowy,Chill,Janu Meri Jaan - Shaan / Soundtrack Version,Asha Bhosle,134.353,0.486,0.492,0.783,0.673,Chill,Chill
+25.0,75,11.0,67.0,overcast,1032.76,13,Summer,3.5,coastal,Snowy,Chill,Sabiá - Ao Vivo,Zé Ramalho,142.331,0.53,0.383,0.275,0.843,Chill,Chill
+24.0,51,6.0,60.0,overcast,820.41,1,Autumn,3.5,coastal,Snowy,Chill,Lo Busqué,Ana Bárbara,124.036,0.435,0.79,0.703,0.697,Chill,Chill
+27.0,76,7.0,23.0,overcast,1187.46,7,Autumn,15.5,coastal,Snowy,Chill,La Pareja Ideal,Marisela,143.44,0.249,0.625,0.52,0.623,Chill,Chill
+18.0,38,11.0,20.0,overcast,892.79,7,Autumn,1.5,mountain,Snowy,Chill,Pehla Nasha,Udit Narayan,151.979,0.34,0.458,0.516,0.774,Chill,Chill
+24.0,23,9.5,34.0,overcast,850.9,5,Spring,3.0,mountain,Snowy,Chill,A Holly Jolly Christmas,Brett Eldredge,71.957,0.474,0.681,0.7,0.621,Chill,Chill
+16.0,55,11.5,54.0,overcast,1174.96,14,Winter,11.5,coastal,Snowy,Chill,"Free Fallin' - Live at the Nokia Theatre, Los Angeles, CA - December 2007",John Mayer,173.509,0.296,0.315,0.435,0.771,Chill,Chill
+16.0,41,1.5,83.0,overcast,867.66,11,Autumn,14.5,coastal,Snowy,Chill,Bahut Pyar Karte Hai - Female Version,Anuradha Paudwal,123.669,0.49,0.452,0.724,0.658,Chill,Chill
+19.0,29,11.0,91.0,overcast,879.71,6,Winter,19.0,mountain,Snowy,Chill,El Ultimo Adiós - Varios Artistas Version,Luis Fonsi,77.986,0.572,0.276,0.285,0.641,Chill,Chill
+17.0,37,15.0,60.0,overcast,1033.2,1,Winter,8.0,coastal,Snowy,Chill,O Destino Não Quis,Maneva,132.053,0.444,0.847,0.766,0.74,Chill,Chill
+18.0,38,11.0,20.0,overcast,892.79,7,Autumn,1.5,mountain,Snowy,Chill,The One,Kodaline,156.006,0.587,0.43,0.332,0.654,Chill,Chill
+26.0,52,3.5,79.0,overcast,1153.44,14,Autumn,19.0,coastal,Snowy,Chill,Janu Meri Jaan - Shaan / Soundtrack Version,Asha Bhosle,134.353,0.486,0.492,0.783,0.673,Chill,Chill
+28.0,25,5.5,78.0,overcast,1163.29,4,Summer,12.0,coastal,Snowy,Chill,El Ultimo Adiós - Varios Artistas Version,Luis Fonsi,77.986,0.572,0.276,0.285,0.641,Chill,Chill
+25.0,24,9.5,91.0,overcast,834.02,13,Winter,3.5,inland,Snowy,Chill,Mauvais ordre,Lomepal,143.992,0.43,0.764,0.426,0.767,Chill,Chill
+24.0,51,6.0,60.0,overcast,820.41,1,Autumn,3.5,coastal,Snowy,Chill,Caribbean Blue,Enya,157.614,0.319,0.386,0.661,0.776,Chill,Chill
+20.0,38,4.5,17.0,overcast,1022.79,14,Winter,17.5,mountain,Snowy,Chill,Soledad y el Mar (feat. Los Macorinos),Natalia Lafourcade,92.934,0.177,0.726,0.618,0.896,Chill,Chill
+28.0,25,5.5,78.0,overcast,1163.29,4,Summer,12.0,coastal,Snowy,Chill,Pehla Nasha,Udit Narayan,151.979,0.34,0.458,0.516,0.774,Chill,Chill
+24.0,51,6.0,60.0,overcast,820.41,1,Autumn,3.5,coastal,Snowy,Chill,"Mayakkama Kalakkama (From ""Thiruchitrambalam"")",Anirudh Ravichander,124.029,0.536,0.789,0.877,0.604,Chill,Chill
+27.0,33,14.0,39.0,overcast,1082.13,2,Summer,18.0,coastal,Snowy,Chill,Sonhos,Caetano Veloso,121.171,0.0914,0.626,0.471,0.826,Chill,Chill
+25.0,24,9.5,91.0,overcast,834.02,13,Winter,3.5,inland,Snowy,Chill,Going to California - Remaster,Led Zeppelin,78.044,0.265,0.503,0.522,0.943,Chill,Chill
+15.0,22,2.5,92.0,overcast,977.7,12,Winter,5.0,mountain,Snowy,Chill,better off,Jeremy Zucker,98.892,0.322,0.708,0.46,0.747,Chill,Chill
+30.0,37,14.5,20.0,overcast,952.28,11,Spring,3.0,coastal,Snowy,Chill,Nee Tholaindhaayo,Leon James,135.087,0.577,0.559,0.176,0.602,Chill,Chill
+24.0,23,9.5,34.0,overcast,850.9,5,Spring,3.0,mountain,Snowy,Chill,Angeles,Elliott Smith,118.139,0.0993,0.53,0.588,0.86,Chill,Chill
+19.0,27,12.0,40.0,overcast,1041.93,12,Winter,17.5,coastal,Snowy,Chill,Like I Want You,Giveon,119.772,0.355,0.678,0.438,0.759,Chill,Chill
+27.0,28,10.0,98.0,overcast,896.93,2,Spring,11.0,inland,Snowy,Chill,Walkin' Back to Georgia,Jim Croce,127.266,0.518,0.661,0.776,0.621,Chill,Chill
+16.0,41,1.5,83.0,overcast,867.66,11,Autumn,14.5,coastal,Snowy,Chill,Kapitel 3.2 - Die kleine Hexe - Das Hörspiel,Santiago Ziesmer,113.06,0.331,0.644,0.779,0.647,Chill,Chill
+20.0,38,4.5,17.0,overcast,1022.79,14,Winter,17.5,mountain,Snowy,Chill,Roro (feat. SDM),SDM,122.049,0.536,0.739,0.623,0.652,Chill,Chill
+24.0,23,9.5,34.0,overcast,850.9,5,Spring,3.0,mountain,Snowy,Chill,If the World Was Ending (feat. Julia Michaels),Julia Michaels,146.99,0.486,0.429,0.661,0.866,Chill,Chill
+24.0,51,6.0,60.0,overcast,820.41,1,Autumn,3.5,coastal,Snowy,Chill,Ivy,Frank Ocean,116.408,0.386,0.575,0.466,0.785,Chill,Chill
+25.0,75,11.0,67.0,overcast,1032.76,13,Summer,3.5,coastal,Snowy,Chill,Kapitel 12: Der Hexenbesenausflug (Folge 146),Bibi Blocksberg,136.412,0.319,0.701,0.767,0.614,Chill,Chill
+24.0,67,8.0,94.0,overcast,803.08,12,Winter,5.5,coastal,Snowy,Chill,El Ultimo Adiós - Varios Artistas Version,Luis Fonsi,77.986,0.572,0.276,0.285,0.641,Chill,Chill
+30.0,73,5.0,46.0,overcast,918.44,7,Winter,17.5,inland,Snowy,Chill,Feathered Indians,Tyler Childers,87.194,0.574,0.536,0.877,0.75,Chill,Chill
+22.0,68,6.5,58.0,overcast,809.03,1,Spring,10.0,mountain,Snowy,Chill,Doing Life With Me,Eric Church,80.993,0.598,0.646,0.606,0.73,Chill,Chill
+24.0,67,8.0,94.0,overcast,803.08,12,Winter,5.5,coastal,Snowy,Chill,Roro (feat. SDM),SDM,122.049,0.536,0.739,0.623,0.652,Chill,Chill
+19.0,29,11.0,91.0,overcast,879.71,6,Winter,19.0,mountain,Snowy,Chill,The One,Kodaline,156.006,0.587,0.43,0.332,0.654,Chill,Chill
+25.0,75,11.0,67.0,overcast,1032.76,13,Summer,3.5,coastal,Snowy,Chill,Horizont,Udo Lindenberg,108.437,0.584,0.732,0.495,0.674,Chill,Chill
+20.0,40,4.0,27.0,overcast,810.06,3,Winter,4.0,coastal,Snowy,Chill,El Ultimo Adiós - Varios Artistas Version,Luis Fonsi,77.986,0.572,0.276,0.285,0.641,Chill,Chill
+27.0,28,10.0,98.0,overcast,896.93,2,Spring,11.0,inland,Snowy,Chill,Putham Puthu Kaalai,S. Janaki,120.944,0.265,0.531,0.445,0.901,Chill,Chill
+18.0,38,11.0,20.0,overcast,892.79,7,Autumn,1.5,mountain,Snowy,Chill,Don't Rain On My Parade,Barbra Streisand,93.791,0.454,0.507,0.634,0.631,Chill,Chill
+25.0,75,11.0,67.0,overcast,1032.76,13,Summer,3.5,coastal,Snowy,Chill,Roro (feat. SDM),SDM,122.049,0.536,0.739,0.623,0.652,Chill,Chill
+22.0,68,6.5,58.0,overcast,809.03,1,Spring,10.0,mountain,Snowy,Chill,Lo Busqué,Ana Bárbara,124.036,0.435,0.79,0.703,0.697,Chill,Chill
+18.0,38,11.0,20.0,overcast,892.79,7,Autumn,1.5,mountain,Snowy,Chill,"Goldberg Variations, BWV 988: Variatio 7 a 1 ovvero 2 Clav. Al tempo di Giga",Lang Lang,70.515,0.0555,0.31,0.566,0.994,Chill,Chill
+25.0,24,9.5,91.0,overcast,834.02,13,Winter,3.5,inland,Snowy,Chill,Angeles,Elliott Smith,118.139,0.0993,0.53,0.588,0.86,Chill,Chill
+27.0,76,7.0,23.0,overcast,1187.46,7,Autumn,15.5,coastal,Snowy,Chill,Coração de Carro Forte,Hungria Hip Hop,135.002,0.392,0.748,0.438,0.76,Chill,Chill
+30.0,73,5.0,46.0,overcast,918.44,7,Winter,17.5,inland,Snowy,Chill,Ben Sana Veda Edemem,Cem Adrian,129.532,0.522,0.457,0.197,0.709,Chill,Chill
+17.0,35,4.5,85.0,overcast,1134.21,13,Autumn,9.0,mountain,Snowy,Chill,Kapitel 3.3 & Kapitel 4.1 - Die kleine Hexe - Das Hörspiel,Santiago Ziesmer,106.169,0.333,0.689,0.529,0.76,Chill,Chill
+24.0,51,6.0,60.0,overcast,820.41,1,Autumn,3.5,coastal,Snowy,Chill,Ben Sana Veda Edemem,Cem Adrian,129.532,0.522,0.457,0.197,0.709,Chill,Chill
+16.0,41,1.5,83.0,overcast,867.66,11,Autumn,14.5,coastal,Snowy,Chill,"Tchaikovsky: The Nutcracker, Op. 71, Act II: No. 12d, Divertissement. Trepak, Russian Dance",Sir Simon Rattle,157.195,0.5,0.395,0.851,0.919,Chill,Chill
+27.0,76,7.0,23.0,overcast,1187.46,7,Autumn,15.5,coastal,Snowy,Chill,El Ultimo Adiós - Varios Artistas Version,Luis Fonsi,77.986,0.572,0.276,0.285,0.641,Chill,Chill
+19.0,27,12.0,40.0,overcast,1041.93,12,Winter,17.5,coastal,Snowy,Chill,Roro (feat. SDM),SDM,122.049,0.536,0.739,0.623,0.652,Chill,Chill
+24.0,67,8.0,94.0,overcast,803.08,12,Winter,5.5,coastal,Snowy,Chill,The One,Kodaline,156.006,0.587,0.43,0.332,0.654,Chill,Chill
+19.0,29,11.0,91.0,overcast,879.71,6,Winter,19.0,mountain,Snowy,Chill,Horizont,Udo Lindenberg,108.437,0.584,0.732,0.495,0.674,Chill,Chill
+24.0,67,8.0,94.0,overcast,803.08,12,Winter,5.5,coastal,Snowy,Chill,Kapitel 3.3 & Kapitel 4.1 - Die kleine Hexe - Das Hörspiel,Santiago Ziesmer,106.169,0.333,0.689,0.529,0.76,Chill,Chill
+16.0,55,11.5,54.0,overcast,1174.96,14,Winter,11.5,coastal,Snowy,Chill,Caribbean Blue,Enya,157.614,0.319,0.386,0.661,0.776,Chill,Chill
+16.0,55,11.5,54.0,overcast,1174.96,14,Winter,11.5,coastal,Snowy,Chill,better off,Jeremy Zucker,98.892,0.322,0.708,0.46,0.747,Chill,Chill
+22.0,68,6.5,58.0,overcast,809.03,1,Spring,10.0,mountain,Snowy,Chill,Better Together,Luke Combs,138.002,0.225,0.552,0.67,0.827,Chill,Chill
+23.0,68,11.0,46.0,cloudy,914.9,13,Winter,5.0,mountain,Snowy,Indie,City Girls,YNW Melly,139.922,0.688,0.631,0.383,0.127,Indie,Indie
+19.0,31,9.5,82.0,cloudy,985.1,3,Autumn,6.5,inland,Snowy,Indie,Algo Está Cambiando,Bomba Estéreo,110.056,0.61,0.537,0.0501,0.626,Indie,Indie
+27.0,24,13.0,10.0,cloudy,814.44,5,Spring,1.0,inland,Snowy,Indie,Good Thing (with Kehlani),Zedd,185.913,0.564,0.693,0.574,0.399,Indie,Indie
+30.0,58,2.0,35.0,cloudy,1180.39,11,Autumn,2.0,mountain,Snowy,Indie,Tu,Marca MP,72.338,0.409,0.518,0.764,0.444,Indie,Indie
+19.0,31,9.5,82.0,cloudy,985.1,3,Autumn,6.5,inland,Snowy,Indie,Adiós Amor,Christian Nodal,177.732,0.431,0.433,0.722,0.169,Indie,Indie
+24.0,74,5.5,73.0,partly cloudy,1011.73,11,Winter,20.0,inland,Snowy,Indie,"Baby, can I hold you tonight",Tracy Chapman,71.75,0.566,0.462,0.354,0.513,Indie,Indie
+30.0,58,2.0,35.0,cloudy,1180.39,11,Autumn,2.0,mountain,Snowy,Indie,Memphis,Money Man,130.058,0.511,0.803,0.769,0.159,Indie,Indie
+19.0,76,13.0,11.0,partly cloudy,1142.31,13,Winter,4.5,inland,Snowy,Indie,Tout oublier,Angèle,105.005,0.542,0.692,0.285,0.493,Indie,Indie
+18.0,64,1.5,24.0,cloudy,1166.92,2,Winter,1.5,mountain,Snowy,Indie,La Vuelta Al Mundo,Calle 13,124.974,0.538,0.748,0.779,0.159,Indie,Indie
+23.0,33,2.5,86.0,cloudy,1146.4,3,Winter,16.5,coastal,Snowy,Indie,Come Closer to Me,Ben E. King,105.88,0.468,0.483,0.794,0.572,Indie,Indie
+16.0,37,13.0,31.0,partly cloudy,1193.0,5,Spring,5.5,coastal,Snowy,Indie,Lean On Me,Cheat Codes,101.829,0.738,0.686,0.45,0.0703,Indie,Indie
+26.0,57,6.0,90.0,cloudy,975.43,4,Autumn,15.0,inland,Snowy,Indie,"Aane Maadi Heluteeni - From ""Guru Shishyaru""",Vijay Prakash,140.053,0.696,0.553,0.602,0.58,Indie,Indie
+18.0,64,1.5,24.0,cloudy,1166.92,2,Winter,1.5,mountain,Snowy,Indie,City Girls,YNW Melly,139.922,0.688,0.631,0.383,0.127,Indie,Indie
+16.0,69,4.5,31.0,partly cloudy,1041.6,0,Spring,11.0,inland,Snowy,Indie,Lean On Me,Cheat Codes,101.829,0.738,0.686,0.45,0.0703,Indie,Indie
+24.0,77,0.5,39.0,partly cloudy,1086.63,9,Spring,4.5,coastal,Snowy,Indie,Por Hacerme el Bueno,Bacilos,98.01,0.79,0.697,0.843,0.0171,Indie,Indie
+27.0,24,13.0,10.0,cloudy,814.44,5,Spring,1.0,inland,Snowy,Indie,WHEN SPARKS FLY,Vince Staples,161.721,0.782,0.699,0.227,0.00664,Indie,Indie
+20.0,64,9.0,41.0,cloudy,837.98,0,Summer,2.5,mountain,Snowy,Indie,Adiós Amor,Christian Nodal,177.732,0.431,0.433,0.722,0.169,Indie,Indie
+16.0,40,7.0,73.0,cloudy,1004.43,8,Spring,2.0,coastal,Snowy,Indie,"Ek Zindagi (From ""Angrezi Medium"")",Sachin-Jigar,110.027,0.609,0.688,0.627,0.0706,Indie,Indie
+28.0,77,7.0,55.0,partly cloudy,1022.93,11,Summer,19.5,coastal,Snowy,Indie,You Ain't Mine (feat. Popcaan),Kyla,103.942,0.846,0.681,0.434,0.0181,Indie,Indie
+20.0,64,9.0,41.0,cloudy,837.98,0,Summer,2.5,mountain,Snowy,Indie,Chlorine,Twenty One Pilots,90.009,0.674,0.609,0.315,0.0735,Indie,Indie
+18.0,65,8.0,10.0,cloudy,803.84,11,Winter,16.0,inland,Snowy,Indie,These Nights,Loud Luxury,120.027,0.714,0.643,0.205,0.00444,Indie,Indie
+28.0,77,8.0,76.0,partly cloudy,1082.17,11,Winter,2.0,mountain,Snowy,Indie,"Aane Maadi Heluteeni - From ""Guru Shishyaru""",Vijay Prakash,140.053,0.696,0.553,0.602,0.58,Indie,Indie
+25.0,74,14.0,42.0,partly cloudy,1166.8,9,Spring,17.5,inland,Snowy,Indie,These Nights,Loud Luxury,120.027,0.714,0.643,0.205,0.00444,Indie,Indie
+23.0,21,5.0,55.0,cloudy,1123.97,1,Winter,2.0,inland,Snowy,Indie,Bachata Rosa,Juan Luis Guerra 4.40,116.484,0.651,0.628,0.579,0.442,Indie,Indie
+30.0,25,9.5,64.0,partly cloudy,1022.32,3,Winter,12.0,coastal,Snowy,Indie,"Aane Maadi Heluteeni - From ""Guru Shishyaru""",Vijay Prakash,140.053,0.696,0.553,0.602,0.58,Indie,Indie
+17.0,22,3.5,65.0,cloudy,812.0,11,Winter,14.5,mountain,Snowy,Indie,Huracán,Gera MX,86.012,0.578,0.774,0.179,0.51,Indie,Indie
+20.0,23,9.5,58.0,partly cloudy,997.17,0,Winter,3.0,coastal,Snowy,Indie,La Vuelta Al Mundo,Calle 13,124.974,0.538,0.748,0.779,0.159,Indie,Indie
+18.0,39,3.5,50.0,cloudy,1039.77,4,Spring,16.5,mountain,Snowy,Indie,Huracán,Gera MX,86.012,0.578,0.774,0.179,0.51,Indie,Indie
+24.0,34,10.5,30.0,partly cloudy,967.99,7,Spring,13.0,coastal,Snowy,Indie,"Baby, can I hold you tonight",Tracy Chapman,71.75,0.566,0.462,0.354,0.513,Indie,Indie
+16.0,69,4.5,31.0,partly cloudy,1041.6,0,Spring,11.0,inland,Snowy,Indie,Photograph,Nickelback,145.916,0.876,0.515,0.385,0.000932,Indie,Indie
+16.0,40,7.0,73.0,cloudy,1004.43,8,Spring,2.0,coastal,Snowy,Indie,Algo Está Cambiando,Bomba Estéreo,110.056,0.61,0.537,0.0501,0.626,Indie,Indie
+15.0,66,5.0,85.0,cloudy,829.98,0,Autumn,4.5,inland,Snowy,Indie,City Girls,YNW Melly,139.922,0.688,0.631,0.383,0.127,Indie,Indie
+20.0,64,9.0,41.0,cloudy,837.98,0,Summer,2.5,mountain,Snowy,Indie,Camionero (Caminhoneiro) [Gentle On My Mind],Roberto Carlos,83.288,0.572,0.5,0.513,0.562,Indie,Indie
+30.0,42,3.0,57.0,cloudy,860.95,6,Winter,1.0,coastal,Snowy,Indie,Chlorine,Twenty One Pilots,90.009,0.674,0.609,0.315,0.0735,Indie,Indie
+27.0,22,10.5,43.0,cloudy,979.95,5,Autumn,4.0,coastal,Snowy,Indie,Good Thing (with Kehlani),Zedd,185.913,0.564,0.693,0.574,0.399,Indie,Indie
+16.0,53,5.5,95.0,cloudy,999.71,2,Spring,13.0,coastal,Snowy,Indie,Homesick,Noah Kahan,169.955,0.643,0.503,0.43,0.0261,Indie,Indie
+25.0,74,14.0,42.0,partly cloudy,1166.8,9,Spring,17.5,inland,Snowy,Indie,Jesus Just Left Chicago - 2006 Remaster,ZZ Top,215.918,0.598,0.34,0.697,0.0853,Indie,Indie
+26.0,57,6.0,90.0,cloudy,975.43,4,Autumn,15.0,inland,Snowy,Indie,Huracán,Gera MX,86.012,0.578,0.774,0.179,0.51,Indie,Indie
+16.0,69,4.5,31.0,partly cloudy,1041.6,0,Spring,11.0,inland,Snowy,Indie,Aléjate de Mí,Camila,145.772,0.536,0.464,0.252,0.159,Indie,Indie
+24.0,34,10.5,30.0,partly cloudy,967.99,7,Spring,13.0,coastal,Snowy,Indie,Tout oublier,Angèle,105.005,0.542,0.692,0.285,0.493,Indie,Indie
+27.0,77,4.5,10.0,cloudy,885.35,10,Winter,6.5,mountain,Snowy,Indie,"Survive (feat. Emeli Sandé, Gucci Mane)",Don Diablo,99.565,0.772,0.585,0.364,0.714,Indie,Indie
+15.0,66,5.0,85.0,cloudy,829.98,0,Autumn,4.5,inland,Snowy,Indie,Tout oublier,Angèle,105.005,0.542,0.692,0.285,0.493,Indie,Indie
+19.0,23,4.5,96.0,partly cloudy,854.45,1,Summer,9.0,mountain,Snowy,Indie,Kesariya,Amitabh Bhattacharya,94.009,0.574,0.577,0.436,0.572,Indie,Indie
+24.0,77,0.5,39.0,partly cloudy,1086.63,9,Spring,4.5,coastal,Snowy,Indie,Frío,Nicki Nicole,179.966,0.614,0.633,0.544,0.0595,Indie,Indie
+24.0,34,10.5,30.0,partly cloudy,967.99,7,Spring,13.0,coastal,Snowy,Indie,Kesariya,Amitabh Bhattacharya,94.009,0.574,0.577,0.436,0.572,Indie,Indie
+18.0,34,11.5,93.0,partly cloudy,830.46,7,Spring,13.0,coastal,Snowy,Indie,Bachata Rosa,Juan Luis Guerra 4.40,116.484,0.651,0.628,0.579,0.442,Indie,Indie
+21.0,57,2.0,67.0,cloudy,823.08,7,Spring,7.5,mountain,Snowy,Indie,"Ek Zindagi (From ""Angrezi Medium"")",Sachin-Jigar,110.027,0.609,0.688,0.627,0.0706,Indie,Indie
+28.0,77,8.0,76.0,partly cloudy,1082.17,11,Winter,2.0,mountain,Snowy,Indie,"Ek Zindagi (From ""Angrezi Medium"")",Sachin-Jigar,110.027,0.609,0.688,0.627,0.0706,Indie,Indie
+30.0,25,9.5,64.0,partly cloudy,1022.32,3,Winter,12.0,coastal,Snowy,Indie,Chlorine,Twenty One Pilots,90.009,0.674,0.609,0.315,0.0735,Indie,Indie
+26.0,57,6.0,90.0,cloudy,975.43,4,Autumn,15.0,inland,Snowy,Indie,Save The World,Swedish House Mafia,126.879,0.665,0.507,0.4,0.0144,Indie,Indie
+24.0,74,5.5,73.0,partly cloudy,1011.73,11,Winter,20.0,inland,Snowy,Indie,Algo Está Cambiando,Bomba Estéreo,110.056,0.61,0.537,0.0501,0.626,Indie,Indie
+18.0,34,11.5,93.0,partly cloudy,830.46,7,Spring,13.0,coastal,Snowy,Indie,Gotta Go My Own Way,Zac Efron,88.995,0.692,0.555,0.313,0.0864,Indie,Indie
+25.0,74,14.0,42.0,partly cloudy,1166.8,9,Spring,17.5,inland,Snowy,Indie,Photograph,Nickelback,145.916,0.876,0.515,0.385,0.000932,Indie,Indie
+20.0,42,6.0,20.0,cloudy,1198.97,10,Spring,8.5,mountain,Snowy,Indie,Memphis,Money Man,130.058,0.511,0.803,0.769,0.159,Indie,Indie
+22.0,41,9.0,91.0,partly cloudy,993.39,13,Summer,19.5,inland,Snowy,Indie,Gotta Go My Own Way,Zac Efron,88.995,0.692,0.555,0.313,0.0864,Indie,Indie
+16.0,40,7.0,73.0,cloudy,1004.43,8,Spring,2.0,coastal,Snowy,Indie,WHEN SPARKS FLY,Vince Staples,161.721,0.782,0.699,0.227,0.00664,Indie,Indie
+28.0,77,8.0,76.0,partly cloudy,1082.17,11,Winter,2.0,mountain,Snowy,Indie,Simply Beautiful,Al Green,147.066,0.224,0.523,0.476,0.587,Indie,Indie
+16.0,53,5.5,95.0,cloudy,999.71,2,Spring,13.0,coastal,Snowy,Indie,Memphis,Money Man,130.058,0.511,0.803,0.769,0.159,Indie,Indie
+19.0,25,7.5,78.0,cloudy,927.22,7,Winter,15.0,coastal,Snowy,Indie,Tomorrow We Fight,Tommee Profitt,124.92,0.501,0.534,0.352,0.127,Indie,Indie
+28.0,41,1.5,82.0,cloudy,1026.06,8,Spring,14.0,coastal,Snowy,Indie,Con Muchas Ganas (En Vivo),Tony Aguirre,120.188,0.543,0.782,0.79,0.496,Indie,Indie
+30.0,44,12.5,88.0,partly cloudy,969.76,10,Spring,17.0,mountain,Snowy,Indie,Te Comencé a Querer,"Tito ""El Bambino""",129.982,0.53,0.809,0.907,0.115,Indie,Indie
+28.0,77,7.0,55.0,partly cloudy,1022.93,11,Summer,19.5,coastal,Snowy,Indie,Memphis,Money Man,130.058,0.511,0.803,0.769,0.159,Indie,Indie
+26.0,60,6.0,27.0,partly cloudy,843.88,14,Summer,9.5,coastal,Snowy,Indie,Lust for a Vampyr,I Monster,95.734,0.503,0.588,0.395,0.00143,Indie,Indie
+16.0,40,7.0,73.0,cloudy,1004.43,8,Spring,2.0,coastal,Snowy,Indie,Cherish You,Mikky Ekko,102.694,0.573,0.641,0.12,0.0208,Indie,Indie
+17.0,70,13.0,33.0,partly cloudy,1161.97,1,Spring,0.0,mountain,Snowy,Indie,Frío,Nicki Nicole,179.966,0.614,0.633,0.544,0.0595,Indie,Indie
+30.0,42,3.0,57.0,cloudy,860.95,6,Winter,1.0,coastal,Snowy,Indie,Gotta Go My Own Way,Zac Efron,88.995,0.692,0.555,0.313,0.0864,Indie,Indie
+19.0,31,9.5,82.0,cloudy,985.1,3,Autumn,6.5,inland,Snowy,Indie,Simply Beautiful,Al Green,147.066,0.224,0.523,0.476,0.587,Indie,Indie
+25.0,20,3.0,93.0,partly cloudy,904.86,3,Winter,7.5,coastal,Snowy,Indie,WHEN SPARKS FLY,Vince Staples,161.721,0.782,0.699,0.227,0.00664,Indie,Indie
+19.0,25,7.5,78.0,cloudy,927.22,7,Winter,15.0,coastal,Snowy,Indie,...& On,Erykah Badu,83.417,0.343,0.78,0.724,0.413,Indie,Indie
+17.0,22,3.5,65.0,cloudy,812.0,11,Winter,14.5,mountain,Snowy,Indie,Bachata Rosa,Juan Luis Guerra 4.40,116.484,0.651,0.628,0.579,0.442,Indie,Indie
+19.0,25,7.5,78.0,cloudy,927.22,7,Winter,15.0,coastal,Snowy,Indie,"How Long - From""Euphoria"" An HBO Original Series",Tove Lo,97.025,0.687,0.668,0.468,0.0157,Indie,Indie
+28.0,77,4.5,68.0,partly cloudy,1175.6,14,Autumn,0.0,coastal,Snowy,Indie,Jesus Just Left Chicago - 2006 Remaster,ZZ Top,215.918,0.598,0.34,0.697,0.0853,Indie,Indie
+15.0,66,5.0,85.0,cloudy,829.98,0,Autumn,4.5,inland,Snowy,Indie,Memphis,Money Man,130.058,0.511,0.803,0.769,0.159,Indie,Indie
+18.0,37,3.0,11.0,partly cloudy,888.19,11,Autumn,1.0,inland,Snowy,Indie,Huracán,Gera MX,86.012,0.578,0.774,0.179,0.51,Indie,Indie
+28.0,77,8.0,76.0,partly cloudy,1082.17,11,Winter,2.0,mountain,Snowy,Indie,Come Closer to Me,Ben E. King,105.88,0.468,0.483,0.794,0.572,Indie,Indie
+30.0,25,9.5,64.0,partly cloudy,1022.32,3,Winter,12.0,coastal,Snowy,Indie,Tout oublier,Angèle,105.005,0.542,0.692,0.285,0.493,Indie,Indie
+26.0,60,6.0,27.0,partly cloudy,843.88,14,Summer,9.5,coastal,Snowy,Indie,West Coast,OneRepublic,134.057,0.699,0.685,0.884,0.317,Indie,Indie
+25.0,74,14.0,42.0,partly cloudy,1166.8,9,Spring,17.5,inland,Snowy,Indie,Memphis,Money Man,130.058,0.511,0.803,0.769,0.159,Indie,Indie
+24.0,40,6.0,13.0,cloudy,803.48,7,Autumn,15.5,mountain,Snowy,Indie,Good Thing (with Kehlani),Zedd,185.913,0.564,0.693,0.574,0.399,Indie,Indie
+26.0,57,6.0,90.0,cloudy,975.43,4,Autumn,15.0,inland,Snowy,Indie,Simply Beautiful,Al Green,147.066,0.224,0.523,0.476,0.587,Indie,Indie
+28.0,41,1.5,82.0,cloudy,1026.06,8,Spring,14.0,coastal,Snowy,Indie,Camionero (Caminhoneiro) [Gentle On My Mind],Roberto Carlos,83.288,0.572,0.5,0.513,0.562,Indie,Indie
+26.0,38,2.5,50.0,partly cloudy,836.75,12,Autumn,6.0,coastal,Snowy,Indie,Good Thing (with Kehlani),Zedd,185.913,0.564,0.693,0.574,0.399,Indie,Indie
+20.0,65,10.0,42.0,cloudy,1080.21,10,Autumn,17.0,coastal,Snowy,Indie,Kesariya,Amitabh Bhattacharya,94.009,0.574,0.577,0.436,0.572,Indie,Indie
+24.0,70,10.5,15.0,partly cloudy,1137.19,12,Summer,0.0,inland,Snowy,Indie,Simply Beautiful,Al Green,147.066,0.224,0.523,0.476,0.587,Indie,Indie
+16.0,53,5.5,95.0,cloudy,999.71,2,Spring,13.0,coastal,Snowy,Indie,Cherish You,Mikky Ekko,102.694,0.573,0.641,0.12,0.0208,Indie,Indie
+18.0,39,3.5,50.0,cloudy,1039.77,4,Spring,16.5,mountain,Snowy,Indie,RampartRange,BONES,170.109,0.407,0.847,0.476,0.00303,Indie,Indie
+22.0,73,8.5,30.0,cloudy,936.21,3,Autumn,19.0,coastal,Snowy,Indie,Tu,Marca MP,72.338,0.409,0.518,0.764,0.444,Indie,Indie
+22.0,41,9.0,91.0,partly cloudy,993.39,13,Summer,19.5,inland,Snowy,Indie,Tomorrow We Fight,Tommee Profitt,124.92,0.501,0.534,0.352,0.127,Indie,Indie
+28.0,77,8.0,76.0,partly cloudy,1082.17,11,Winter,2.0,mountain,Snowy,Indie,Memphis,Money Man,130.058,0.511,0.803,0.769,0.159,Indie,Indie
+27.0,24,13.0,10.0,cloudy,814.44,5,Spring,1.0,inland,Snowy,Indie,"Ek Zindagi (From ""Angrezi Medium"")",Sachin-Jigar,110.027,0.609,0.688,0.627,0.0706,Indie,Indie
+25.0,24,12.5,63.0,cloudy,1177.6,7,Autumn,3.5,coastal,Snowy,Indie,"Ek Zindagi (From ""Angrezi Medium"")",Sachin-Jigar,110.027,0.609,0.688,0.627,0.0706,Indie,Indie
+23.0,21,5.0,55.0,cloudy,1123.97,1,Winter,2.0,inland,Snowy,Indie,Photograph,Nickelback,145.916,0.876,0.515,0.385,0.000932,Indie,Indie
+28.0,77,7.0,55.0,partly cloudy,1022.93,11,Summer,19.5,coastal,Snowy,Indie,Come Closer to Me,Ben E. King,105.88,0.468,0.483,0.794,0.572,Indie,Indie
+30.0,42,3.0,57.0,cloudy,860.95,6,Winter,1.0,coastal,Snowy,Indie,Kesariya,Amitabh Bhattacharya,94.009,0.574,0.577,0.436,0.572,Indie,Indie
+16.0,53,5.5,95.0,cloudy,999.71,2,Spring,13.0,coastal,Snowy,Indie,I Wanna Get High,Cypress Hill,81.936,0.525,0.734,0.332,0.0773,Indie,Indie
+20.0,64,9.0,41.0,cloudy,837.98,0,Summer,2.5,mountain,Snowy,Indie,Good Thing (with Kehlani),Zedd,185.913,0.564,0.693,0.574,0.399,Indie,Indie
+28.0,77,8.0,76.0,partly cloudy,1082.17,11,Winter,2.0,mountain,Snowy,Indie,Homesick,Noah Kahan,169.955,0.643,0.503,0.43,0.0261,Indie,Indie
+20.0,23,9.5,58.0,partly cloudy,997.17,0,Winter,3.0,coastal,Snowy,Indie,Simply Beautiful,Al Green,147.066,0.224,0.523,0.476,0.587,Indie,Indie
+17.0,70,13.0,33.0,partly cloudy,1161.97,1,Spring,0.0,mountain,Snowy,Indie,Camionero (Caminhoneiro) [Gentle On My Mind],Roberto Carlos,83.288,0.572,0.5,0.513,0.562,Indie,Indie
+26.0,60,6.0,27.0,partly cloudy,843.88,14,Summer,9.5,coastal,Snowy,Indie,RampartRange,BONES,170.109,0.407,0.847,0.476,0.00303,Indie,Indie
+-5.0,88,9.5,94.0,overcast,993.21,1,Winter,1.5,inland,Snowy,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",Rochak Kohli,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+-9.0,84,12.0,76.0,overcast,981.36,0,Winter,4.5,inland,Snowy,Jazz,Pa' Todo el Año,José Alfredo Jimenez,82.777,0.308,0.437,0.731,0.587,Jazz,Jazz
+2.0,61,19.5,85.0,overcast,996.86,1,Winter,3.0,inland,Snowy,Jazz,I'm Not The Only One,Sam Smith,82.001,0.485,0.677,0.493,0.529,Jazz,Jazz
+-6.0,71,9.0,86.0,overcast,992.58,1,Winter,4.0,mountain,Snowy,Jazz,Reminiscencias,Julio Jaramillo,79.338,0.418,0.757,0.729,0.59,Jazz,Jazz
+-4.0,79,16.0,69.0,overcast,989.65,0,Winter,4.5,mountain,Snowy,Jazz,Kapitel 08: Der Hexenbesenausflug (Folge 146),Bibi Blocksberg,92.621,0.245,0.744,0.566,0.535,Jazz,Jazz
+-7.0,90,0.5,90.0,overcast,985.69,0,Winter,1.0,inland,Snowy,Jazz,Reminiscencias,Julio Jaramillo,79.338,0.418,0.757,0.729,0.59,Jazz,Jazz
+-9.0,65,4.0,86.0,overcast,980.51,0,Winter,2.5,mountain,Snowy,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",Neha Kakkar,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+0.0,68,16.0,66.0,overcast,984.94,0,Winter,2.0,mountain,Snowy,Jazz,Just the Two of Us,"Grover Washington, Jr.",95.77,0.488,0.802,0.624,0.572,Jazz,Jazz
+-11.0,91,9.0,74.0,overcast,988.61,4,Winter,2.5,mountain,Snowy,Jazz,Con la Misma Piedra,Julio Iglesias,90.469,0.498,0.664,0.479,0.564,Jazz,Jazz
+-9.0,79,2.5,56.0,overcast,995.49,1,Winter,3.0,mountain,Snowy,Jazz,I'm Not The Only One,Sam Smith,82.001,0.485,0.677,0.493,0.529,Jazz,Jazz
+-6.0,92,4.5,97.0,overcast,985.09,1,Winter,1.5,inland,Snowy,Jazz,Tengo Ganas,Andrés Cepeda,99.105,0.471,0.745,0.545,0.539,Jazz,Jazz
+-4.0,96,17.0,72.0,partly cloudy,991.82,0,Winter,2.0,mountain,Snowy,Jazz,Still Beating,Mac DeMarco,78.477,0.496,0.709,0.469,0.581,Jazz,Jazz
+-6.0,99,8.5,99.0,overcast,992.5,10,Winter,1.0,mountain,Snowy,Jazz,Still Beating,Mac DeMarco,78.477,0.496,0.709,0.469,0.581,Jazz,Jazz
+-1.0,83,19.0,85.0,partly cloudy,982.46,7,Winter,4.0,inland,Snowy,Jazz,Still Beating,Mac DeMarco,78.477,0.496,0.709,0.469,0.581,Jazz,Jazz
+-9.0,61,13.0,54.0,overcast,992.24,1,Winter,1.5,inland,Snowy,Jazz,Reminiscencias,Julio Jaramillo,79.338,0.418,0.757,0.729,0.59,Jazz,Jazz
+6.0,39,3.5,83.0,cloudy,1015.2,6,Summer,8.5,inland,Snowy,Jazz,Reminiscencias,Julio Jaramillo,79.338,0.418,0.757,0.729,0.59,Jazz,Jazz
+0.0,92,7.0,92.0,overcast,994.14,0,Winter,1.0,inland,Snowy,Jazz,Thank You - (Acoustic) [Live],Dido,79.548,0.407,0.539,0.614,0.587,Jazz,Jazz
+-1.0,74,15.5,90.0,overcast,983.35,0,Winter,4.0,inland,Snowy,Jazz,Pistoleros Famosos,Los Cadetes De Linares,97.488,0.49,0.743,0.959,0.522,Jazz,Jazz
+3.0,95,19.5,108.0,overcast,980.86,5,Winter,2.0,mountain,Snowy,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+-3.0,70,6.0,93.0,overcast,984.01,1,Winter,3.0,inland,Snowy,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 06,Fünf Freunde,84.97,0.391,0.585,0.541,0.59,Jazz,Jazz
+-8.0,63,0.5,73.0,overcast,994.16,1,Winter,3.0,mountain,Snowy,Jazz,Wild Irish Roses,Smino,86.947,0.295,0.639,0.634,0.554,Jazz,Jazz
+-6.0,74,0.5,66.0,overcast,989.13,0,Winter,1.5,inland,Snowy,Jazz,Pistoleros Famosos,Los Cadetes De Linares,97.488,0.49,0.743,0.959,0.522,Jazz,Jazz
+-10.0,69,4.5,76.0,overcast,985.12,0,Winter,4.5,mountain,Snowy,Jazz,Strangers In The Night,Frank Sinatra,90.348,0.473,0.259,0.539,0.592,Jazz,Jazz
+0.0,60,6.5,89.0,overcast,1197.92,14,Autumn,19.0,coastal,Snowy,Jazz,Wild Irish Roses,Smino,86.947,0.295,0.639,0.634,0.554,Jazz,Jazz
+4.0,65,16.5,91.0,overcast,982.75,0,Winter,3.0,inland,Snowy,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 09,Fünf Freunde,86.661,0.328,0.628,0.582,0.577,Jazz,Jazz
+-10.0,77,19.0,83.0,overcast,995.49,1,Winter,4.0,mountain,Snowy,Jazz,Wonderful Christmastime,Pentatonix,70.026,0.483,0.692,0.698,0.503,Jazz,Jazz
+1.0,76,1.5,79.0,overcast,983.45,0,Winter,2.5,inland,Snowy,Jazz,Return of the Mack - A Capella,Mark Morrison,93.89,0.198,0.686,0.837,0.576,Jazz,Jazz
+-10.0,93,1.5,79.0,overcast,981.57,0,Winter,1.5,inland,Snowy,Jazz,Return of the Mack - A Capella,Mark Morrison,93.89,0.198,0.686,0.837,0.576,Jazz,Jazz
+-2.0,93,1.0,71.0,overcast,980.58,1,Winter,3.5,mountain,Snowy,Jazz,Just the Two of Us,"Grover Washington, Jr.",95.77,0.488,0.802,0.624,0.572,Jazz,Jazz
+1.0,93,32.5,70.0,overcast,999.74,9,Winter,3.0,inland,Snowy,Jazz,Hold On - Remastered 2010,John Lennon,83.383,0.21,0.684,0.681,0.538,Jazz,Jazz
+-2.0,86,15.0,54.0,overcast,992.74,1,Winter,1.5,mountain,Snowy,Jazz,Melliname,Harish Raghavendra,91.936,0.4,0.662,0.541,0.568,Jazz,Jazz
+-7.0,76,7.5,68.0,overcast,981.83,1,Winter,3.5,inland,Snowy,Jazz,Kapitel 16: Das große Gewitter (Folge 153),Benjamin Blümchen,78.274,0.335,0.673,0.469,0.511,Jazz,Jazz
+2.0,93,2.5,73.0,overcast,990.23,5,Winter,2.5,mountain,Snowy,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+-8.0,79,11.5,76.0,overcast,994.69,1,Winter,3.5,mountain,Snowy,Jazz,Vete Ya,Valentín Elizalde,88.018,0.323,0.811,0.764,0.504,Jazz,Jazz
+-12.0,83,39.5,71.0,overcast,988.88,6,Winter,0.5,mountain,Snowy,Jazz,Kapitel 08: Der Hexenbesenausflug (Folge 146),Bibi Blocksberg,92.621,0.245,0.744,0.566,0.535,Jazz,Jazz
+-5.0,91,10.5,54.0,overcast,994.83,1,Winter,4.5,mountain,Snowy,Jazz,Cry Baby,Janis Joplin,83.308,0.418,0.474,0.504,0.514,Jazz,Jazz
+2.0,97,11.0,105.0,overcast,995.35,11,Winter,1.0,inland,Snowy,Jazz,Melliname,Harish Raghavendra,91.936,0.4,0.662,0.541,0.568,Jazz,Jazz
+-1.0,97,5.5,89.0,overcast,998.01,2,Winter,2.0,mountain,Snowy,Jazz,Pa' Todo el Año,José Alfredo Jimenez,82.777,0.308,0.437,0.731,0.587,Jazz,Jazz
+0.0,76,16.0,60.0,partly cloudy,999.71,1,Winter,3.5,mountain,Snowy,Jazz,Pa' Todo el Año,José Alfredo Jimenez,82.777,0.308,0.437,0.731,0.587,Jazz,Jazz
+8.0,72,19.0,72.0,overcast,988.49,0,Winter,3.5,mountain,Snowy,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+1.0,84,1.0,72.0,overcast,989.89,0,Winter,4.5,mountain,Snowy,Jazz,Mi Gata,Standly,94.994,0.372,0.862,0.494,0.554,Jazz,Jazz
+-4.0,72,15.0,64.0,partly cloudy,996.18,1,Winter,4.5,inland,Snowy,Jazz,Wild Irish Roses,Smino,86.947,0.295,0.639,0.634,0.554,Jazz,Jazz
+1.0,72,13.0,51.0,partly cloudy,987.53,0,Winter,3.0,inland,Snowy,Jazz,Life,Hamza,84.499,0.497,0.554,0.459,0.554,Jazz,Jazz
+4.0,64,2.5,70.0,overcast,997.74,1,Winter,3.0,mountain,Snowy,Jazz,Mary Es Mi Amor,Leo Dan,89.887,0.402,0.341,0.522,0.519,Jazz,Jazz
+-10.0,60,1.5,98.0,overcast,993.36,1,Winter,2.0,inland,Snowy,Jazz,Grandma's Hands,Bill Withers,82.366,0.312,0.731,0.578,0.593,Jazz,Jazz
+-3.0,102,45.0,107.0,overcast,983.34,6,Winter,5.5,mountain,Snowy,Jazz,Venecia sin ti - Que c'est triste Venise,Charles Aznavour,81.763,0.33,0.268,0.66,0.522,Jazz,Jazz
+-4.0,96,7.5,93.0,overcast,990.87,1,Winter,5.0,mountain,Snowy,Jazz,I'm On Fire,Bruce Springsteen,88.591,0.446,0.62,0.868,0.589,Jazz,Jazz
+-7.0,89,1.0,63.0,overcast,993.79,1,Winter,4.0,mountain,Snowy,Jazz,Vete Ya,Valentín Elizalde,88.018,0.323,0.811,0.764,0.504,Jazz,Jazz
+1.0,95,11.0,75.0,overcast,989.99,1,Winter,4.0,mountain,Snowy,Jazz,Queen Tings,Masego,88.006,0.461,0.818,0.532,0.598,Jazz,Jazz
+-3.0,100,17.0,77.0,overcast,989.35,5,Winter,4.0,inland,Snowy,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 09,Fünf Freunde,86.661,0.328,0.628,0.582,0.577,Jazz,Jazz
+-4.0,76,3.0,91.0,overcast,991.95,1,Winter,3.0,mountain,Snowy,Jazz,Execute Them,Inspectah Deck,96.01,0.482,0.778,0.744,0.571,Jazz,Jazz
+0.0,60,1.0,71.0,partly cloudy,994.29,0,Winter,3.0,inland,Snowy,Jazz,Execute Them,Inspectah Deck,96.01,0.482,0.778,0.744,0.571,Jazz,Jazz
+-7.0,99,2.5,53.0,overcast,997.66,0,Winter,4.5,inland,Snowy,Jazz,I'm On Fire,Bruce Springsteen,88.591,0.446,0.62,0.868,0.589,Jazz,Jazz
+3.0,87,7.5,77.0,overcast,990.74,0,Winter,1.5,mountain,Snowy,Jazz,Mi Gata,Standly,94.994,0.372,0.862,0.494,0.554,Jazz,Jazz
+-10.0,72,1.0,94.0,overcast,995.23,0,Winter,2.0,inland,Snowy,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",KK,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+4.0,55,4.5,90.0,partly cloudy,1171.78,0,Spring,10.0,coastal,Snowy,Jazz,Life,Hamza,84.499,0.497,0.554,0.459,0.554,Jazz,Jazz
+-4.0,69,14.5,52.0,partly cloudy,982.79,0,Winter,4.5,mountain,Snowy,Jazz,Queen Tings,Masego,88.006,0.461,0.818,0.532,0.598,Jazz,Jazz
+-10.0,65,6.5,53.0,overcast,980.77,0,Winter,4.0,mountain,Snowy,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 06,Fünf Freunde,84.97,0.391,0.585,0.541,0.59,Jazz,Jazz
+-7.0,88,2.5,62.0,overcast,996.46,0,Winter,2.5,mountain,Snowy,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+-7.0,81,11.0,55.0,overcast,987.24,1,Winter,3.0,mountain,Snowy,Jazz,Cry Baby,Janis Joplin,83.308,0.418,0.474,0.504,0.514,Jazz,Jazz
+-10.0,96,18.5,63.0,overcast,999.65,1,Winter,1.5,inland,Snowy,Jazz,I'm On Fire,Bruce Springsteen,88.591,0.446,0.62,0.868,0.589,Jazz,Jazz
+-7.0,85,1.0,76.0,overcast,989.97,1,Winter,3.0,inland,Snowy,Jazz,Route 66,Natalie Cole,75.022,0.241,0.667,0.651,0.514,Jazz,Jazz
+-5.0,61,10.5,70.0,overcast,988.25,0,Winter,3.5,mountain,Snowy,Jazz,Life,Hamza,84.499,0.497,0.554,0.459,0.554,Jazz,Jazz
+-1.0,99,4.0,91.0,overcast,996.57,0,Winter,4.0,mountain,Snowy,Jazz,Margherita,Coez,89.85,0.365,0.709,0.505,0.6,Jazz,Jazz
+-6.0,67,17.0,73.0,overcast,993.6,1,Winter,5.0,mountain,Snowy,Jazz,Con la Misma Piedra,Julio Iglesias,90.469,0.498,0.664,0.479,0.564,Jazz,Jazz
+0.0,72,7.5,70.0,partly cloudy,990.77,0,Winter,1.5,mountain,Snowy,Jazz,Fire on the Mountain - 2013 Remaster,Grateful Dead,76.669,0.461,0.788,0.906,0.528,Jazz,Jazz
+4.0,67,16.5,56.0,partly cloudy,997.99,0,Winter,2.0,mountain,Snowy,Jazz,Mary Es Mi Amor,Leo Dan,89.887,0.402,0.341,0.522,0.519,Jazz,Jazz
+-6.0,106,33.0,82.0,overcast,995.73,1,Winter,1.5,mountain,Snowy,Jazz,Vete Ya,Valentín Elizalde,88.018,0.323,0.811,0.764,0.504,Jazz,Jazz
+-13.0,82,5.0,109.0,partly cloudy,987.16,14,Winter,1.5,inland,Snowy,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",Rochak Kohli,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+0.0,75,3.5,56.0,overcast,997.51,0,Winter,5.0,mountain,Snowy,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 06,Fünf Freunde,84.97,0.391,0.585,0.541,0.59,Jazz,Jazz
+-5.0,75,5.5,53.0,overcast,988.15,0,Winter,2.5,mountain,Snowy,Jazz,Cry Baby,Janis Joplin,83.308,0.418,0.474,0.504,0.514,Jazz,Jazz
+-4.0,74,7.0,63.0,overcast,989.74,0,Winter,2.0,inland,Snowy,Jazz,"Please, Please, Please, Let Me Get What I Want - 2011 Remaster",The Smiths,91.581,0.468,0.241,0.451,0.534,Jazz,Jazz
+1.0,96,17.5,70.0,overcast,988.72,7,Winter,1.5,mountain,Snowy,Jazz,Tengo Ganas,Andrés Cepeda,99.105,0.471,0.745,0.545,0.539,Jazz,Jazz
+2.0,82,3.0,59.0,overcast,986.34,0,Winter,4.5,mountain,Snowy,Jazz,I'm Not The Only One,Sam Smith,82.001,0.485,0.677,0.493,0.529,Jazz,Jazz
+-6.0,90,20.0,95.0,overcast,989.07,1,Winter,5.0,mountain,Snowy,Jazz,Route 66,Natalie Cole,75.022,0.241,0.667,0.651,0.514,Jazz,Jazz
+2.0,85,18.5,65.0,overcast,986.7,0,Winter,3.0,inland,Snowy,Jazz,April,Fiersa Besari,79.752,0.466,0.399,0.573,0.587,Jazz,Jazz
+4.0,84,13.0,55.0,overcast,985.32,1,Winter,1.5,mountain,Snowy,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",KK,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+-9.0,95,14.5,50.0,overcast,984.41,0,Winter,1.5,mountain,Snowy,Jazz,Just the Two of Us,"Grover Washington, Jr.",95.77,0.488,0.802,0.624,0.572,Jazz,Jazz
+-10.0,106,34.0,100.0,overcast,994.07,1,Winter,2.0,mountain,Snowy,Jazz,Pa' Todo el Año,José Alfredo Jimenez,82.777,0.308,0.437,0.731,0.587,Jazz,Jazz
+-10.0,67,3.5,66.0,overcast,995.96,1,Winter,1.5,inland,Snowy,Jazz,Reminiscencias,Julio Jaramillo,79.338,0.418,0.757,0.729,0.59,Jazz,Jazz
+0.0,67,5.5,92.0,partly cloudy,984.81,0,Winter,2.0,mountain,Snowy,Jazz,Route 66,Natalie Cole,75.022,0.241,0.667,0.651,0.514,Jazz,Jazz
+-1.0,78,11.0,95.0,overcast,999.15,0,Winter,4.0,mountain,Snowy,Jazz,Route 66,Natalie Cole,75.022,0.241,0.667,0.651,0.514,Jazz,Jazz
+4.0,67,13.5,59.0,overcast,981.53,1,Winter,3.0,inland,Snowy,Jazz,"Please, Please, Please, Let Me Get What I Want - 2011 Remaster",The Smiths,91.581,0.468,0.241,0.451,0.534,Jazz,Jazz
+-5.0,80,3.0,99.0,overcast,989.91,0,Winter,1.5,mountain,Snowy,Jazz,Tengo Ganas,Andrés Cepeda,99.105,0.471,0.745,0.545,0.539,Jazz,Jazz
+0.0,61,2.0,57.0,partly cloudy,995.87,1,Winter,3.0,inland,Snowy,Jazz,comethru (with Bea Miller),Jeremy Zucker,94.024,0.192,0.757,0.595,0.572,Jazz,Jazz
+-2.0,75,8.0,80.0,overcast,987.92,1,Winter,4.0,inland,Snowy,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",KK,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+-7.0,87,19.0,84.0,overcast,993.9,0,Winter,3.0,mountain,Snowy,Jazz,Execute Them,Inspectah Deck,96.01,0.482,0.778,0.744,0.571,Jazz,Jazz
+-2.0,64,14.0,63.0,partly cloudy,994.6,0,Winter,4.0,mountain,Snowy,Jazz,Queen Tings,Masego,88.006,0.461,0.818,0.532,0.598,Jazz,Jazz
+1.0,87,5.5,66.0,overcast,983.9,1,Winter,2.0,inland,Snowy,Jazz,Kapitel 08: Der Hexenbesenausflug (Folge 146),Bibi Blocksberg,92.621,0.245,0.744,0.566,0.535,Jazz,Jazz
+-13.0,65,10.5,62.0,cloudy,873.6,13,Autumn,10.5,coastal,Snowy,Jazz,Break It To Me Gently,Brenda Lee,92.032,0.26,0.539,0.492,0.588,Jazz,Jazz
+-12.0,98,26.0,88.0,partly cloudy,996.82,5,Winter,1.0,inland,Snowy,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+7.0,106,27.0,70.0,overcast,999.73,10,Winter,1.0,mountain,Snowy,Jazz,I'm Not The Only One,Sam Smith,82.001,0.485,0.677,0.493,0.529,Jazz,Jazz
+-3.0,76,2.0,60.0,partly cloudy,994.07,1,Winter,2.5,inland,Snowy,Jazz,Wonderful Christmastime,Pentatonix,70.026,0.483,0.692,0.698,0.503,Jazz,Jazz
+-7.0,98,30.0,86.0,overcast,985.11,4,Winter,1.0,inland,Snowy,Jazz,Cry for Help,Rick Astley,89.913,0.435,0.567,0.545,0.561,Jazz,Jazz
+2.0,75,2.5,74.0,overcast,998.57,1,Winter,2.5,inland,Snowy,Jazz,Pistoleros Famosos,Los Cadetes De Linares,97.488,0.49,0.743,0.959,0.522,Jazz,Jazz
+-5.0,67,4.0,64.0,overcast,991.81,1,Winter,4.0,inland,Snowy,Jazz,Margherita,Coez,89.85,0.365,0.709,0.505,0.6,Jazz,Jazz
+1.0,92,11.0,80.0,partly cloudy,999.17,0,Winter,4.0,mountain,Snowy,Jazz,Tengo Ganas,Andrés Cepeda,99.105,0.471,0.745,0.545,0.539,Jazz,Jazz
+2.0,96,2.0,83.0,overcast,993.76,1,Winter,4.5,mountain,Snowy,Jazz,Se Acabo (En Vivo),Lenin Ramírez,83.133,0.364,0.593,0.652,0.515,Jazz,Jazz
+0.0,67,8.5,54.0,overcast,989.27,1,Winter,5.0,mountain,Snowy,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 06,Fünf Freunde,84.97,0.391,0.585,0.541,0.59,Jazz,Jazz
+-2.0,86,2.0,58.0,overcast,987.21,0,Winter,4.5,inland,Snowy,Jazz,comethru (with Bea Miller),Jeremy Zucker,94.024,0.192,0.757,0.595,0.572,Jazz,Jazz
+34.0,66,8.5,95.0,cloudy,1023.42,10,Spring,16.5,coastal,Snowy,Pop,Should've Been A Cowboy,Toby Keith,133.839,0.793,0.585,0.732,0.351,Pop,Pop
+37.0,51,7.0,11.0,partly cloudy,1181.54,10,Spring,14.5,inland,Snowy,Pop,The Reflex - Single Version; 2010 Remaster,Duran Duran,126.701,0.888,0.554,0.82,0.107,Pop,Pop
+35.0,25,1.5,94.0,cloudy,800.23,4,Spring,5.0,coastal,Snowy,Pop,Saawariya (feat. Arjun Bijlani),Kumar Sanu,177.049,0.78,0.665,0.881,0.54,Pop,Pop
+42.0,66,12.0,44.0,overcast,939.18,14,Summer,12.0,inland,Snowy,Pop,C'est La Vie,Stereophonics,148.054,0.925,0.459,0.826,0.0471,Pop,Pop
+34.0,47,2.0,10.0,overcast,1152.88,2,Autumn,15.5,inland,Snowy,Pop,Daddy Cool,Boney M.,124.431,0.777,0.763,0.929,0.281,Pop,Pop
+38.0,21,0.0,14.0,cloudy,960.81,2,Autumn,6.0,mountain,Snowy,Pop,1979 - Remastered 2012,The Smashing Pumpkins,126.879,0.787,0.767,0.964,0.0163,Pop,Pop
+48.0,76,13.5,21.0,partly cloudy,1138.17,1,Autumn,2.0,mountain,Snowy,Pop,Y.A.L.A.,M.I.A.,124.986,0.916,0.79,0.734,0.121,Pop,Pop
+48.0,40,7.0,91.0,partly cloudy,1184.13,3,Autumn,5.0,coastal,Snowy,Pop,Putariazinha,Felipe Amorim,130.029,0.785,0.885,0.704,0.0606,Pop,Pop
+33.0,69,5.0,81.0,partly cloudy,994.68,12,Autumn,16.5,inland,Snowy,Pop,Chain My Heart,Bebe Rexha,123.992,0.849,0.663,0.722,0.0791,Pop,Pop
+42.0,20,5.5,40.0,overcast,1058.82,4,Autumn,15.0,inland,Snowy,Pop,No Sigue Modas Aka Ella No Sigue Modas,Juan Magán,128.041,0.862,0.685,0.884,0.00757,Pop,Pop
+44.0,61,9.5,51.0,partly cloudy,1157.12,7,Winter,10.0,mountain,Snowy,Pop,All-American Girl,Carrie Underwood,123.991,0.805,0.624,0.77,0.0466,Pop,Pop
+48.0,51,3.0,59.0,overcast,932.02,8,Autumn,5.5,mountain,Snowy,Pop,Never Can Say Goodbye - Single Version,Gloria Gaynor,125.681,0.882,0.611,0.895,0.000588,Pop,Pop
+43.0,48,5.0,26.0,partly cloudy,936.13,7,Summer,9.0,inland,Snowy,Pop,Chain My Heart,Bebe Rexha,123.992,0.849,0.663,0.722,0.0791,Pop,Pop
+41.0,75,6.5,92.0,overcast,1026.83,1,Autumn,16.5,mountain,Snowy,Pop,London Calling - Remastered,The Clash,133.769,0.801,0.651,0.776,0.123,Pop,Pop
+45.0,49,2.0,79.0,partly cloudy,810.56,3,Summer,0.5,coastal,Snowy,Pop,Don't Go Breaking My Heart,Elton John,131.459,0.844,0.729,0.777,0.149,Pop,Pop
+37.0,51,7.0,11.0,partly cloudy,1181.54,10,Spring,14.5,inland,Snowy,Pop,151 Rum,JID,129.983,0.867,0.756,0.666,0.155,Pop,Pop
+34.0,68,5.0,43.0,overcast,975.37,1,Winter,19.5,mountain,Snowy,Pop,Take Me or Leave Me,Idina Menzel,175.043,0.763,0.457,0.87,0.318,Pop,Pop
+33.0,30,5.5,92.0,cloudy,1186.34,10,Spring,7.5,inland,Snowy,Pop,Monster,Gabry Ponte,128.16,0.794,0.83,0.607,0.0253,Pop,Pop
+34.0,66,8.5,95.0,cloudy,1023.42,10,Spring,16.5,coastal,Snowy,Pop,Porfa no te vayas,Beret,171.976,0.853,0.589,0.792,0.371,Pop,Pop
+42.0,61,13.0,69.0,overcast,1004.98,0,Summer,11.0,mountain,Snowy,Pop,Monster,Gabry Ponte,128.16,0.794,0.83,0.607,0.0253,Pop,Pop
+41.0,43,4.0,63.0,overcast,1044.04,12,Winter,12.5,mountain,Snowy,Pop,Make No Sense,YoungBoy Never Broke Again,154.904,0.733,0.876,0.962,0.0208,Pop,Pop
+34.0,70,6.0,69.0,cloudy,922.46,3,Summer,6.0,coastal,Snowy,Pop,Bad Boy,Cascada,139.991,0.978,0.666,0.63,0.0149,Pop,Pop
+33.0,48,9.5,83.0,overcast,1079.53,8,Summer,15.0,coastal,Snowy,Pop,Greased Lightnin',John Travolta,159.94,0.849,0.579,0.926,0.144,Pop,Pop
+49.0,26,1.5,46.0,partly cloudy,1156.95,7,Winter,1.5,coastal,Snowy,Pop,No Sigue Modas Aka Ella No Sigue Modas,Juan Magán,128.041,0.862,0.685,0.884,0.00757,Pop,Pop
+44.0,58,3.5,99.0,partly cloudy,994.28,0,Winter,18.5,inland,Snowy,Pop,Greased Lightnin',John Travolta,159.94,0.849,0.579,0.926,0.144,Pop,Pop
+48.0,40,7.0,91.0,partly cloudy,1184.13,3,Autumn,5.0,coastal,Snowy,Pop,Should've Been A Cowboy,Toby Keith,133.839,0.793,0.585,0.732,0.351,Pop,Pop
+45.0,49,2.0,79.0,partly cloudy,810.56,3,Summer,0.5,coastal,Snowy,Pop,Blaues Licht,RAF Camora,144.953,0.828,0.819,0.693,0.39,Pop,Pop
+36.0,47,7.5,24.0,partly cloudy,1016.26,4,Autumn,3.5,mountain,Snowy,Pop,London Calling - Remastered,The Clash,133.769,0.801,0.651,0.776,0.123,Pop,Pop
+45.0,23,3.0,73.0,overcast,999.13,0,Autumn,7.0,mountain,Snowy,Pop,Na Na Na (Na Na Na Na Na Na Na Na Na),My Chemical Romance,165.981,0.986,0.411,0.649,0.000264,Pop,Pop
+43.0,37,7.5,97.0,partly cloudy,1199.21,3,Spring,12.5,mountain,Snowy,Pop,Should've Been A Cowboy,Toby Keith,133.839,0.793,0.585,0.732,0.351,Pop,Pop
+37.0,74,12.5,86.0,cloudy,1034.92,3,Autumn,6.0,coastal,Snowy,Pop,LO$ER=LO?ER,TOMORROW X TOGETHER,124.997,0.867,0.644,0.687,0.001,Pop,Pop
+41.0,60,3.0,57.0,partly cloudy,1029.67,14,Winter,11.0,inland,Snowy,Pop,Ahora Que No Estas,Los Bunkers,157.355,0.812,0.364,0.697,0.00172,Pop,Pop
+42.0,66,12.0,44.0,overcast,939.18,14,Summer,12.0,inland,Snowy,Pop,Daddy Cool,Boney M.,123.996,0.872,0.809,0.969,0.00581,Pop,Pop
+35.0,64,12.5,18.0,partly cloudy,1174.48,4,Summer,6.5,inland,Snowy,Pop,Cruise,Florida Georgia Line,148.0,0.948,0.457,0.878,0.0191,Pop,Pop
+46.0,29,14.5,18.0,cloudy,1071.92,6,Autumn,6.0,coastal,Snowy,Pop,"Super Freaky Girl (with JT & BIA feat. Katie Got Bandz, Akbar V & Maliibu Mitch) - Queen Mix",BIA,132.938,0.772,0.874,0.9,0.1,Pop,Pop
+48.0,79,12.0,88.0,partly cloudy,1140.24,4,Autumn,17.0,mountain,Snowy,Pop,LO$ER=LO?ER,TOMORROW X TOGETHER,124.997,0.867,0.644,0.687,0.001,Pop,Pop
+48.0,42,8.0,83.0,partly cloudy,1069.74,7,Summer,0.5,mountain,Snowy,Pop,Tanto,Jesse & Joy,143.942,0.772,0.76,0.604,0.42,Pop,Pop
+42.0,27,8.0,13.0,cloudy,804.0,14,Summer,19.5,mountain,Snowy,Pop,L'Amour Toujours,Gigi D'Agostino,139.052,0.877,0.638,0.743,0.0771,Pop,Pop
+35.0,64,12.5,18.0,partly cloudy,1174.48,4,Summer,6.5,inland,Snowy,Pop,Y.A.L.A.,M.I.A.,124.986,0.916,0.79,0.734,0.121,Pop,Pop
+45.0,49,2.0,79.0,partly cloudy,810.56,3,Summer,0.5,coastal,Snowy,Pop,Me & U (feat. Kelsey),Majestic,125.002,0.924,0.636,0.85,0.00289,Pop,Pop
+38.0,42,11.0,75.0,partly cloudy,949.89,11,Winter,19.0,mountain,Snowy,Pop,A Second to Midnight,Kylie Minogue,122.014,0.764,0.803,0.614,0.0339,Pop,Pop
+31.0,76,14.5,31.0,cloudy,1133.11,10,Spring,15.5,mountain,Snowy,Pop,Y.A.L.A.,M.I.A.,124.986,0.916,0.79,0.734,0.121,Pop,Pop
+48.0,38,10.0,98.0,overcast,972.02,12,Winter,20.0,coastal,Snowy,Pop,Delirious (Boneless) (feat. Kid Ink),Chris Lake,128.004,0.912,0.706,0.925,0.0195,Pop,Pop
+37.0,32,7.5,28.0,overcast,840.97,5,Spring,9.5,inland,Snowy,Pop,Should've Been A Cowboy,Toby Keith,133.839,0.793,0.585,0.732,0.351,Pop,Pop
+47.0,23,1.5,89.0,partly cloudy,895.35,9,Summer,17.5,inland,Snowy,Pop,TOMBOY,(G)I-DLE,124.032,0.87,0.755,0.645,0.00988,Pop,Pop
+33.0,48,9.5,83.0,overcast,1079.53,8,Summer,15.0,coastal,Snowy,Pop,Chain My Heart,Bebe Rexha,123.992,0.849,0.663,0.722,0.0791,Pop,Pop
+42.0,27,8.0,13.0,cloudy,804.0,14,Summer,19.5,mountain,Snowy,Pop,Blaues Licht,RAF Camora,144.953,0.828,0.819,0.693,0.39,Pop,Pop
+33.0,69,5.0,81.0,partly cloudy,994.68,12,Autumn,16.5,inland,Snowy,Pop,Apple Cider,beabadoobee,138.008,0.921,0.492,0.679,0.082,Pop,Pop
+48.0,79,12.0,88.0,partly cloudy,1140.24,4,Autumn,17.0,mountain,Snowy,Pop,All-American Girl,Carrie Underwood,123.991,0.805,0.624,0.77,0.0466,Pop,Pop
+36.0,21,9.0,31.0,cloudy,805.36,9,Spring,16.0,inland,Snowy,Pop,L'Amour Toujours,Gigi D'Agostino,139.052,0.877,0.638,0.743,0.0771,Pop,Pop
+45.0,21,14.5,29.0,cloudy,827.53,14,Winter,1.0,inland,Snowy,Pop,Should've Been A Cowboy,Toby Keith,133.839,0.793,0.585,0.732,0.351,Pop,Pop
+36.0,28,0.0,87.0,overcast,864.57,11,Summer,11.0,coastal,Snowy,Pop,"Tum Hi Ho Bandhu (From ""Cocktail"")",Neeraj Shridhar,134.997,0.892,0.714,0.899,0.00145,Pop,Pop
+42.0,61,13.0,69.0,overcast,1004.98,0,Summer,11.0,mountain,Snowy,Pop,Cruise,Florida Georgia Line,148.0,0.948,0.457,0.878,0.0191,Pop,Pop
+37.0,37,5.5,29.0,overcast,965.32,3,Spring,14.5,inland,Snowy,Pop,Smoking On Purple (feat. Webbie),Boosie Badazz,145.422,0.762,0.804,0.794,0.0814,Pop,Pop
+34.0,66,8.5,95.0,cloudy,1023.42,10,Spring,16.5,coastal,Snowy,Pop,Make No Sense,YoungBoy Never Broke Again,154.904,0.733,0.876,0.962,0.0208,Pop,Pop
+48.0,42,8.0,83.0,partly cloudy,1069.74,7,Summer,0.5,mountain,Snowy,Pop,Apple Cider,beabadoobee,138.008,0.921,0.492,0.679,0.082,Pop,Pop
+38.0,42,11.0,75.0,partly cloudy,949.89,11,Winter,19.0,mountain,Snowy,Pop,If You Really Love Me (How Will I Know),John Newman,122.984,0.883,0.692,0.614,0.0512,Pop,Pop
+41.0,43,4.0,63.0,overcast,1044.04,12,Winter,12.5,mountain,Snowy,Pop,Putariazinha,Felipe Amorim,130.029,0.785,0.885,0.704,0.0606,Pop,Pop
+36.0,47,7.5,24.0,partly cloudy,1016.26,4,Autumn,3.5,mountain,Snowy,Pop,Bad Boy,Cascada,139.991,0.978,0.666,0.63,0.0149,Pop,Pop
+42.0,66,12.0,44.0,overcast,939.18,14,Summer,12.0,inland,Snowy,Pop,Never Can Say Goodbye - Single Version,Gloria Gaynor,125.681,0.882,0.611,0.895,0.000588,Pop,Pop
+36.0,47,7.5,24.0,partly cloudy,1016.26,4,Autumn,3.5,mountain,Snowy,Pop,LO$ER=LO?ER,TOMORROW X TOGETHER,124.997,0.867,0.644,0.687,0.001,Pop,Pop
+49.0,34,8.5,53.0,cloudy,1082.74,14,Winter,0.0,inland,Snowy,Pop,Apple Cider,beabadoobee,138.008,0.921,0.492,0.679,0.082,Pop,Pop
+31.0,30,2.5,82.0,overcast,1095.73,10,Autumn,13.0,inland,Snowy,Pop,L'Amour Toujours,Gigi D'Agostino,139.052,0.877,0.638,0.743,0.0771,Pop,Pop
+35.0,24,10.5,74.0,partly cloudy,1115.3,8,Spring,9.5,inland,Snowy,Pop,Apple Cider,beabadoobee,138.008,0.921,0.492,0.679,0.082,Pop,Pop
+37.0,74,12.5,86.0,cloudy,1034.92,3,Autumn,6.0,coastal,Snowy,Pop,I Would Die 4 U,Prince,135.406,0.75,0.731,0.639,0.0862,Pop,Pop
+36.0,64,8.0,97.0,cloudy,1003.7,5,Spring,16.5,coastal,Snowy,Pop,"Tum Hi Ho Bandhu (From ""Cocktail"")",Neeraj Shridhar,134.997,0.892,0.714,0.899,0.00145,Pop,Pop
+41.0,64,7.5,23.0,cloudy,1028.04,10,Spring,9.5,inland,Snowy,Pop,151 Rum,JID,129.983,0.867,0.756,0.666,0.155,Pop,Pop
+31.0,44,5.5,83.0,overcast,925.06,12,Autumn,8.0,mountain,Snowy,Pop,Should've Been A Cowboy,Toby Keith,133.839,0.793,0.585,0.732,0.351,Pop,Pop
+42.0,27,8.0,13.0,cloudy,804.0,14,Summer,19.5,mountain,Snowy,Pop,Desi Girl,Shankar Mahadevan,136.051,0.924,0.746,0.807,0.0169,Pop,Pop
+32.0,38,11.0,15.0,partly cloudy,824.71,9,Autumn,12.5,inland,Snowy,Pop,Cruise,Florida Georgia Line,148.0,0.948,0.457,0.878,0.0191,Pop,Pop
+43.0,37,7.5,97.0,partly cloudy,1199.21,3,Spring,12.5,mountain,Snowy,Pop,Putariazinha,Felipe Amorim,130.029,0.785,0.885,0.704,0.0606,Pop,Pop
+36.0,47,7.5,24.0,partly cloudy,1016.26,4,Autumn,3.5,mountain,Snowy,Pop,Desi Girl,Shankar Mahadevan,136.051,0.924,0.746,0.807,0.0169,Pop,Pop
+44.0,67,10.5,54.0,cloudy,1098.98,5,Spring,10.5,mountain,Snowy,Pop,Daddy Cool,Boney M.,123.996,0.872,0.809,0.969,0.00581,Pop,Pop
+32.0,38,11.0,15.0,partly cloudy,824.71,9,Autumn,12.5,inland,Snowy,Pop,Don't Go Breaking My Heart,Elton John,131.459,0.844,0.729,0.777,0.149,Pop,Pop
+48.0,42,8.0,83.0,partly cloudy,1069.74,7,Summer,0.5,mountain,Snowy,Pop,Daddy Cool,Boney M.,124.431,0.777,0.763,0.929,0.281,Pop,Pop
+47.0,23,1.5,89.0,partly cloudy,895.35,9,Summer,17.5,inland,Snowy,Pop,London Calling - Remastered,The Clash,133.769,0.801,0.651,0.776,0.123,Pop,Pop
+33.0,48,9.5,83.0,overcast,1079.53,8,Summer,15.0,coastal,Snowy,Pop,In Between Days - 2006 Remaster,The Cure,142.592,0.83,0.541,0.711,0.109,Pop,Pop
+41.0,43,4.0,63.0,overcast,1044.04,12,Winter,12.5,mountain,Snowy,Pop,Porfa no te vayas,Beret,171.976,0.853,0.589,0.792,0.371,Pop,Pop
+38.0,78,3.5,85.0,overcast,1187.42,0,Winter,5.0,coastal,Snowy,Pop,TOMBOY,(G)I-DLE,124.032,0.87,0.755,0.645,0.00988,Pop,Pop
+38.0,43,2.5,17.0,partly cloudy,1010.58,10,Spring,8.0,mountain,Snowy,Pop,151 Rum,JID,129.983,0.867,0.756,0.666,0.155,Pop,Pop
+32.0,22,4.5,79.0,cloudy,1156.51,3,Spring,14.5,coastal,Snowy,Pop,Don't Go Breaking My Heart,Elton John,131.459,0.844,0.729,0.777,0.149,Pop,Pop
+35.0,25,1.5,94.0,cloudy,800.23,4,Spring,5.0,coastal,Snowy,Pop,Desi Girl,Shankar Mahadevan,136.051,0.924,0.746,0.807,0.0169,Pop,Pop
+41.0,75,6.5,92.0,overcast,1026.83,1,Autumn,16.5,mountain,Snowy,Pop,Blaues Licht,RAF Camora,144.953,0.828,0.819,0.693,0.39,Pop,Pop
+42.0,20,5.5,40.0,overcast,1058.82,4,Autumn,15.0,inland,Snowy,Pop,Head & Heart (feat. MNEK) - Tiësto Remix,Joel Corry,126.002,0.866,0.693,0.663,0.0689,Pop,Pop
+44.0,61,9.5,51.0,partly cloudy,1157.12,7,Winter,10.0,mountain,Snowy,Pop,Cruise,Florida Georgia Line,148.0,0.948,0.457,0.878,0.0191,Pop,Pop
+46.0,69,2.5,22.0,cloudy,1026.01,3,Winter,5.0,inland,Snowy,Pop,London Calling - Remastered,The Clash,133.769,0.801,0.651,0.776,0.123,Pop,Pop
+45.0,32,11.5,55.0,overcast,1024.35,3,Summer,19.5,mountain,Snowy,Pop,Daddy Cool,Boney M.,124.431,0.777,0.763,0.929,0.281,Pop,Pop
+37.0,37,5.5,29.0,overcast,965.32,3,Spring,14.5,inland,Snowy,Pop,Me & U (feat. Kelsey),Majestic,125.002,0.924,0.636,0.85,0.00289,Pop,Pop
+43.0,53,7.0,14.0,cloudy,1108.05,14,Winter,17.5,mountain,Snowy,Pop,Apple Cider,beabadoobee,138.008,0.921,0.492,0.679,0.082,Pop,Pop
+43.0,39,14.0,39.0,overcast,858.41,10,Spring,8.5,inland,Snowy,Pop,Delirious (Boneless) (feat. Kid Ink),Chris Lake,128.004,0.912,0.706,0.925,0.0195,Pop,Pop
+41.0,43,4.0,63.0,overcast,1044.04,12,Winter,12.5,mountain,Snowy,Pop,Bad Boy,Cascada,139.991,0.978,0.666,0.63,0.0149,Pop,Pop
+46.0,29,14.5,18.0,cloudy,1071.92,6,Autumn,6.0,coastal,Snowy,Pop,All-American Girl,Carrie Underwood,123.991,0.805,0.624,0.77,0.0466,Pop,Pop
+44.0,67,10.5,54.0,cloudy,1098.98,5,Spring,10.5,mountain,Snowy,Pop,Monster,Gabry Ponte,128.16,0.794,0.83,0.607,0.0253,Pop,Pop
+46.0,69,2.5,22.0,cloudy,1026.01,3,Winter,5.0,inland,Snowy,Pop,Blaues Licht,RAF Camora,144.953,0.828,0.819,0.693,0.39,Pop,Pop
+42.0,27,8.0,13.0,cloudy,804.0,14,Summer,19.5,mountain,Snowy,Pop,I Would Die 4 U,Prince,135.406,0.75,0.731,0.639,0.0862,Pop,Pop
+43.0,48,5.0,26.0,partly cloudy,936.13,7,Summer,9.0,inland,Snowy,Pop,Loco,Pesado,136.119,0.71,0.771,0.962,0.112,Pop,Pop
+36.0,78,13.0,77.0,cloudy,982.29,5,Autumn,12.5,inland,Snowy,Pop,1979 - Remastered 2012,The Smashing Pumpkins,126.879,0.787,0.767,0.964,0.0163,Pop,Pop
+36.0,47,14.5,71.0,overcast,819.46,6,Autumn,15.0,mountain,Snowy,Pop,Y.A.L.A.,M.I.A.,124.986,0.916,0.79,0.734,0.121,Pop,Pop
+38.0,43,2.5,17.0,partly cloudy,1010.58,10,Spring,8.0,mountain,Snowy,Pop,"Tum Hi Ho Bandhu (From ""Cocktail"")",Neeraj Shridhar,134.997,0.892,0.714,0.899,0.00145,Pop,Pop
+32.0,38,11.0,15.0,partly cloudy,824.71,9,Autumn,12.5,inland,Snowy,Pop,151 Rum,JID,129.983,0.867,0.756,0.666,0.155,Pop,Pop
+18.0,53,8.5,68.0,overcast,919.56,4,Summer,6.5,mountain,Sunny,Chill,"Goldberg Variations, BWV 988: Variatio 7 a 1 ovvero 2 Clav. Al tempo di Giga",Lang Lang,70.515,0.0555,0.31,0.566,0.994,Chill,Chill
+25.0,73,1.0,74.0,overcast,1051.94,5,Spring,5.5,mountain,Sunny,Chill,Crossroads,Tracy Chapman,105.97,0.255,0.787,0.6,0.777,Chill,Chill
+21.0,26,12.5,12.0,overcast,1008.41,2,Autumn,19.0,mountain,Sunny,Chill,Rudolph The Red-Nosed Reindeer,Dean Martin,136.471,0.201,0.478,0.857,0.919,Chill,Chill
+25.0,51,4.0,45.0,overcast,1155.04,3,Winter,11.5,coastal,Sunny,Chill,Horizont,Udo Lindenberg,108.437,0.584,0.732,0.495,0.674,Chill,Chill
+25.0,63,2.0,70.0,overcast,1010.96,6,Summer,12.0,mountain,Sunny,Chill,Rudolph The Red-Nosed Reindeer,Dean Martin,136.471,0.201,0.478,0.857,0.919,Chill,Chill
+25.0,51,4.0,45.0,overcast,1155.04,3,Winter,11.5,coastal,Sunny,Chill,Kapitel 12: Der Hexenbesenausflug (Folge 146),Bibi Blocksberg,136.412,0.319,0.701,0.767,0.614,Chill,Chill
+16.0,46,11.5,19.0,overcast,1141.48,3,Winter,18.0,inland,Sunny,Chill,Rudolph The Red-Nosed Reindeer,Dean Martin,136.471,0.201,0.478,0.857,0.919,Chill,Chill
+19.0,45,6.0,26.0,overcast,1012.42,1,Spring,2.5,inland,Sunny,Chill,Pehla Nasha,Udit Narayan,151.979,0.34,0.458,0.516,0.774,Chill,Chill
+15.0,43,12.5,17.0,overcast,910.97,4,Summer,16.5,coastal,Sunny,Chill,"Mayakkama Kalakkama (From ""Thiruchitrambalam"")",Anirudh Ravichander,124.029,0.536,0.789,0.877,0.604,Chill,Chill
+28.0,56,9.5,16.0,overcast,1132.51,10,Winter,19.0,mountain,Sunny,Chill,Ivy,Frank Ocean,116.408,0.386,0.575,0.466,0.785,Chill,Chill
+25.0,63,2.0,70.0,overcast,1010.96,6,Summer,12.0,mountain,Sunny,Chill,Days Like This,Van Morrison,93.744,0.541,0.66,0.693,0.658,Chill,Chill
+17.0,28,11.0,61.0,overcast,836.11,7,Summer,9.5,mountain,Sunny,Chill,Look For The Silver Lining,Chet Baker,80.397,0.193,0.646,0.434,0.942,Chill,Chill
+15.0,68,3.5,57.0,overcast,1049.56,9,Summer,18.0,mountain,Sunny,Chill,Sabiá - Ao Vivo,Zé Ramalho,142.331,0.53,0.383,0.275,0.843,Chill,Chill
+17.0,32,0.0,81.0,overcast,949.95,1,Summer,6.0,inland,Sunny,Chill,Lo Busqué,Ana Bárbara,124.036,0.435,0.79,0.703,0.697,Chill,Chill
+25.0,73,1.0,74.0,overcast,1051.94,5,Spring,5.5,mountain,Sunny,Chill,Doing Life With Me,Eric Church,80.993,0.598,0.646,0.606,0.73,Chill,Chill
+21.0,26,12.5,12.0,overcast,1008.41,2,Autumn,19.0,mountain,Sunny,Chill,"Violin Concerto No. 1 in A minor, BWV 1041: I. (Allegro moderato)",Johann Sebastian Bach,90.664,0.351,0.499,0.616,0.951,Chill,Chill
+15.0,68,3.5,57.0,overcast,1049.56,9,Summer,18.0,mountain,Sunny,Chill,Better Together,Luke Combs,138.002,0.225,0.552,0.67,0.827,Chill,Chill
+17.0,32,0.0,81.0,overcast,949.95,1,Summer,6.0,inland,Sunny,Chill,Here Comes Santa Claus (Right Down Santa Claus Lane) - 1947 Version,Gene Autry,96.628,0.371,0.834,0.976,0.799,Chill,Chill
+25.0,51,4.0,45.0,overcast,1155.04,3,Winter,11.5,coastal,Sunny,Chill,Pehla Nasha,Udit Narayan,151.979,0.34,0.458,0.516,0.774,Chill,Chill
+16.0,46,11.5,19.0,overcast,1141.48,3,Winter,18.0,inland,Sunny,Chill,Kapitel 12: Der Hexenbesenausflug (Folge 146),Bibi Blocksberg,136.412,0.319,0.701,0.767,0.614,Chill,Chill
+16.0,31,3.5,87.0,overcast,824.25,8,Winter,12.5,inland,Sunny,Chill,Here Comes Santa Claus (Right Down Santa Claus Lane) - 1947 Version,Gene Autry,96.628,0.371,0.834,0.976,0.799,Chill,Chill
+27.0,36,9.5,19.0,overcast,840.99,6,Autumn,16.0,inland,Sunny,Chill,Going to California - Remaster,Led Zeppelin,78.044,0.265,0.503,0.522,0.943,Chill,Chill
+27.0,51,7.5,53.0,overcast,1027.32,6,Winter,19.5,mountain,Sunny,Chill,Zara Sa Jhoom Loon Main,Asha Bhosle,130.657,0.553,0.606,0.868,0.682,Chill,Chill
+15.0,68,3.5,57.0,overcast,1049.56,9,Summer,18.0,mountain,Sunny,Chill,Mele Kalikimaka - Single Version,Bing Crosby,207.975,0.156,0.513,0.589,0.808,Chill,Chill
+25.0,78,9.0,75.0,overcast,1147.28,12,Winter,7.5,inland,Sunny,Chill,Walkin' Back to Georgia,Jim Croce,127.266,0.518,0.661,0.776,0.621,Chill,Chill
+25.0,78,9.0,75.0,overcast,1147.28,12,Winter,7.5,inland,Sunny,Chill,Pehla Nasha,Udit Narayan,151.979,0.34,0.458,0.516,0.774,Chill,Chill
+16.0,46,11.5,19.0,overcast,1141.48,3,Winter,18.0,inland,Sunny,Chill,Going to California - Remaster,Led Zeppelin,78.044,0.265,0.503,0.522,0.943,Chill,Chill
+21.0,66,0.5,74.0,overcast,927.33,13,Summer,19.0,inland,Sunny,Chill,"Mayakkama Kalakkama (From ""Thiruchitrambalam"")",Anirudh Ravichander,124.029,0.536,0.789,0.877,0.604,Chill,Chill
+17.0,73,8.0,13.0,overcast,1167.84,5,Summer,0.5,coastal,Sunny,Chill,Look For The Silver Lining,Chet Baker,80.397,0.193,0.646,0.434,0.942,Chill,Chill
+15.0,43,12.5,17.0,overcast,910.97,4,Summer,16.5,coastal,Sunny,Chill,Crossroads,Tracy Chapman,105.97,0.255,0.787,0.6,0.777,Chill,Chill
+15.0,68,3.5,57.0,overcast,1049.56,9,Summer,18.0,mountain,Sunny,Chill,Kapitel 12: Der Hexenbesenausflug (Folge 146),Bibi Blocksberg,136.412,0.319,0.701,0.767,0.614,Chill,Chill
+26.0,51,4.5,46.0,overcast,903.58,2,Summer,0.5,mountain,Sunny,Chill,"Free Fallin' - Live at the Nokia Theatre, Los Angeles, CA - December 2007",John Mayer,173.509,0.296,0.315,0.435,0.771,Chill,Chill
+16.0,31,3.5,87.0,overcast,824.25,8,Winter,12.5,inland,Sunny,Chill,If the World Was Ending (feat. Julia Michaels),Julia Michaels,146.99,0.486,0.429,0.661,0.866,Chill,Chill
+17.0,73,8.0,13.0,overcast,1167.84,5,Summer,0.5,coastal,Sunny,Chill,Lo Busqué,Ana Bárbara,124.036,0.435,0.79,0.703,0.697,Chill,Chill
+27.0,51,7.5,53.0,overcast,1027.32,6,Winter,19.5,mountain,Sunny,Chill,Kapitel 3.3 & Kapitel 4.1 - Die kleine Hexe - Das Hörspiel,Santiago Ziesmer,106.169,0.333,0.689,0.529,0.76,Chill,Chill
+25.0,78,9.0,75.0,overcast,1147.28,12,Winter,7.5,inland,Sunny,Chill,El Ultimo Adiós - Varios Artistas Version,Luis Fonsi,77.986,0.572,0.276,0.285,0.641,Chill,Chill
+17.0,73,8.0,13.0,overcast,1167.84,5,Summer,0.5,coastal,Sunny,Chill,"Violin Concerto No. 1 in A minor, BWV 1041: I. (Allegro moderato)",Johann Sebastian Bach,90.664,0.351,0.499,0.616,0.951,Chill,Chill
+25.0,78,9.0,75.0,overcast,1147.28,12,Winter,7.5,inland,Sunny,Chill,Crossroads,Tracy Chapman,105.97,0.255,0.787,0.6,0.777,Chill,Chill
+27.0,36,9.5,19.0,overcast,840.99,6,Autumn,16.0,inland,Sunny,Chill,Kapitel 3.3 & Kapitel 4.1 - Die kleine Hexe - Das Hörspiel,Santiago Ziesmer,106.169,0.333,0.689,0.529,0.76,Chill,Chill
+21.0,26,12.5,12.0,overcast,1008.41,2,Autumn,19.0,mountain,Sunny,Chill,La Pareja Ideal,Marisela,143.44,0.249,0.625,0.52,0.623,Chill,Chill
+17.0,28,11.0,61.0,overcast,836.11,7,Summer,9.5,mountain,Sunny,Chill,Kapitel 3.2 - Die kleine Hexe - Das Hörspiel,Santiago Ziesmer,113.06,0.331,0.644,0.779,0.647,Chill,Chill
+27.0,36,9.5,19.0,overcast,840.99,6,Autumn,16.0,inland,Sunny,Chill,If the World Was Ending (feat. Julia Michaels),Julia Michaels,146.99,0.486,0.429,0.661,0.866,Chill,Chill
+28.0,41,11.5,42.0,overcast,944.45,1,Summer,5.0,coastal,Sunny,Chill,Walkin' Back to Georgia,Jim Croce,127.266,0.518,0.661,0.776,0.621,Chill,Chill
+16.0,46,11.5,19.0,overcast,1141.48,3,Winter,18.0,inland,Sunny,Chill,Mele Kalikimaka - Single Version,Bing Crosby,207.975,0.156,0.513,0.589,0.808,Chill,Chill
+16.0,46,11.5,19.0,overcast,1141.48,3,Winter,18.0,inland,Sunny,Chill,"Violin Concerto No. 1 in A minor, BWV 1041: I. (Allegro moderato)",Johann Sebastian Bach,90.664,0.351,0.499,0.616,0.951,Chill,Chill
+19.0,45,6.0,26.0,overcast,1012.42,1,Spring,2.5,inland,Sunny,Chill,"Goldberg Variations, BWV 988: Variatio 7 a 1 ovvero 2 Clav. Al tempo di Giga",Lang Lang,70.515,0.0555,0.31,0.566,0.994,Chill,Chill
+25.0,26,13.0,93.0,overcast,955.32,8,Autumn,6.5,mountain,Sunny,Chill,Pehla Nasha,Udit Narayan,151.979,0.34,0.458,0.516,0.774,Chill,Chill
+19.0,45,6.0,26.0,overcast,1012.42,1,Spring,2.5,inland,Sunny,Chill,Coração de Carro Forte,Hungria Hip Hop,135.002,0.392,0.748,0.438,0.76,Chill,Chill
+17.0,32,0.0,81.0,overcast,949.95,1,Summer,6.0,inland,Sunny,Chill,"Free Fallin' - Live at the Nokia Theatre, Los Angeles, CA - December 2007",John Mayer,173.509,0.296,0.315,0.435,0.771,Chill,Chill
+17.0,28,11.0,61.0,overcast,836.11,7,Summer,9.5,mountain,Sunny,Chill,"Tere Hawaale (From ""Laal Singh Chaddha"")",Shilpa Rao,109.094,0.522,0.589,0.31,0.642,Chill,Chill
+16.0,31,3.5,87.0,overcast,824.25,8,Winter,12.5,inland,Sunny,Chill,Look For The Silver Lining,Chet Baker,80.397,0.193,0.646,0.434,0.942,Chill,Chill
+27.0,36,9.5,19.0,overcast,840.99,6,Autumn,16.0,inland,Sunny,Chill,Mele Kalikimaka - Single Version,Bing Crosby,207.975,0.156,0.513,0.589,0.808,Chill,Chill
+25.0,26,13.0,93.0,overcast,955.32,8,Autumn,6.5,mountain,Sunny,Chill,"Mayakkama Kalakkama (From ""Thiruchitrambalam"")",Anirudh Ravichander,124.029,0.536,0.789,0.877,0.604,Chill,Chill
+26.0,51,4.5,46.0,overcast,903.58,2,Summer,0.5,mountain,Sunny,Chill,Mauvais ordre,Lomepal,143.992,0.43,0.764,0.426,0.767,Chill,Chill
+26.0,51,4.5,46.0,overcast,903.58,2,Summer,0.5,mountain,Sunny,Chill,The One,Kodaline,156.006,0.587,0.43,0.332,0.654,Chill,Chill
+25.0,78,9.0,75.0,overcast,1147.28,12,Winter,7.5,inland,Sunny,Chill,O Destino Não Quis,Maneva,132.053,0.444,0.847,0.766,0.74,Chill,Chill
+18.0,53,8.5,68.0,overcast,919.56,4,Summer,6.5,mountain,Sunny,Chill,Pehla Nasha,Udit Narayan,151.979,0.34,0.458,0.516,0.774,Chill,Chill
+17.0,32,0.0,81.0,overcast,949.95,1,Summer,6.0,inland,Sunny,Chill,Roro (feat. SDM),SDM,122.049,0.536,0.739,0.623,0.652,Chill,Chill
+28.0,41,11.5,42.0,overcast,944.45,1,Summer,5.0,coastal,Sunny,Chill,Doing Life With Me,Eric Church,80.993,0.598,0.646,0.606,0.73,Chill,Chill
+17.0,73,8.0,13.0,overcast,1167.84,5,Summer,0.5,coastal,Sunny,Chill,Mele Kalikimaka - Single Version,Bing Crosby,207.975,0.156,0.513,0.589,0.808,Chill,Chill
+18.0,49,8.0,96.0,overcast,1194.97,11,Spring,15.5,mountain,Sunny,Chill,Pehla Nasha,Udit Narayan,151.979,0.34,0.458,0.516,0.774,Chill,Chill
+25.0,73,1.0,74.0,overcast,1051.94,5,Spring,5.5,mountain,Sunny,Chill,If the World Was Ending (feat. Julia Michaels),Julia Michaels,146.99,0.486,0.429,0.661,0.866,Chill,Chill
+25.0,73,1.0,74.0,overcast,1051.94,5,Spring,5.5,mountain,Sunny,Chill,La Pareja Ideal,Marisela,143.44,0.249,0.625,0.52,0.623,Chill,Chill
+19.0,45,6.0,26.0,overcast,1012.42,1,Spring,2.5,inland,Sunny,Chill,Putham Puthu Kaalai,S. Janaki,120.944,0.265,0.531,0.445,0.901,Chill,Chill
+25.0,73,1.0,74.0,overcast,1051.94,5,Spring,5.5,mountain,Sunny,Chill,Janu Meri Jaan - Shaan / Soundtrack Version,Asha Bhosle,134.353,0.486,0.492,0.783,0.673,Chill,Chill
+16.0,31,3.5,87.0,overcast,824.25,8,Winter,12.5,inland,Sunny,Chill,"Tere Hawaale (From ""Laal Singh Chaddha"")",Shilpa Rao,109.094,0.522,0.589,0.31,0.642,Chill,Chill
+28.0,56,9.5,16.0,overcast,1132.51,10,Winter,19.0,mountain,Sunny,Chill,'S Wonderful,Diana Krall,77.248,0.244,0.546,0.412,0.885,Chill,Chill
+18.0,53,8.5,68.0,overcast,919.56,4,Summer,6.5,mountain,Sunny,Chill,A Holly Jolly Christmas,Brett Eldredge,71.957,0.474,0.681,0.7,0.621,Chill,Chill
+28.0,56,9.5,16.0,overcast,1132.51,10,Winter,19.0,mountain,Sunny,Chill,Angeles,Elliott Smith,118.139,0.0993,0.53,0.588,0.86,Chill,Chill
+25.0,73,1.0,74.0,overcast,1051.94,5,Spring,5.5,mountain,Sunny,Chill,"Goldberg Variations, BWV 988: Variatio 7 a 1 ovvero 2 Clav. Al tempo di Giga",Lang Lang,70.515,0.0555,0.31,0.566,0.994,Chill,Chill
+25.0,26,13.0,93.0,overcast,955.32,8,Autumn,6.5,mountain,Sunny,Chill,Historia de un Amor,Los Panchos,100.735,0.336,0.61,0.622,0.843,Chill,Chill
+19.0,45,6.0,26.0,overcast,1012.42,1,Spring,2.5,inland,Sunny,Chill,Caribbean Blue,Enya,157.614,0.319,0.386,0.661,0.776,Chill,Chill
+25.0,73,1.0,74.0,overcast,1051.94,5,Spring,5.5,mountain,Sunny,Chill,El Mismo Aire - con Pablo Alborán,Pablo Alborán,144.511,0.492,0.483,0.66,0.603,Chill,Chill
+18.0,53,8.5,68.0,overcast,919.56,4,Summer,6.5,mountain,Sunny,Chill,"Free Fallin' - Live at the Nokia Theatre, Los Angeles, CA - December 2007",John Mayer,173.509,0.296,0.315,0.435,0.771,Chill,Chill
+16.0,31,3.5,87.0,overcast,824.25,8,Winter,12.5,inland,Sunny,Chill,Pehla Nasha,Udit Narayan,151.979,0.34,0.458,0.516,0.774,Chill,Chill
+21.0,26,12.5,12.0,overcast,1008.41,2,Autumn,19.0,mountain,Sunny,Chill,"Tere Hawaale (From ""Laal Singh Chaddha"")",Shilpa Rao,109.094,0.522,0.589,0.31,0.642,Chill,Chill
+25.0,35,6.0,29.0,overcast,961.17,11,Autumn,7.0,mountain,Sunny,Chill,The One,Kodaline,156.006,0.587,0.43,0.332,0.654,Chill,Chill
+21.0,66,0.5,74.0,overcast,927.33,13,Summer,19.0,inland,Sunny,Chill,Horizont,Udo Lindenberg,108.437,0.584,0.732,0.495,0.674,Chill,Chill
+25.0,73,1.0,74.0,overcast,1051.94,5,Spring,5.5,mountain,Sunny,Chill,Ben Sana Veda Edemem,Cem Adrian,129.532,0.522,0.457,0.197,0.709,Chill,Chill
+21.0,66,0.5,74.0,overcast,927.33,13,Summer,19.0,inland,Sunny,Chill,Zara Sa Jhoom Loon Main,Asha Bhosle,130.657,0.553,0.606,0.868,0.682,Chill,Chill
+25.0,73,1.0,74.0,overcast,1051.94,5,Spring,5.5,mountain,Sunny,Chill,Rudolph The Red-Nosed Reindeer,Dean Martin,136.471,0.201,0.478,0.857,0.919,Chill,Chill
+25.0,26,13.0,93.0,overcast,955.32,8,Autumn,6.5,mountain,Sunny,Chill,Mele Kalikimaka - Single Version,Bing Crosby,207.975,0.156,0.513,0.589,0.808,Chill,Chill
+17.0,32,0.0,81.0,overcast,949.95,1,Summer,6.0,inland,Sunny,Chill,Pehla Nasha,Udit Narayan,151.979,0.34,0.458,0.516,0.774,Chill,Chill
+25.0,51,4.0,45.0,overcast,1155.04,3,Winter,11.5,coastal,Sunny,Chill,Like I Want You,Giveon,119.772,0.355,0.678,0.438,0.759,Chill,Chill
+17.0,32,0.0,81.0,overcast,949.95,1,Summer,6.0,inland,Sunny,Chill,"Goldberg Variations, BWV 988: Variatio 7 a 1 ovvero 2 Clav. Al tempo di Giga",Lang Lang,70.515,0.0555,0.31,0.566,0.994,Chill,Chill
+25.0,63,2.0,70.0,overcast,1010.96,6,Summer,12.0,mountain,Sunny,Chill,Zara Sa Jhoom Loon Main,Asha Bhosle,130.657,0.553,0.606,0.868,0.682,Chill,Chill
+17.0,32,0.0,81.0,overcast,949.95,1,Summer,6.0,inland,Sunny,Chill,Horizont,Udo Lindenberg,108.437,0.584,0.732,0.495,0.674,Chill,Chill
+15.0,43,12.5,17.0,overcast,910.97,4,Summer,16.5,coastal,Sunny,Chill,La Pareja Ideal,Marisela,143.44,0.249,0.625,0.52,0.623,Chill,Chill
+15.0,43,12.5,17.0,overcast,910.97,4,Summer,16.5,coastal,Sunny,Chill,Nee Tholaindhaayo,Leon James,135.087,0.577,0.559,0.176,0.602,Chill,Chill
+28.0,56,9.5,16.0,overcast,1132.51,10,Winter,19.0,mountain,Sunny,Chill,Walkin' Back to Georgia,Jim Croce,127.266,0.518,0.661,0.776,0.621,Chill,Chill
+21.0,66,0.5,74.0,overcast,927.33,13,Summer,19.0,inland,Sunny,Chill,Caribbean Blue,Enya,157.614,0.319,0.386,0.661,0.776,Chill,Chill
+21.0,26,12.5,12.0,overcast,1008.41,2,Autumn,19.0,mountain,Sunny,Chill,Mele Kalikimaka - Single Version,Bing Crosby,207.975,0.156,0.513,0.589,0.808,Chill,Chill
+25.0,51,4.0,45.0,overcast,1155.04,3,Winter,11.5,coastal,Sunny,Chill,The One,Kodaline,156.006,0.587,0.43,0.332,0.654,Chill,Chill
+27.0,36,9.5,19.0,overcast,840.99,6,Autumn,16.0,inland,Sunny,Chill,Ivy,Frank Ocean,116.408,0.386,0.575,0.466,0.785,Chill,Chill
+25.0,78,9.0,75.0,overcast,1147.28,12,Winter,7.5,inland,Sunny,Chill,The One,Kodaline,156.006,0.587,0.43,0.332,0.654,Chill,Chill
+25.0,73,1.0,74.0,overcast,1051.94,5,Spring,5.5,mountain,Sunny,Chill,Kapitel 3.3 & Kapitel 4.1 - Die kleine Hexe - Das Hörspiel,Santiago Ziesmer,106.169,0.333,0.689,0.529,0.76,Chill,Chill
+16.0,46,11.5,19.0,overcast,1141.48,3,Winter,18.0,inland,Sunny,Chill,Sonhos,Caetano Veloso,121.171,0.0914,0.626,0.471,0.826,Chill,Chill
+25.0,26,13.0,93.0,overcast,955.32,8,Autumn,6.5,mountain,Sunny,Chill,"Tchaikovsky: The Nutcracker, Op. 71, Act II: No. 12d, Divertissement. Trepak, Russian Dance",Sir Simon Rattle,157.195,0.5,0.395,0.851,0.919,Chill,Chill
+15.0,68,3.5,57.0,overcast,1049.56,9,Summer,18.0,mountain,Sunny,Chill,Bahut Pyar Karte Hai - Female Version,Anuradha Paudwal,123.669,0.49,0.452,0.724,0.658,Chill,Chill
+15.0,43,12.5,17.0,overcast,910.97,4,Summer,16.5,coastal,Sunny,Chill,Sabiá - Ao Vivo,Zé Ramalho,142.331,0.53,0.383,0.275,0.843,Chill,Chill
+29.0,47,3.0,14.0,clear,1024.55,6,Autumn,8.0,inland,Sunny,Indie,Spending My Time,Roxette,170.549,0.574,0.42,0.218,0.238,Indie,Indie
+30.0,69,9.5,3.0,clear,1026.05,8,Summer,9.0,mountain,Sunny,Indie,"Aane Maadi Heluteeni - From ""Guru Shishyaru""",Vijay Prakash,140.053,0.696,0.553,0.602,0.58,Indie,Indie
+29.0,21,5.5,16.0,clear,1024.98,8,Autumn,7.5,coastal,Sunny,Indie,Red Red Wine,UB40,89.157,0.363,0.814,0.842,0.00614,Indie,Indie
+23.0,84,19.0,74.0,partly cloudy,1013.45,5,Spring,5.5,mountain,Sunny,Indie,Huracán,Gera MX,86.012,0.578,0.774,0.179,0.51,Indie,Indie
+25.0,84,15.5,91.0,clear,1018.5,6,Summer,8.0,inland,Sunny,Indie,Night Away (Dance) (feat. Tion Wayne),Tion Wayne,142.037,0.552,0.706,0.835,0.235,Indie,Indie
+28.0,63,4.5,18.0,partly cloudy,1013.83,11,Autumn,8.5,inland,Sunny,Indie,...& On,Erykah Badu,83.417,0.343,0.78,0.724,0.413,Indie,Indie
+22.0,58,3.5,6.0,clear,1018.93,8,Autumn,8.0,inland,Sunny,Indie,Kesariya,Amitabh Bhattacharya,94.009,0.574,0.577,0.436,0.572,Indie,Indie
+26.0,34,1.0,10.0,partly cloudy,1010.31,5,Winter,8.0,coastal,Sunny,Indie,Red Red Wine,UB40,89.157,0.363,0.814,0.842,0.00614,Indie,Indie
+23.0,43,5.0,7.0,clear,1021.71,6,Autumn,9.0,mountain,Sunny,Indie,"Aane Maadi Heluteeni - From ""Guru Shishyaru""",Vijay Prakash,140.053,0.696,0.553,0.602,0.58,Indie,Indie
+29.0,42,0.0,14.0,partly cloudy,1029.98,7,Spring,7.5,mountain,Sunny,Indie,Young Right Now,Robin Schulz,123.039,0.708,0.539,0.381,0.0129,Indie,Indie
+22.0,31,8.5,1.0,clear,1015.9,8,Spring,5.5,coastal,Sunny,Indie,These Nights,Loud Luxury,120.027,0.714,0.643,0.205,0.00444,Indie,Indie
+28.0,50,8.5,3.0,partly cloudy,1028.84,11,Winter,9.5,mountain,Sunny,Indie,West Coast,OneRepublic,134.057,0.699,0.685,0.884,0.317,Indie,Indie
+20.0,83,16.0,105.0,clear,1021.94,4,Autumn,11.5,inland,Sunny,Indie,WHEN SPARKS FLY,Vince Staples,161.721,0.782,0.699,0.227,0.00664,Indie,Indie
+29.0,21,3.5,5.0,clear,1014.9,11,Spring,8.0,mountain,Sunny,Indie,Young Right Now,Robin Schulz,123.039,0.708,0.539,0.381,0.0129,Indie,Indie
+21.0,46,9.5,7.0,clear,1025.29,5,Winter,6.5,coastal,Sunny,Indie,West Coast,OneRepublic,134.057,0.699,0.685,0.884,0.317,Indie,Indie
+25.0,67,7.0,12.0,clear,1017.84,11,Spring,8.5,mountain,Sunny,Indie,Simply Beautiful,Al Green,147.066,0.224,0.523,0.476,0.587,Indie,Indie
+29.0,25,7.0,9.0,clear,1024.52,11,Autumn,5.0,inland,Sunny,Indie,Young Right Now,Robin Schulz,123.039,0.708,0.539,0.381,0.0129,Indie,Indie
+21.0,40,10.0,15.0,clear,1025.18,6,Summer,5.5,inland,Sunny,Indie,Cherish You,Mikky Ekko,102.694,0.573,0.641,0.12,0.0208,Indie,Indie
+28.0,66,4.0,5.0,clear,1018.89,7,Summer,9.0,coastal,Sunny,Indie,"Aane Maadi Heluteeni - From ""Guru Shishyaru""",Vijay Prakash,140.053,0.696,0.553,0.602,0.58,Indie,Indie
+22.0,40,3.5,16.0,clear,1013.41,8,Autumn,7.5,inland,Sunny,Indie,These Nights,Loud Luxury,120.027,0.714,0.643,0.205,0.00444,Indie,Indie
+22.0,41,7.5,10.0,partly cloudy,1011.37,7,Summer,8.0,coastal,Sunny,Indie,Smooth Operator - Single Version,Sade,119.336,0.58,0.734,0.962,0.238,Indie,Indie
+20.0,27,8.0,15.0,clear,1015.11,11,Spring,9.0,mountain,Sunny,Indie,Tout oublier,Angèle,105.005,0.542,0.692,0.285,0.493,Indie,Indie
+26.0,60,3.5,12.0,clear,1025.89,5,Winter,7.0,mountain,Sunny,Indie,"How Long - From""Euphoria"" An HBO Original Series",Tove Lo,97.025,0.687,0.668,0.468,0.0157,Indie,Indie
+21.0,25,1.0,14.0,clear,1016.38,5,Autumn,7.0,coastal,Sunny,Indie,Camionero (Caminhoneiro) [Gentle On My Mind],Roberto Carlos,83.288,0.572,0.5,0.513,0.562,Indie,Indie
+20.0,60,2.5,15.0,clear,1027.21,11,Spring,6.0,mountain,Sunny,Indie,Tu,Marca MP,72.338,0.409,0.518,0.764,0.444,Indie,Indie
+26.0,24,4.0,9.0,clear,1010.36,8,Autumn,7.5,inland,Sunny,Indie,...& On,Erykah Badu,83.417,0.343,0.78,0.724,0.413,Indie,Indie
+23.0,22,9.0,17.0,partly cloudy,1012.69,10,Spring,6.0,coastal,Sunny,Indie,You Ain't Mine (feat. Popcaan),Kyla,103.942,0.846,0.681,0.434,0.0181,Indie,Indie
+29.0,51,9.5,8.0,partly cloudy,1025.48,5,Autumn,8.0,mountain,Sunny,Indie,Smooth Operator - Single Version,Sade,119.336,0.58,0.734,0.962,0.238,Indie,Indie
+22.0,23,6.0,10.0,clear,1029.06,9,Spring,8.0,coastal,Sunny,Indie,Simply Beautiful,Al Green,147.066,0.224,0.523,0.476,0.587,Indie,Indie
+24.0,58,1.0,0.0,clear,1029.64,9,Winter,6.5,inland,Sunny,Indie,Chlorine,Twenty One Pilots,90.009,0.674,0.609,0.315,0.0735,Indie,Indie
+22.0,64,2.5,3.0,clear,1016.71,5,Summer,8.5,coastal,Sunny,Indie,Low (LUNAX Remix),Flo Rida,137.943,0.854,0.7,0.172,0.0877,Indie,Indie
+28.0,68,7.0,4.0,clear,1017.01,7,Spring,9.5,mountain,Sunny,Indie,(God Must Have Spent) A Little More Time On You - Remix,*NSYNC,167.242,0.527,0.375,0.303,0.449,Indie,Indie
+26.0,23,3.0,13.0,clear,1014.87,5,Summer,7.5,coastal,Sunny,Indie,Smooth Operator - Single Version,Sade,119.336,0.58,0.734,0.962,0.238,Indie,Indie
+29.0,33,5.5,17.0,clear,1022.56,6,Summer,6.0,mountain,Sunny,Indie,Save The World,Swedish House Mafia,126.879,0.665,0.507,0.4,0.0144,Indie,Indie
+22.0,30,3.5,14.0,clear,1013.31,10,Autumn,7.5,inland,Sunny,Indie,Adiós Amor,Christian Nodal,177.732,0.431,0.433,0.722,0.169,Indie,Indie
+21.0,25,1.0,14.0,clear,1016.38,5,Autumn,7.0,coastal,Sunny,Indie,(God Must Have Spent) A Little More Time On You - Remix,*NSYNC,167.242,0.527,0.375,0.303,0.449,Indie,Indie
+22.0,33,1.5,13.0,partly cloudy,1010.66,6,Autumn,9.0,inland,Sunny,Indie,Spending My Time,Roxette,170.549,0.574,0.42,0.218,0.238,Indie,Indie
+30.0,33,8.5,16.0,clear,1010.6,11,Autumn,8.0,mountain,Sunny,Indie,...& On,Erykah Badu,83.417,0.343,0.78,0.724,0.413,Indie,Indie
+24.0,31,0.5,11.0,partly cloudy,1014.4,9,Winter,8.5,coastal,Sunny,Indie,You Ain't Mine (feat. Popcaan),Kyla,103.942,0.846,0.681,0.434,0.0181,Indie,Indie
+23.0,42,1.5,12.0,clear,1016.83,5,Winter,10.0,coastal,Sunny,Indie,These Nights,Loud Luxury,120.027,0.714,0.643,0.205,0.00444,Indie,Indie
+28.0,59,5.5,10.0,clear,1013.58,11,Summer,8.5,mountain,Sunny,Indie,Adiós Amor,Christian Nodal,177.732,0.431,0.433,0.722,0.169,Indie,Indie
+23.0,44,6.5,1.0,clear,1028.61,7,Winter,5.0,inland,Sunny,Indie,Gotta Go My Own Way,Zac Efron,88.995,0.692,0.555,0.313,0.0864,Indie,Indie
+28.0,31,2.5,6.0,clear,1027.87,5,Spring,7.5,inland,Sunny,Indie,Bachata Rosa,Juan Luis Guerra 4.40,116.484,0.651,0.628,0.579,0.442,Indie,Indie
+15.0,66,7.0,94.0,cloudy,871.72,5,Winter,19.5,mountain,Sunny,Indie,Balazul,Teto,110.077,0.458,0.843,0.772,0.31,Indie,Indie
+28.0,31,0.0,7.0,clear,1014.08,8,Summer,8.5,coastal,Sunny,Indie,Red Red Wine,UB40,89.157,0.363,0.814,0.842,0.00614,Indie,Indie
+26.0,34,0.5,13.0,clear,1022.11,5,Spring,8.5,inland,Sunny,Indie,Young Right Now,Robin Schulz,123.039,0.708,0.539,0.381,0.0129,Indie,Indie
+28.0,25,0.0,4.0,clear,1011.8,10,Summer,6.5,inland,Sunny,Indie,Spending My Time,Roxette,170.549,0.574,0.42,0.218,0.238,Indie,Indie
+23.0,38,8.0,5.0,partly cloudy,1024.54,11,Summer,7.5,coastal,Sunny,Indie,Balazul,Teto,110.077,0.458,0.843,0.772,0.31,Indie,Indie
+20.0,62,7.5,2.0,clear,1029.16,9,Spring,9.0,mountain,Sunny,Indie,Photograph,Nickelback,145.916,0.876,0.515,0.385,0.000932,Indie,Indie
+20.0,68,4.5,91.0,partly cloudy,833.02,1,Spring,19.0,mountain,Sunny,Indie,Chlorine,Twenty One Pilots,90.009,0.674,0.609,0.315,0.0735,Indie,Indie
+26.0,59,6.0,1.0,partly cloudy,1019.64,10,Autumn,8.5,inland,Sunny,Indie,These Nights,Loud Luxury,120.027,0.714,0.643,0.205,0.00444,Indie,Indie
+26.0,56,7.5,5.0,partly cloudy,1012.54,6,Autumn,9.5,mountain,Sunny,Indie,Camionero (Caminhoneiro) [Gentle On My Mind],Roberto Carlos,83.288,0.572,0.5,0.513,0.562,Indie,Indie
+29.0,57,6.0,8.0,clear,1029.78,10,Winter,9.5,coastal,Sunny,Indie,Te Comencé a Querer,"Tito ""El Bambino""",129.982,0.53,0.809,0.907,0.115,Indie,Indie
+17.0,108,7.5,79.0,clear,1016.39,3,Summer,8.5,mountain,Sunny,Indie,Frío,Nicki Nicole,179.966,0.614,0.633,0.544,0.0595,Indie,Indie
+20.0,29,2.5,9.0,clear,1026.37,11,Winter,6.0,inland,Sunny,Indie,Kesariya,Amitabh Bhattacharya,94.009,0.574,0.577,0.436,0.572,Indie,Indie
+15.0,70,2.5,80.0,clear,1020.81,2,Summer,8.0,mountain,Sunny,Indie,Aléjate de Mí,Camila,145.772,0.536,0.464,0.252,0.159,Indie,Indie
+28.0,31,0.0,7.0,clear,1014.08,8,Summer,8.5,coastal,Sunny,Indie,City Girls,YNW Melly,139.922,0.688,0.631,0.383,0.127,Indie,Indie
+25.0,97,14.5,97.0,clear,1022.72,5,Winter,9.5,mountain,Sunny,Indie,Por Hacerme el Bueno,Bacilos,98.01,0.79,0.697,0.843,0.0171,Indie,Indie
+28.0,34,5.0,6.0,partly cloudy,1025.97,10,Autumn,8.0,coastal,Sunny,Indie,Simply Beautiful,Al Green,147.066,0.224,0.523,0.476,0.587,Indie,Indie
+29.0,56,4.5,9.0,partly cloudy,1024.47,5,Spring,10.0,coastal,Sunny,Indie,Tomorrow We Fight,Tommee Profitt,124.92,0.501,0.534,0.352,0.127,Indie,Indie
+17.0,74,11.0,98.0,clear,1025.21,1,Winter,0.5,coastal,Sunny,Indie,"Survive (feat. Emeli Sandé, Gucci Mane)",Don Diablo,99.565,0.772,0.585,0.364,0.714,Indie,Indie
+27.0,57,5.5,9.0,partly cloudy,1020.83,6,Spring,5.5,coastal,Sunny,Indie,Homesick,Noah Kahan,169.955,0.643,0.503,0.43,0.0261,Indie,Indie
+28.0,22,2.5,9.0,clear,1026.95,11,Autumn,9.5,coastal,Sunny,Indie,Algo Está Cambiando,Bomba Estéreo,110.056,0.61,0.537,0.0501,0.626,Indie,Indie
+29.0,21,3.5,5.0,clear,1014.9,11,Spring,8.0,mountain,Sunny,Indie,Come Closer to Me,Ben E. King,105.88,0.468,0.483,0.794,0.572,Indie,Indie
+29.0,28,7.5,15.0,clear,1010.11,11,Autumn,8.5,mountain,Sunny,Indie,Balazul,Teto,110.077,0.458,0.843,0.772,0.31,Indie,Indie
+21.0,41,2.5,18.0,partly cloudy,1012.67,8,Summer,9.0,inland,Sunny,Indie,Gotta Go My Own Way,Zac Efron,88.995,0.692,0.555,0.313,0.0864,Indie,Indie
+29.0,67,1.5,5.0,clear,1024.29,5,Summer,8.0,coastal,Sunny,Indie,Simply Beautiful,Al Green,147.066,0.224,0.523,0.476,0.587,Indie,Indie
+29.0,50,6.5,19.0,clear,1014.49,9,Spring,9.0,inland,Sunny,Indie,Come Closer to Me,Ben E. King,105.88,0.468,0.483,0.794,0.572,Indie,Indie
+22.0,48,6.0,15.0,clear,1020.0,5,Spring,9.5,inland,Sunny,Indie,These Nights,Loud Luxury,120.027,0.714,0.643,0.205,0.00444,Indie,Indie
+29.0,59,3.5,5.0,clear,1015.07,10,Winter,6.5,inland,Sunny,Indie,Spending My Time,Roxette,170.549,0.574,0.42,0.218,0.238,Indie,Indie
+22.0,28,2.0,8.0,clear,1023.63,5,Winter,6.0,mountain,Sunny,Indie,Memphis,Money Man,130.058,0.511,0.803,0.769,0.159,Indie,Indie
+28.0,37,7.0,16.0,partly cloudy,1021.88,6,Spring,5.0,mountain,Sunny,Indie,Chlorine,Twenty One Pilots,90.009,0.674,0.609,0.315,0.0735,Indie,Indie
+28.0,20,5.5,6.0,clear,1012.95,5,Summer,8.5,inland,Sunny,Indie,"How Long - From""Euphoria"" An HBO Original Series",Tove Lo,97.025,0.687,0.668,0.468,0.0157,Indie,Indie
+28.0,68,3.5,8.0,partly cloudy,1017.96,10,Autumn,5.5,coastal,Sunny,Indie,Frío,Nicki Nicole,179.966,0.614,0.633,0.544,0.0595,Indie,Indie
+30.0,29,0.5,13.0,partly cloudy,1013.89,6,Winter,7.0,coastal,Sunny,Indie,Tu,Marca MP,72.338,0.409,0.518,0.764,0.444,Indie,Indie
+26.0,24,1.0,5.0,clear,1023.01,6,Winter,6.5,mountain,Sunny,Indie,Homesick,Noah Kahan,169.955,0.643,0.503,0.43,0.0261,Indie,Indie
+26.0,24,3.0,17.0,clear,1010.01,6,Summer,5.5,coastal,Sunny,Indie,Chlorine,Twenty One Pilots,90.009,0.674,0.609,0.315,0.0735,Indie,Indie
+27.0,40,5.0,15.0,clear,1026.05,9,Summer,7.0,mountain,Sunny,Indie,Te Comencé a Querer,"Tito ""El Bambino""",129.982,0.53,0.809,0.907,0.115,Indie,Indie
+23.0,49,9.5,14.0,clear,1010.68,10,Winter,5.0,mountain,Sunny,Indie,You Ain't Mine (feat. Popcaan),Kyla,103.942,0.846,0.681,0.434,0.0181,Indie,Indie
+26.0,24,5.5,4.0,clear,1019.73,10,Winter,9.5,mountain,Sunny,Indie,Young Right Now,Robin Schulz,123.039,0.708,0.539,0.381,0.0129,Indie,Indie
+24.0,54,0.5,4.0,clear,1015.46,5,Autumn,8.5,mountain,Sunny,Indie,Night Away (Dance) (feat. Tion Wayne),Tion Wayne,142.037,0.552,0.706,0.835,0.235,Indie,Indie
+25.0,59,1.0,8.0,clear,1029.79,11,Spring,9.5,coastal,Sunny,Indie,"Baby, can I hold you tonight",Tracy Chapman,71.75,0.566,0.462,0.354,0.513,Indie,Indie
+25.0,27,7.0,13.0,clear,1018.28,6,Autumn,6.5,mountain,Sunny,Indie,Homesick,Noah Kahan,169.955,0.643,0.503,0.43,0.0261,Indie,Indie
+24.0,56,5.0,19.0,clear,1017.25,8,Summer,9.5,mountain,Sunny,Indie,West Coast,OneRepublic,134.057,0.699,0.685,0.884,0.317,Indie,Indie
+29.0,42,0.0,14.0,partly cloudy,1029.98,7,Spring,7.5,mountain,Sunny,Indie,Photograph,Nickelback,145.916,0.876,0.515,0.385,0.000932,Indie,Indie
+26.0,62,2.0,1.0,clear,1010.26,10,Summer,5.5,coastal,Sunny,Indie,I Wanna Get High,Cypress Hill,81.936,0.525,0.734,0.332,0.0773,Indie,Indie
+28.0,44,5.0,16.0,clear,1020.06,7,Winter,6.0,mountain,Sunny,Indie,La Vuelta Al Mundo,Calle 13,124.974,0.538,0.748,0.779,0.159,Indie,Indie
+23.0,68,4.5,18.0,partly cloudy,1016.1,10,Winter,7.0,coastal,Sunny,Indie,You Ain't Mine (feat. Popcaan),Kyla,103.942,0.846,0.681,0.434,0.0181,Indie,Indie
+29.0,35,7.5,7.0,clear,1011.77,7,Spring,9.5,inland,Sunny,Indie,Chlorine,Twenty One Pilots,90.009,0.674,0.609,0.315,0.0735,Indie,Indie
+23.0,35,5.0,17.0,clear,1020.09,9,Spring,6.0,inland,Sunny,Indie,Tout oublier,Angèle,105.005,0.542,0.692,0.285,0.493,Indie,Indie
+27.0,52,1.5,16.0,clear,1020.04,11,Autumn,6.0,inland,Sunny,Indie,Low (LUNAX Remix),Flo Rida,137.943,0.854,0.7,0.172,0.0877,Indie,Indie
+25.0,43,8.0,17.0,clear,1012.84,10,Summer,7.5,coastal,Sunny,Indie,Adiós Amor,Christian Nodal,177.732,0.431,0.433,0.722,0.169,Indie,Indie
+25.0,62,6.0,8.0,clear,1020.8,10,Autumn,9.5,inland,Sunny,Indie,Good Thing (with Kehlani),Zedd,185.913,0.564,0.693,0.574,0.399,Indie,Indie
+21.0,39,7.0,9.0,clear,1012.18,6,Spring,8.5,mountain,Sunny,Indie,Frío,Nicki Nicole,179.966,0.614,0.633,0.544,0.0595,Indie,Indie
+24.0,65,7.0,1.0,clear,1023.26,7,Autumn,8.0,inland,Sunny,Indie,Memphis,Money Man,130.058,0.511,0.803,0.769,0.159,Indie,Indie
+28.0,63,5.0,2.0,clear,1010.5,10,Winter,7.5,coastal,Sunny,Indie,I Wanna Get High,Cypress Hill,81.936,0.525,0.734,0.332,0.0773,Indie,Indie
+24.0,37,7.0,1.0,clear,1016.62,8,Spring,5.5,coastal,Sunny,Indie,Aléjate de Mí,Camila,145.772,0.536,0.464,0.252,0.159,Indie,Indie
+20.0,64,9.0,13.0,partly cloudy,1015.34,6,Summer,8.0,coastal,Sunny,Indie,Save The World,Swedish House Mafia,126.879,0.665,0.507,0.4,0.0144,Indie,Indie
+23.0,39,4.5,16.0,partly cloudy,1012.06,11,Summer,7.5,mountain,Sunny,Indie,Por Hacerme el Bueno,Bacilos,98.01,0.79,0.697,0.843,0.0171,Indie,Indie
+28.0,31,2.5,6.0,clear,1027.87,5,Spring,7.5,inland,Sunny,Indie,Chlorine,Twenty One Pilots,90.009,0.674,0.609,0.315,0.0735,Indie,Indie
+13.0,102,12.0,72.0,clear,1012.25,4,Summer,8.0,inland,Sunny,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",Neha Kakkar,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+-10.0,30,2.5,65.0,cloudy,1104.06,8,Autumn,16.5,inland,Sunny,Jazz,Mi Gata,Standly,94.994,0.372,0.862,0.494,0.554,Jazz,Jazz
+-15.0,34,2.5,59.0,partly cloudy,1003.91,3,Autumn,17.5,inland,Sunny,Jazz,Queen Tings,Masego,88.006,0.461,0.818,0.532,0.598,Jazz,Jazz
+-5.0,63,15.0,44.0,overcast,948.41,3,Autumn,1.5,inland,Sunny,Jazz,Traidora,La Joaqui,90.127,0.484,0.78,0.786,0.546,Jazz,Jazz
+12.0,72,5.5,87.0,partly cloudy,1023.61,8,Autumn,14.0,mountain,Sunny,Jazz,Every Night - 2011 Remaster,Paul McCartney,94.285,0.404,0.605,0.867,0.588,Jazz,Jazz
+7.0,65,15.0,83.0,overcast,1099.14,9,Summer,11.0,inland,Sunny,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",Neha Kakkar,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+10.0,100,0.5,101.0,clear,1014.57,11,Autumn,6.5,mountain,Sunny,Jazz,Cry Baby,Janis Joplin,83.308,0.418,0.474,0.504,0.514,Jazz,Jazz
+7.0,51,9.0,31.0,cloudy,801.25,8,Summer,4.0,mountain,Sunny,Jazz,Melliname,Harish Raghavendra,91.936,0.4,0.662,0.541,0.568,Jazz,Jazz
+-15.0,34,2.5,59.0,partly cloudy,1003.91,3,Autumn,17.5,inland,Sunny,Jazz,April,Fiersa Besari,79.752,0.466,0.399,0.573,0.587,Jazz,Jazz
+11.0,35,11.5,89.0,partly cloudy,954.53,14,Autumn,18.5,inland,Sunny,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",Neha Kakkar,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+14.0,20,1.5,25.0,partly cloudy,971.56,4,Winter,6.5,coastal,Sunny,Jazz,Strangers In The Night,Frank Sinatra,90.348,0.473,0.259,0.539,0.592,Jazz,Jazz
+-11.0,74,9.5,86.0,cloudy,887.93,3,Autumn,15.0,coastal,Sunny,Jazz,Life,Hamza,84.499,0.497,0.554,0.459,0.554,Jazz,Jazz
+3.0,70,2.0,68.0,cloudy,1159.16,12,Autumn,15.5,mountain,Sunny,Jazz,Execute Them,Inspectah Deck,96.01,0.482,0.778,0.744,0.571,Jazz,Jazz
+1.0,67,4.5,19.0,partly cloudy,1124.73,12,Summer,15.5,mountain,Sunny,Jazz,Kapitel 16: Das große Gewitter (Folge 153),Benjamin Blümchen,78.274,0.335,0.673,0.469,0.511,Jazz,Jazz
+-12.0,68,4.0,76.0,overcast,1052.9,3,Autumn,11.0,inland,Sunny,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",KK,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+6.0,74,1.5,69.0,cloudy,1164.08,14,Spring,7.5,mountain,Sunny,Jazz,Kapitel 08: Der Hexenbesenausflug (Folge 146),Bibi Blocksberg,92.621,0.245,0.744,0.566,0.535,Jazz,Jazz
+0.0,37,11.5,22.0,overcast,1022.9,5,Winter,10.5,mountain,Sunny,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",KK,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+-1.0,31,8.0,43.0,cloudy,861.2,0,Winter,4.0,mountain,Sunny,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",KK,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+-2.0,49,1.0,96.0,cloudy,825.09,3,Spring,9.0,coastal,Sunny,Jazz,Pistoleros Famosos,Los Cadetes De Linares,97.488,0.49,0.743,0.959,0.522,Jazz,Jazz
+10.0,105,20.0,74.0,clear,1013.23,5,Winter,2.0,mountain,Sunny,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 09,Fünf Freunde,86.661,0.328,0.628,0.582,0.577,Jazz,Jazz
+-12.0,24,3.0,50.0,partly cloudy,1016.12,3,Summer,6.5,inland,Sunny,Jazz,Kapitel 1.2 - Der Kaiser von Dallas,Peter Groeger,89.514,0.271,0.657,0.803,0.531,Jazz,Jazz
+11.0,31,7.5,61.0,overcast,1163.83,7,Summer,10.0,coastal,Sunny,Jazz,Return of the Mack - A Capella,Mark Morrison,93.89,0.198,0.686,0.837,0.576,Jazz,Jazz
+6.0,78,5.0,20.0,overcast,1122.45,9,Summer,7.5,inland,Sunny,Jazz,Pagtingin,Ben&Ben,95.049,0.42,0.669,0.523,0.506,Jazz,Jazz
+-1.0,55,11.0,51.0,overcast,855.6,2,Summer,19.5,inland,Sunny,Jazz,Melliname,Harish Raghavendra,91.936,0.4,0.662,0.541,0.568,Jazz,Jazz
+11.0,61,12.0,73.0,cloudy,816.58,9,Autumn,16.5,coastal,Sunny,Jazz,Tengo Ganas,Andrés Cepeda,99.105,0.471,0.745,0.545,0.539,Jazz,Jazz
+10.0,44,7.5,28.0,partly cloudy,933.43,13,Spring,3.5,mountain,Sunny,Jazz,April,Fiersa Besari,79.752,0.466,0.399,0.573,0.587,Jazz,Jazz
+0.0,37,11.5,22.0,overcast,1022.9,5,Winter,10.5,mountain,Sunny,Jazz,Reminiscencias,Julio Jaramillo,79.338,0.418,0.757,0.729,0.59,Jazz,Jazz
+-19.0,36,11.0,70.0,cloudy,923.48,0,Winter,13.0,coastal,Sunny,Jazz,Wonderful Christmastime,Pentatonix,70.026,0.483,0.692,0.698,0.503,Jazz,Jazz
+-10.0,59,14.0,20.0,cloudy,863.05,2,Autumn,15.5,coastal,Sunny,Jazz,Margherita,Coez,89.85,0.365,0.709,0.505,0.6,Jazz,Jazz
+13.0,41,7.5,87.0,partly cloudy,1026.52,5,Autumn,4.5,inland,Sunny,Jazz,Break It To Me Gently,Brenda Lee,92.032,0.26,0.539,0.492,0.588,Jazz,Jazz
+-2.0,78,3.0,21.0,overcast,1057.25,0,Spring,18.0,mountain,Sunny,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",Rochak Kohli,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+0.0,69,14.0,17.0,cloudy,862.77,3,Autumn,14.0,mountain,Sunny,Jazz,Traidora,La Joaqui,90.127,0.484,0.78,0.786,0.546,Jazz,Jazz
+-12.0,20,13.5,13.0,partly cloudy,929.47,4,Winter,8.5,coastal,Sunny,Jazz,Kapitel 16: Das große Gewitter (Folge 153),Benjamin Blümchen,78.274,0.335,0.673,0.469,0.511,Jazz,Jazz
+10.0,100,0.5,101.0,clear,1014.57,11,Autumn,6.5,mountain,Sunny,Jazz,Fire on the Mountain - 2013 Remaster,Grateful Dead,76.669,0.461,0.788,0.906,0.528,Jazz,Jazz
+7.0,51,9.0,31.0,cloudy,801.25,8,Summer,4.0,mountain,Sunny,Jazz,Diferentão - Ensaio Aberto,Dilsinho,92.994,0.465,0.788,0.894,0.503,Jazz,Jazz
+-17.0,53,6.5,58.0,partly cloudy,922.89,12,Spring,8.5,inland,Sunny,Jazz,Kapitel 2.2 - Der Kaiser von Dallas,Peter Groeger,82.862,0.351,0.478,0.7,0.546,Jazz,Jazz
+0.0,56,10.0,37.0,cloudy,1147.58,3,Winter,1.0,coastal,Sunny,Jazz,Diferentão - Ensaio Aberto,Dilsinho,92.994,0.465,0.788,0.894,0.503,Jazz,Jazz
+1.0,23,14.0,10.0,cloudy,1020.47,2,Spring,9.0,mountain,Sunny,Jazz,Traidora,La Joaqui,90.127,0.484,0.78,0.786,0.546,Jazz,Jazz
+-19.0,36,11.0,70.0,cloudy,923.48,0,Winter,13.0,coastal,Sunny,Jazz,Route 66,Natalie Cole,75.022,0.241,0.667,0.651,0.514,Jazz,Jazz
+9.0,71,6.5,71.0,partly cloudy,1194.98,7,Spring,18.5,inland,Sunny,Jazz,Thank You - (Acoustic) [Live],Dido,79.548,0.407,0.539,0.614,0.587,Jazz,Jazz
+6.0,69,9.5,43.0,cloudy,927.25,14,Autumn,20.0,inland,Sunny,Jazz,Every Night - 2011 Remaster,Paul McCartney,94.285,0.404,0.605,0.867,0.588,Jazz,Jazz
+11.0,36,2.0,71.0,cloudy,894.31,14,Autumn,11.0,mountain,Sunny,Jazz,Kapitel 2.2 - Der Kaiser von Dallas,Peter Groeger,82.862,0.351,0.478,0.7,0.546,Jazz,Jazz
+4.0,50,8.5,13.0,partly cloudy,1012.72,10,Summer,11.0,inland,Sunny,Jazz,Mi Gata,Standly,94.994,0.372,0.862,0.494,0.554,Jazz,Jazz
+13.0,53,6.0,79.0,cloudy,889.61,12,Spring,1.0,inland,Sunny,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",Neha Kakkar,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+-11.0,72,4.5,68.0,cloudy,853.03,14,Autumn,19.0,mountain,Sunny,Jazz,Queen Tings,Masego,88.006,0.461,0.818,0.532,0.598,Jazz,Jazz
+-18.0,44,0.0,10.0,overcast,812.69,6,Autumn,12.0,coastal,Sunny,Jazz,Mary Es Mi Amor,Leo Dan,89.887,0.402,0.341,0.522,0.519,Jazz,Jazz
+9.0,76,11.0,75.0,cloudy,800.82,3,Summer,6.0,mountain,Sunny,Jazz,I'm Not The Only One,Sam Smith,82.001,0.485,0.677,0.493,0.529,Jazz,Jazz
+-18.0,42,0.5,80.0,overcast,821.53,11,Spring,2.0,mountain,Sunny,Jazz,Kapitel 16: Das große Gewitter (Folge 153),Benjamin Blümchen,78.274,0.335,0.673,0.469,0.511,Jazz,Jazz
+-12.0,20,4.5,12.0,partly cloudy,1004.07,14,Autumn,6.0,coastal,Sunny,Jazz,Still Beating,Mac DeMarco,78.477,0.496,0.709,0.469,0.581,Jazz,Jazz
+-11.0,20,7.0,78.0,overcast,842.77,14,Autumn,0.5,mountain,Sunny,Jazz,Kapitel 1.2 - Der Kaiser von Dallas,Peter Groeger,89.514,0.271,0.657,0.803,0.531,Jazz,Jazz
+-12.0,61,8.5,71.0,overcast,1079.97,2,Spring,3.0,inland,Sunny,Jazz,Kapitel 08: Der Hexenbesenausflug (Folge 146),Bibi Blocksberg,92.621,0.245,0.744,0.566,0.535,Jazz,Jazz
+-12.0,61,8.5,71.0,overcast,1079.97,2,Spring,3.0,inland,Sunny,Jazz,Con la Misma Piedra,Julio Iglesias,90.469,0.498,0.664,0.479,0.564,Jazz,Jazz
+-7.0,57,1.5,22.0,cloudy,829.51,11,Summer,12.0,coastal,Sunny,Jazz,Con la Misma Piedra,Julio Iglesias,90.469,0.498,0.664,0.479,0.564,Jazz,Jazz
+-18.0,22,15.0,30.0,overcast,863.76,13,Summer,6.0,mountain,Sunny,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+10.0,33,5.0,20.0,cloudy,967.86,7,Winter,3.5,inland,Sunny,Jazz,Mi Gata,Standly,94.994,0.372,0.862,0.494,0.554,Jazz,Jazz
+-17.0,79,11.0,17.0,partly cloudy,859.71,10,Autumn,14.0,mountain,Sunny,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+-17.0,77,10.5,70.0,overcast,1108.38,13,Winter,14.5,inland,Sunny,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 06,Fünf Freunde,84.97,0.391,0.585,0.541,0.59,Jazz,Jazz
+-12.0,35,9.5,26.0,cloudy,941.76,10,Spring,9.5,inland,Sunny,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 09,Fünf Freunde,86.661,0.328,0.628,0.582,0.577,Jazz,Jazz
+7.0,27,13.0,33.0,overcast,818.97,8,Summer,17.5,mountain,Sunny,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",Neha Kakkar,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+13.0,102,12.0,72.0,clear,1012.25,4,Summer,8.0,inland,Sunny,Jazz,Still Beating,Mac DeMarco,78.477,0.496,0.709,0.469,0.581,Jazz,Jazz
+-12.0,68,4.0,76.0,overcast,1052.9,3,Autumn,11.0,inland,Sunny,Jazz,Pa' Todo el Año,José Alfredo Jimenez,82.777,0.308,0.437,0.731,0.587,Jazz,Jazz
+14.0,79,22.5,88.0,clear,1028.06,6,Autumn,1.5,inland,Sunny,Jazz,Break It To Me Gently,Brenda Lee,92.032,0.26,0.539,0.492,0.588,Jazz,Jazz
+10.0,64,11.0,57.0,partly cloudy,896.76,3,Spring,19.0,mountain,Sunny,Jazz,Mary Es Mi Amor,Leo Dan,89.887,0.402,0.341,0.522,0.519,Jazz,Jazz
+0.0,46,8.0,45.0,overcast,1080.2,9,Spring,3.5,coastal,Sunny,Jazz,Tengo Ganas,Andrés Cepeda,99.105,0.471,0.745,0.545,0.539,Jazz,Jazz
+8.0,42,11.0,99.0,overcast,988.23,2,Winter,17.5,inland,Sunny,Jazz,Diferentão - Ensaio Aberto,Dilsinho,92.994,0.465,0.788,0.894,0.503,Jazz,Jazz
+14.0,103,12.5,96.0,clear,1021.66,5,Winter,9.0,mountain,Sunny,Jazz,"Please, Please, Please, Let Me Get What I Want - 2011 Remaster",The Smiths,91.581,0.468,0.241,0.451,0.534,Jazz,Jazz
+-8.0,46,14.5,63.0,overcast,826.16,8,Autumn,2.5,coastal,Sunny,Jazz,Life,Hamza,84.499,0.497,0.554,0.459,0.554,Jazz,Jazz
+-6.0,24,9.0,47.0,partly cloudy,1047.84,1,Autumn,6.5,mountain,Sunny,Jazz,I'm On Fire,Bruce Springsteen,88.591,0.446,0.62,0.868,0.589,Jazz,Jazz
+8.0,54,10.5,86.0,overcast,1198.41,9,Autumn,11.5,inland,Sunny,Jazz,Con la Misma Piedra,Julio Iglesias,90.469,0.498,0.664,0.479,0.564,Jazz,Jazz
+1.0,23,14.0,10.0,cloudy,1020.47,2,Spring,9.0,mountain,Sunny,Jazz,Hold On - Remastered 2010,John Lennon,83.383,0.21,0.684,0.681,0.538,Jazz,Jazz
+-8.0,27,0.5,95.0,cloudy,1103.66,9,Winter,0.5,inland,Sunny,Jazz,Melliname,Harish Raghavendra,91.936,0.4,0.662,0.541,0.568,Jazz,Jazz
+-16.0,76,7.0,27.0,cloudy,983.12,9,Autumn,9.0,coastal,Sunny,Jazz,I'm Not The Only One,Sam Smith,82.001,0.485,0.677,0.493,0.529,Jazz,Jazz
+-7.0,61,10.5,45.0,cloudy,840.89,0,Summer,12.0,mountain,Sunny,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+-1.0,55,11.0,51.0,overcast,855.6,2,Summer,19.5,inland,Sunny,Jazz,Wild Irish Roses,Smino,86.947,0.295,0.639,0.634,0.554,Jazz,Jazz
+-4.0,30,13.0,52.0,partly cloudy,891.12,11,Winter,10.5,coastal,Sunny,Jazz,Cry for Help,Rick Astley,89.913,0.435,0.567,0.545,0.561,Jazz,Jazz
+-10.0,72,9.0,94.0,cloudy,816.85,12,Summer,13.0,mountain,Sunny,Jazz,Brush Your Teeth,Raffi,81.91,0.216,0.832,0.49,0.511,Jazz,Jazz
+-11.0,72,4.5,68.0,cloudy,853.03,14,Autumn,19.0,mountain,Sunny,Jazz,April,Fiersa Besari,79.752,0.466,0.399,0.573,0.587,Jazz,Jazz
+-6.0,24,9.0,47.0,partly cloudy,1047.84,1,Autumn,6.5,mountain,Sunny,Jazz,Kapitel 16: Das große Gewitter (Folge 153),Benjamin Blümchen,78.274,0.335,0.673,0.469,0.511,Jazz,Jazz
+-2.0,27,8.0,21.0,cloudy,878.92,13,Winter,15.5,mountain,Sunny,Jazz,Se Acabo (En Vivo),Lenin Ramírez,83.133,0.364,0.593,0.652,0.515,Jazz,Jazz
+-2.0,27,8.0,21.0,cloudy,878.92,13,Winter,15.5,mountain,Sunny,Jazz,Cry for Help,Rick Astley,89.913,0.435,0.567,0.545,0.561,Jazz,Jazz
+12.0,30,14.0,68.0,cloudy,1165.34,9,Summer,19.0,inland,Sunny,Jazz,Pistoleros Famosos,Los Cadetes De Linares,97.488,0.49,0.743,0.959,0.522,Jazz,Jazz
+12.0,76,7.0,57.0,cloudy,1139.25,8,Spring,1.0,mountain,Sunny,Jazz,Cry for Help,Rick Astley,89.913,0.435,0.567,0.545,0.561,Jazz,Jazz
+-18.0,43,9.0,96.0,cloudy,1093.61,2,Autumn,19.0,coastal,Sunny,Jazz,Heartbreak Anniversary,Giveon,89.087,0.465,0.449,0.543,0.524,Jazz,Jazz
+0.0,37,11.5,22.0,overcast,1022.9,5,Winter,10.5,mountain,Sunny,Jazz,Return of the Mack - A Capella,Mark Morrison,93.89,0.198,0.686,0.837,0.576,Jazz,Jazz
+12.0,52,14.5,74.0,cloudy,941.05,14,Spring,16.5,inland,Sunny,Jazz,Pagtingin,Ben&Ben,95.049,0.42,0.669,0.523,0.506,Jazz,Jazz
+-11.0,72,4.5,68.0,cloudy,853.03,14,Autumn,19.0,mountain,Sunny,Jazz,Heartbreak Anniversary,Giveon,89.087,0.465,0.449,0.543,0.524,Jazz,Jazz
+-2.0,78,3.0,21.0,overcast,1057.25,0,Spring,18.0,mountain,Sunny,Jazz,Pagtingin,Ben&Ben,95.049,0.42,0.669,0.523,0.506,Jazz,Jazz
+-15.0,34,2.5,59.0,partly cloudy,1003.91,3,Autumn,17.5,inland,Sunny,Jazz,Wonderful Christmastime,Pentatonix,70.026,0.483,0.692,0.698,0.503,Jazz,Jazz
+5.0,37,13.5,84.0,cloudy,1104.6,14,Summer,19.0,coastal,Sunny,Jazz,Tengo Ganas,Andrés Cepeda,99.105,0.471,0.745,0.545,0.539,Jazz,Jazz
+-4.0,26,11.0,87.0,cloudy,888.35,4,Summer,16.0,mountain,Sunny,Jazz,Hold On - Remastered 2010,John Lennon,83.383,0.21,0.684,0.681,0.538,Jazz,Jazz
+-2.0,74,0.5,37.0,overcast,993.32,2,Winter,4.5,inland,Sunny,Jazz,I'm On Fire,Bruce Springsteen,88.591,0.446,0.62,0.868,0.589,Jazz,Jazz
+-12.0,20,13.5,13.0,partly cloudy,929.47,4,Winter,8.5,coastal,Sunny,Jazz,Fire on the Mountain - 2013 Remaster,Grateful Dead,76.669,0.461,0.788,0.906,0.528,Jazz,Jazz
+12.0,30,14.0,68.0,cloudy,1165.34,9,Summer,19.0,inland,Sunny,Jazz,"Tu Hi Yaar Mera (From ""Pati Patni Aur Woh"")",Rochak Kohli,87.029,0.382,0.718,0.499,0.585,Jazz,Jazz
+-16.0,58,8.5,85.0,overcast,1025.69,8,Autumn,3.0,inland,Sunny,Jazz,Mary Es Mi Amor,Leo Dan,89.887,0.402,0.341,0.522,0.519,Jazz,Jazz
+10.0,31,4.5,30.0,overcast,874.55,13,Autumn,4.5,coastal,Sunny,Jazz,Return of the Mack - A Capella,Mark Morrison,93.89,0.198,0.686,0.837,0.576,Jazz,Jazz
+-8.0,72,5.0,96.0,partly cloudy,1086.64,1,Summer,18.5,mountain,Sunny,Jazz,April,Fiersa Besari,79.752,0.466,0.399,0.573,0.587,Jazz,Jazz
+8.0,54,10.5,86.0,overcast,1198.41,9,Autumn,11.5,inland,Sunny,Jazz,152 - und das Geheimnis der Kelly Brüder - Teil 06,Fünf Freunde,84.97,0.391,0.585,0.541,0.59,Jazz,Jazz
+-9.0,37,12.0,75.0,cloudy,1148.35,4,Winter,6.5,inland,Sunny,Jazz,Wild Irish Roses,Smino,86.947,0.295,0.639,0.634,0.554,Jazz,Jazz
+-10.0,72,9.0,94.0,cloudy,816.85,12,Summer,13.0,mountain,Sunny,Jazz,Kapitel 16: Das große Gewitter (Folge 153),Benjamin Blümchen,78.274,0.335,0.673,0.469,0.511,Jazz,Jazz
+-16.0,58,8.5,85.0,overcast,1025.69,8,Autumn,3.0,inland,Sunny,Jazz,Execute Them,Inspectah Deck,96.01,0.482,0.778,0.744,0.571,Jazz,Jazz
+36.0,97,20.5,91.0,clear,1013.2,12,Summer,3.0,mountain,Sunny,Pop,Apple Cider,beabadoobee,138.008,0.921,0.492,0.679,0.082,Pop,Pop
+39.0,57,8.5,0.0,clear,1027.85,9,Spring,9.0,mountain,Sunny,Pop,A Second to Midnight,Kylie Minogue,122.014,0.764,0.803,0.614,0.0339,Pop,Pop
+37.0,34,10.0,10.0,partly cloudy,1019.97,11,Summer,7.0,coastal,Sunny,Pop,The Reflex - Single Version; 2010 Remaster,Duran Duran,126.701,0.888,0.554,0.82,0.107,Pop,Pop
+39.0,62,1.5,13.0,clear,1021.87,6,Winter,8.5,coastal,Sunny,Pop,Smoking On Purple (feat. Webbie),Boosie Badazz,145.422,0.762,0.804,0.794,0.0814,Pop,Pop
+36.0,37,7.5,1.0,clear,1025.02,6,Summer,9.0,mountain,Sunny,Pop,Traición,Miranda!,132.006,0.899,0.769,0.863,0.0383,Pop,Pop
+33.0,25,6.5,16.0,clear,1023.42,9,Summer,5.0,inland,Sunny,Pop,TOMBOY,(G)I-DLE,124.032,0.87,0.755,0.645,0.00988,Pop,Pop
+43.0,39,2.0,19.0,clear,1022.58,8,Summer,6.5,inland,Sunny,Pop,Traición,Miranda!,132.006,0.899,0.769,0.863,0.0383,Pop,Pop
+36.0,57,4.5,11.0,partly cloudy,1015.75,7,Spring,6.0,mountain,Sunny,Pop,151 Rum,JID,129.983,0.867,0.756,0.666,0.155,Pop,Pop
+40.0,32,3.0,4.0,clear,1010.25,7,Spring,7.5,mountain,Sunny,Pop,Smoking On Purple (feat. Webbie),Boosie Badazz,145.422,0.762,0.804,0.794,0.0814,Pop,Pop
+40.0,52,3.5,3.0,clear,1028.94,7,Winter,6.0,mountain,Sunny,Pop,The Reflex - Single Version; 2010 Remaster,Duran Duran,126.701,0.888,0.554,0.82,0.107,Pop,Pop
+42.0,44,5.5,3.0,clear,1011.33,11,Autumn,5.0,coastal,Sunny,Pop,"Super Freaky Girl (with JT & BIA feat. Katie Got Bandz, Akbar V & Maliibu Mitch) - Queen Mix",BIA,132.938,0.772,0.874,0.9,0.1,Pop,Pop
+44.0,64,9.0,15.0,partly cloudy,1025.71,5,Summer,8.5,inland,Sunny,Pop,Traición,Miranda!,132.006,0.899,0.769,0.863,0.0383,Pop,Pop
+33.0,33,5.0,15.0,partly cloudy,1016.71,6,Winter,8.0,coastal,Sunny,Pop,Porfa no te vayas,Beret,171.976,0.853,0.589,0.792,0.371,Pop,Pop
+41.0,45,7.5,7.0,clear,1023.31,6,Spring,7.5,inland,Sunny,Pop,151 Rum,JID,129.983,0.867,0.756,0.666,0.155,Pop,Pop
+35.0,24,2.5,4.0,clear,1013.27,8,Winter,6.5,inland,Sunny,Pop,Cruise,Florida Georgia Line,148.0,0.948,0.457,0.878,0.0191,Pop,Pop
+64.0,77,4.5,96.0,clear,1018.37,3,Spring,11.5,inland,Sunny,Pop,Porfa no te vayas,Beret,171.976,0.853,0.589,0.792,0.371,Pop,Pop
+31.0,27,10.0,1.0,clear,1027.32,5,Spring,7.5,inland,Sunny,Pop,Traición,Miranda!,132.006,0.899,0.769,0.863,0.0383,Pop,Pop
+32.0,35,5.5,9.0,partly cloudy,1010.24,6,Summer,9.0,coastal,Sunny,Pop,Putariazinha,Felipe Amorim,130.029,0.785,0.885,0.704,0.0606,Pop,Pop
+35.0,65,9.5,12.0,partly cloudy,1018.19,7,Autumn,5.5,coastal,Sunny,Pop,Y.A.L.A.,M.I.A.,124.986,0.916,0.79,0.734,0.121,Pop,Pop
+43.0,39,0.5,6.0,clear,1013.52,5,Spring,6.0,inland,Sunny,Pop,Me & U (feat. Kelsey),Majestic,125.002,0.924,0.636,0.85,0.00289,Pop,Pop
+74.0,93,5.0,87.0,partly cloudy,1014.05,13,Summer,1.5,inland,Sunny,Pop,Make No Sense,YoungBoy Never Broke Again,154.904,0.733,0.876,0.962,0.0208,Pop,Pop
+34.0,24,4.0,13.0,clear,1020.55,11,Summer,8.0,coastal,Sunny,Pop,In Between Days - 2006 Remaster,The Cure,142.592,0.83,0.541,0.711,0.109,Pop,Pop
+38.0,40,1.5,0.0,clear,1012.7,9,Winter,5.5,mountain,Sunny,Pop,151 Rum,JID,129.983,0.867,0.756,0.666,0.155,Pop,Pop
+32.0,49,6.0,8.0,clear,1024.87,7,Autumn,9.0,coastal,Sunny,Pop,"Tum Hi Ho Bandhu (From ""Cocktail"")",Neeraj Shridhar,134.997,0.892,0.714,0.899,0.00145,Pop,Pop
+40.0,32,6.5,15.0,clear,1029.8,6,Autumn,8.5,inland,Sunny,Pop,Bad Boy,Cascada,139.991,0.978,0.666,0.63,0.0149,Pop,Pop
+41.0,23,8.5,5.0,clear,1026.96,10,Autumn,6.0,inland,Sunny,Pop,Smoking On Purple (feat. Webbie),Boosie Badazz,145.422,0.762,0.804,0.794,0.0814,Pop,Pop
+44.0,30,2.0,2.0,clear,1019.88,11,Autumn,5.5,inland,Sunny,Pop,I Would Die 4 U,Prince,135.406,0.75,0.731,0.639,0.0862,Pop,Pop
+43.0,85,13.5,106.0,clear,1024.66,7,Spring,6.0,inland,Sunny,Pop,Bad Boy,Cascada,139.991,0.978,0.666,0.63,0.0149,Pop,Pop
+43.0,61,6.5,19.0,clear,1025.04,7,Summer,7.5,mountain,Sunny,Pop,"Super Freaky Girl (with JT & BIA feat. Katie Got Bandz, Akbar V & Maliibu Mitch) - Queen Mix",BIA,132.938,0.772,0.874,0.9,0.1,Pop,Pop
+34.0,37,1.5,19.0,clear,1010.12,7,Winter,6.5,coastal,Sunny,Pop,Delirious (Boneless) (feat. Kid Ink),Chris Lake,128.004,0.912,0.706,0.925,0.0195,Pop,Pop
+34.0,46,0.0,18.0,partly cloudy,1026.71,6,Spring,5.5,mountain,Sunny,Pop,"Tum Hi Ho Bandhu (From ""Cocktail"")",Neeraj Shridhar,134.997,0.892,0.714,0.899,0.00145,Pop,Pop
+41.0,69,2.0,0.0,partly cloudy,1014.21,6,Summer,6.5,inland,Sunny,Pop,Smoking On Purple (feat. Webbie),Boosie Badazz,145.422,0.762,0.804,0.794,0.0814,Pop,Pop
+33.0,25,7.0,20.0,partly cloudy,1045.41,10,Spring,13.5,coastal,Sunny,Pop,London Calling - Remastered,The Clash,133.769,0.801,0.651,0.776,0.123,Pop,Pop
+34.0,32,7.0,17.0,partly cloudy,1015.12,11,Summer,7.0,coastal,Sunny,Pop,Daddy Cool,Boney M.,124.431,0.777,0.763,0.929,0.281,Pop,Pop
+40.0,26,9.0,19.0,clear,1023.2,6,Summer,9.0,inland,Sunny,Pop,Putariazinha,Felipe Amorim,130.029,0.785,0.885,0.704,0.0606,Pop,Pop
+41.0,22,0.5,10.0,clear,1016.47,5,Winter,7.5,coastal,Sunny,Pop,Daddy Cool,Boney M.,123.996,0.872,0.809,0.969,0.00581,Pop,Pop
+42.0,42,6.0,10.0,clear,1019.78,7,Autumn,6.0,coastal,Sunny,Pop,Chain My Heart,Bebe Rexha,123.992,0.849,0.663,0.722,0.0791,Pop,Pop
+44.0,47,6.5,3.0,clear,1027.72,10,Summer,5.5,coastal,Sunny,Pop,All-American Girl,Carrie Underwood,123.991,0.805,0.624,0.77,0.0466,Pop,Pop
+34.0,63,9.0,17.0,clear,1012.59,5,Winter,9.0,coastal,Sunny,Pop,Putariazinha,Felipe Amorim,130.029,0.785,0.885,0.704,0.0606,Pop,Pop
+99.0,91,19.5,95.0,partly cloudy,1022.83,11,Autumn,8.5,mountain,Sunny,Pop,LO$ER=LO?ER,TOMORROW X TOGETHER,124.997,0.867,0.644,0.687,0.001,Pop,Pop
+33.0,24,4.0,19.0,partly cloudy,1018.3,6,Autumn,7.5,mountain,Sunny,Pop,London Calling - Remastered,The Clash,133.769,0.801,0.651,0.776,0.123,Pop,Pop
+82.0,74,19.5,81.0,partly cloudy,1022.21,10,Spring,9.0,coastal,Sunny,Pop,Desi Girl,Shankar Mahadevan,136.051,0.924,0.746,0.807,0.0169,Pop,Pop
+39.0,44,5.5,2.0,clear,1017.23,5,Spring,7.0,mountain,Sunny,Pop,Make No Sense,YoungBoy Never Broke Again,154.904,0.733,0.876,0.962,0.0208,Pop,Pop
+37.0,96,0.5,95.0,clear,1011.57,5,Spring,2.5,inland,Sunny,Pop,In Between Days - 2006 Remaster,The Cure,142.592,0.83,0.541,0.711,0.109,Pop,Pop
+35.0,32,6.5,9.0,clear,1013.84,11,Spring,8.5,inland,Sunny,Pop,Never Can Say Goodbye - Single Version,Gloria Gaynor,125.681,0.882,0.611,0.895,0.000588,Pop,Pop
+33.0,44,0.0,9.0,partly cloudy,1021.39,10,Summer,7.0,coastal,Sunny,Pop,Monster,Gabry Ponte,128.16,0.794,0.83,0.607,0.0253,Pop,Pop
+37.0,59,5.0,9.0,partly cloudy,1013.31,9,Winter,6.0,mountain,Sunny,Pop,151 Rum,JID,129.983,0.867,0.756,0.666,0.155,Pop,Pop
+34.0,28,4.5,13.0,clear,1015.29,11,Winter,5.0,coastal,Sunny,Pop,Copines,Aya Nakamura,180.027,0.787,0.701,0.904,0.27,Pop,Pop
+52.0,101,7.0,96.0,clear,1021.67,1,Summer,6.5,coastal,Sunny,Pop,Never Can Say Goodbye - Single Version,Gloria Gaynor,125.681,0.882,0.611,0.895,0.000588,Pop,Pop
+42.0,62,4.0,8.0,partly cloudy,1015.44,5,Spring,10.0,coastal,Sunny,Pop,Na Na Na (Na Na Na Na Na Na Na Na Na),My Chemical Romance,165.981,0.986,0.411,0.649,0.000264,Pop,Pop
+35.0,20,4.0,9.0,clear,1017.27,10,Autumn,7.5,mountain,Sunny,Pop,Chain My Heart,Bebe Rexha,123.992,0.849,0.663,0.722,0.0791,Pop,Pop
+48.0,79,24.5,92.0,clear,1029.29,6,Spring,12.0,inland,Sunny,Pop,All-American Girl,Carrie Underwood,123.991,0.805,0.624,0.77,0.0466,Pop,Pop
+37.0,31,3.0,4.0,clear,1015.11,10,Autumn,9.0,coastal,Sunny,Pop,Desi Girl,Shankar Mahadevan,136.051,0.924,0.746,0.807,0.0169,Pop,Pop
+40.0,41,6.0,5.0,clear,1018.67,11,Winter,9.0,mountain,Sunny,Pop,L'Amour Toujours,Gigi D'Agostino,139.052,0.877,0.638,0.743,0.0771,Pop,Pop
+38.0,65,1.0,5.0,clear,1012.34,5,Winter,8.0,inland,Sunny,Pop,I Would Die 4 U,Prince,135.406,0.75,0.731,0.639,0.0862,Pop,Pop
+41.0,28,5.0,17.0,partly cloudy,1026.26,9,Autumn,9.0,mountain,Sunny,Pop,Me & U (feat. Kelsey),Majestic,125.002,0.924,0.636,0.85,0.00289,Pop,Pop
+36.0,21,0.5,18.0,clear,1019.63,7,Spring,10.0,coastal,Sunny,Pop,Sugar on My Tongue - 2005 Remaster,Talking Heads,127.672,0.802,0.609,0.926,0.118,Pop,Pop
+35.0,48,4.5,4.0,clear,1024.97,8,Summer,5.0,coastal,Sunny,Pop,Putariazinha,Felipe Amorim,130.029,0.785,0.885,0.704,0.0606,Pop,Pop
+31.0,27,10.0,1.0,clear,1027.32,5,Spring,7.5,inland,Sunny,Pop,Never Can Say Goodbye - Single Version,Gloria Gaynor,125.681,0.882,0.611,0.895,0.000588,Pop,Pop
+37.0,39,4.0,4.0,clear,1018.48,8,Spring,5.5,mountain,Sunny,Pop,Desi Girl,Shankar Mahadevan,136.051,0.924,0.746,0.807,0.0169,Pop,Pop
+44.0,49,7.0,6.0,clear,1025.25,5,Summer,8.5,mountain,Sunny,Pop,"Tum Hi Ho Bandhu (From ""Cocktail"")",Neeraj Shridhar,134.997,0.892,0.714,0.899,0.00145,Pop,Pop
+43.0,35,5.0,1.0,partly cloudy,1024.76,6,Autumn,6.5,coastal,Sunny,Pop,L'Amour Toujours,Gigi D'Agostino,139.052,0.877,0.638,0.743,0.0771,Pop,Pop
+43.0,69,3.0,17.0,partly cloudy,1018.13,10,Spring,7.0,coastal,Sunny,Pop,Daddy Cool,Boney M.,123.996,0.872,0.809,0.969,0.00581,Pop,Pop
+36.0,54,3.5,10.0,clear,1021.7,6,Spring,7.5,coastal,Sunny,Pop,Copines,Aya Nakamura,180.027,0.787,0.701,0.904,0.27,Pop,Pop
+44.0,49,7.0,7.0,clear,1028.28,7,Winter,9.0,coastal,Sunny,Pop,TOMBOY,(G)I-DLE,124.032,0.87,0.755,0.645,0.00988,Pop,Pop
+37.0,66,5.0,11.0,clear,1028.66,11,Autumn,8.5,coastal,Sunny,Pop,Greased Lightnin',John Travolta,159.94,0.849,0.579,0.926,0.144,Pop,Pop
+34.0,59,8.5,9.0,clear,1020.78,6,Winter,8.0,coastal,Sunny,Pop,Cruise,Florida Georgia Line,148.0,0.948,0.457,0.878,0.0191,Pop,Pop
+37.0,66,6.0,11.0,clear,1029.68,9,Autumn,10.0,inland,Sunny,Pop,If You Really Love Me (How Will I Know),John Newman,122.984,0.883,0.692,0.614,0.0512,Pop,Pop
+36.0,61,2.5,14.0,clear,1019.32,5,Winter,6.0,coastal,Sunny,Pop,Desi Girl,Shankar Mahadevan,136.051,0.924,0.746,0.807,0.0169,Pop,Pop
+35.0,27,6.5,13.0,partly cloudy,1019.12,6,Spring,7.5,mountain,Sunny,Pop,Take Me or Leave Me,Idina Menzel,175.043,0.763,0.457,0.87,0.318,Pop,Pop
+35.0,33,7.0,5.0,partly cloudy,1025.51,5,Winter,7.5,coastal,Sunny,Pop,Saawariya (feat. Arjun Bijlani),Kumar Sanu,177.049,0.78,0.665,0.881,0.54,Pop,Pop
+40.0,51,5.5,10.0,clear,1027.11,8,Autumn,5.5,coastal,Sunny,Pop,If You Really Love Me (How Will I Know),John Newman,122.984,0.883,0.692,0.614,0.0512,Pop,Pop
+37.0,34,6.5,13.0,partly cloudy,1017.54,5,Spring,5.5,inland,Sunny,Pop,Tanto,Jesse & Joy,143.942,0.772,0.76,0.604,0.42,Pop,Pop
+37.0,86,7.0,81.0,clear,1020.21,14,Summer,2.5,mountain,Sunny,Pop,Sugar on My Tongue - 2005 Remaster,Talking Heads,127.672,0.802,0.609,0.926,0.118,Pop,Pop
+38.0,33,4.5,3.0,partly cloudy,1018.11,10,Spring,5.5,inland,Sunny,Pop,Should've Been A Cowboy,Toby Keith,133.839,0.793,0.585,0.732,0.351,Pop,Pop
+35.0,59,3.0,14.0,partly cloudy,1021.19,9,Summer,9.5,coastal,Sunny,Pop,Head & Heart (feat. MNEK) - Tiësto Remix,Joel Corry,126.002,0.866,0.693,0.663,0.0689,Pop,Pop
+41.0,46,4.0,17.0,clear,1029.29,11,Summer,9.5,inland,Sunny,Pop,Ahora Que No Estas,Los Bunkers,157.355,0.812,0.364,0.697,0.00172,Pop,Pop
+44.0,57,4.5,16.0,clear,1022.48,6,Winter,10.0,mountain,Sunny,Pop,Toxic,Britney Spears,143.04,0.838,0.774,0.924,0.0249,Pop,Pop
+40.0,61,12.5,51.0,cloudy,893.93,10,Summer,9.0,coastal,Sunny,Pop,Daddy Cool,Boney M.,124.431,0.777,0.763,0.929,0.281,Pop,Pop
+34.0,48,6.5,17.0,clear,1018.92,11,Summer,7.5,coastal,Sunny,Pop,LO$ER=LO?ER,TOMORROW X TOGETHER,124.997,0.867,0.644,0.687,0.001,Pop,Pop
+42.0,44,8.5,2.0,clear,1020.21,10,Autumn,9.0,inland,Sunny,Pop,Smoking On Purple (feat. Webbie),Boosie Badazz,145.422,0.762,0.804,0.794,0.0814,Pop,Pop
+44.0,60,3.0,17.0,partly cloudy,1020.2,11,Winter,5.5,coastal,Sunny,Pop,Cruise,Florida Georgia Line,148.0,0.948,0.457,0.878,0.0191,Pop,Pop
+43.0,30,2.0,7.0,clear,1021.85,7,Winter,7.0,coastal,Sunny,Pop,"World, Hold On",Bob Sinclar,127.011,0.889,0.727,0.656,0.0809,Pop,Pop
+32.0,62,0.5,1.0,clear,1024.59,11,Winter,6.5,mountain,Sunny,Pop,Ahora Que No Estas,Los Bunkers,157.355,0.812,0.364,0.697,0.00172,Pop,Pop
+40.0,32,3.0,4.0,clear,1010.25,7,Spring,7.5,mountain,Sunny,Pop,Greased Lightnin',John Travolta,159.94,0.849,0.579,0.926,0.144,Pop,Pop
+40.0,37,8.5,2.0,clear,1025.95,11,Spring,5.5,mountain,Sunny,Pop,If You Really Love Me (How Will I Know),John Newman,122.984,0.883,0.692,0.614,0.0512,Pop,Pop
+40.0,35,6.5,0.0,partly cloudy,1029.38,5,Winter,8.5,coastal,Sunny,Pop,Y.A.L.A.,M.I.A.,124.986,0.916,0.79,0.734,0.121,Pop,Pop
+40.0,37,4.5,12.0,clear,1016.25,6,Spring,6.0,inland,Sunny,Pop,Putariazinha,Felipe Amorim,130.029,0.785,0.885,0.704,0.0606,Pop,Pop
+49.0,92,18.5,83.0,partly cloudy,1014.95,14,Autumn,1.5,mountain,Sunny,Pop,In Between Days - 2006 Remaster,The Cure,142.592,0.83,0.541,0.711,0.109,Pop,Pop
+39.0,42,4.0,5.0,clear,1020.05,7,Winter,8.5,mountain,Sunny,Pop,Y.A.L.A.,M.I.A.,124.986,0.916,0.79,0.734,0.121,Pop,Pop
+34.0,24,7.5,4.0,clear,1017.29,11,Spring,6.5,mountain,Sunny,Pop,"Super Freaky Girl (with JT & BIA feat. Katie Got Bandz, Akbar V & Maliibu Mitch) - Queen Mix",BIA,132.938,0.772,0.874,0.9,0.1,Pop,Pop
+41.0,43,8.0,0.0,clear,1021.25,8,Winter,8.5,coastal,Sunny,Pop,L'Amour Toujours,Gigi D'Agostino,139.052,0.877,0.638,0.743,0.0771,Pop,Pop
+37.0,34,10.0,10.0,partly cloudy,1019.97,11,Summer,7.0,coastal,Sunny,Pop,London Calling - Remastered,The Clash,133.769,0.801,0.651,0.776,0.123,Pop,Pop
+44.0,35,7.0,2.0,partly cloudy,1011.3,6,Spring,6.5,inland,Sunny,Pop,Chain My Heart,Bebe Rexha,123.992,0.849,0.663,0.722,0.0791,Pop,Pop
+37.0,40,2.0,13.0,partly cloudy,1018.46,5,Spring,10.0,inland,Sunny,Pop,Daddy Cool,Boney M.,124.431,0.777,0.763,0.929,0.281,Pop,Pop
+37.0,31,3.0,15.0,clear,1018.19,5,Autumn,8.0,coastal,Sunny,Pop,Porfa no te vayas,Beret,171.976,0.853,0.589,0.792,0.371,Pop,Pop
+44.0,38,4.0,19.0,clear,1013.5,11,Summer,8.0,coastal,Sunny,Pop,Delirious (Boneless) (feat. Kid Ink),Chris Lake,128.004,0.912,0.706,0.925,0.0195,Pop,Pop
+55.0,84,19.0,71.0,clear,1020.1,5,Summer,7.5,mountain,Sunny,Pop,Bad Boy,Cascada,139.991,0.978,0.666,0.63,0.0149,Pop,Pop
+39.0,30,6.0,17.0,partly cloudy,1018.41,9,Spring,7.5,mountain,Sunny,Pop,"Tum Hi Ho Bandhu (From ""Cocktail"")",Neeraj Shridhar,134.997,0.892,0.714,0.899,0.00145,Pop,Pop
+82.0,86,3.0,71.0,clear,1026.63,1,Spring,8.0,coastal,Sunny,Pop,Cruise,Florida Georgia Line,148.0,0.948,0.457,0.878,0.0191,Pop,Pop

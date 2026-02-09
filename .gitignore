@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+frontend-next/node_modules/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+.eggs/
+
+# Build / output
+frontend-next/out/
+frontend-next/.next/
+backend/frontend/
+
+# Environment (لا ترفع المفاتيح السرية)
+.env
+.env.*
+!.env.example
+!.env.local.example
+backend/app/.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Next.js
+.next/
+out/
+
+# Optional: إزالة التعليق من السطر التالي لتجاهل .vscode
+# .vscode
